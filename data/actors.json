@@ -49,14 +49,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.02,
+   "usd": 0.0081,
    "tiers": {
-    "FREE": 0.02,
-    "BRONZE": 0.016,
-    "SILVER": 0.014,
-    "GOLD": 0.012,
-    "PLATINUM": 0.012,
-    "DIAMOND": 0.012
+    "FREE": 0.0081,
+    "BRONZE": 0.0065,
+    "SILVER": 0.0057,
+    "GOLD": 0.0049,
+    "PLATINUM": 0.0049,
+    "DIAMOND": 0.0049
    }
   },
   "prefill": {
@@ -121,14 +121,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.002,
+   "usd": 0.0008,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.0008,
+    "BRONZE": 0.00064,
+    "SILVER": 0.00056,
+    "GOLD": 0.00048,
+    "PLATINUM": 0.00048,
+    "DIAMOND": 0.00048
    }
   },
   "prefill": {
@@ -191,14 +191,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.005,
+   "usd": 0.002,
    "tiers": {
-    "FREE": 0.005,
-    "BRONZE": 0.004,
-    "SILVER": 0.0035,
-    "GOLD": 0.003,
-    "PLATINUM": 0.003,
-    "DIAMOND": 0.003
+    "FREE": 0.002,
+    "BRONZE": 0.0016,
+    "SILVER": 0.0014,
+    "GOLD": 0.0012,
+    "PLATINUM": 0.0012,
+    "DIAMOND": 0.0012
    }
   },
   "prefill": {
@@ -341,14 +341,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.002,
+   "usd": 0.0008,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.0008,
+    "BRONZE": 0.00064,
+    "SILVER": 0.00056,
+    "GOLD": 0.00048,
+    "PLATINUM": 0.00048,
+    "DIAMOND": 0.00048
    }
   },
   "prefill": {
@@ -375,14 +375,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.003,
+   "usd": 0.0012,
    "tiers": {
-    "FREE": 0.003,
-    "BRONZE": 0.0024,
-    "SILVER": 0.0021,
-    "GOLD": 0.0018,
-    "PLATINUM": 0.0018,
-    "DIAMOND": 0.0018
+    "FREE": 0.0012,
+    "BRONZE": 0.00096,
+    "SILVER": 0.00084,
+    "GOLD": 0.00072,
+    "PLATINUM": 0.00072,
+    "DIAMOND": 0.00072
    }
   },
   "prefill": {
@@ -409,14 +409,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.001,
+   "usd": 0.0004,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.0004,
+    "BRONZE": 0.00032,
+    "SILVER": 0.00028,
+    "GOLD": 0.00027,
+    "PLATINUM": 0.00027,
+    "DIAMOND": 0.00027
    }
   },
   "prefill": {
@@ -444,14 +444,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.001,
+   "usd": 0.0004,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.0004,
+    "BRONZE": 0.00032,
+    "SILVER": 0.00028,
+    "GOLD": 0.00024,
+    "PLATINUM": 0.00024,
+    "DIAMOND": 0.00024
    }
   },
   "prefill": {
@@ -483,14 +483,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.0015,
+   "usd": 0.0006,
    "tiers": {
-    "FREE": 0.0015,
-    "BRONZE": 0.0012,
-    "SILVER": 0.00105,
-    "GOLD": 0.0009,
-    "PLATINUM": 0.0009,
-    "DIAMOND": 0.0009
+    "FREE": 0.0006,
+    "BRONZE": 0.00048,
+    "SILVER": 0.00044,
+    "GOLD": 0.00044,
+    "PLATINUM": 0.00044,
+    "DIAMOND": 0.00044
    }
   },
   "prefill": {
@@ -518,14 +518,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.002,
+   "usd": 0.0008,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.0008,
+    "BRONZE": 0.00078,
+    "SILVER": 0.00077,
+    "GOLD": 0.00076,
+    "PLATINUM": 0.00076,
+    "DIAMOND": 0.00076
    }
   },
   "prefill": {
@@ -588,14 +588,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.0005,
+   "usd": 0.00027,
    "tiers": {
-    "FREE": 0.0005,
-    "BRONZE": 0.0004,
-    "SILVER": 0.00035,
-    "GOLD": 0.0003,
-    "PLATINUM": 0.0003,
-    "DIAMOND": 0.0003
+    "FREE": 0.00027,
+    "BRONZE": 0.000265,
+    "SILVER": 0.00026,
+    "GOLD": 0.000255,
+    "PLATINUM": 0.000255,
+    "DIAMOND": 0.000255
    }
   },
   "prefill": {
@@ -622,14 +622,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.0015,
+   "usd": 0.00095,
    "tiers": {
-    "FREE": 0.0015,
-    "BRONZE": 0.0012,
-    "SILVER": 0.00105,
-    "GOLD": 0.0009,
-    "PLATINUM": 0.0009,
-    "DIAMOND": 0.0009
+    "FREE": 0.00095,
+    "BRONZE": 0.00078,
+    "SILVER": 0.00057,
+    "GOLD": 0.00036,
+    "PLATINUM": 0.00036,
+    "DIAMOND": 0.00036
    }
   },
   "prefill": {
@@ -688,14 +688,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.005,
+   "usd": 0.002,
    "tiers": {
-    "FREE": 0.005,
-    "BRONZE": 0.004,
-    "SILVER": 0.0035,
-    "GOLD": 0.003,
-    "PLATINUM": 0.003,
-    "DIAMOND": 0.003
+    "FREE": 0.002,
+    "BRONZE": 0.0016,
+    "SILVER": 0.0014,
+    "GOLD": 0.0012,
+    "PLATINUM": 0.0012,
+    "DIAMOND": 0.0012
    }
   },
   "prefill": {
@@ -760,14 +760,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.002,
+   "usd": 0.00081,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.00081,
+    "BRONZE": 0.00065,
+    "SILVER": 0.00057,
+    "GOLD": 0.00049,
+    "PLATINUM": 0.00049,
+    "DIAMOND": 0.00049
    }
   },
   "prefill": {
@@ -867,14 +867,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.005,
+   "usd": 0.0033,
    "tiers": {
-    "FREE": 0.005,
-    "BRONZE": 0.0045,
-    "SILVER": 0.0045,
-    "GOLD": 0.0045,
-    "PLATINUM": 0.0045,
-    "DIAMOND": 0.0045
+    "FREE": 0.0033,
+    "BRONZE": 0.002,
+    "SILVER": 0.0016,
+    "GOLD": 0.0015,
+    "PLATINUM": 0.0015,
+    "DIAMOND": 0.0015
    }
   },
   "prefill": {
@@ -901,14 +901,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.001,
+   "usd": 0.0004,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.0004,
+    "BRONZE": 0.00032,
+    "SILVER": 0.00028,
+    "GOLD": 0.00024,
+    "PLATINUM": 0.00024,
+    "DIAMOND": 0.00024
    }
   },
   "prefill": {
@@ -936,14 +936,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.002,
+   "usd": 0.0008,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.0008,
+    "BRONZE": 0.00066,
+    "SILVER": 0.00066,
+    "GOLD": 0.00065,
+    "PLATINUM": 0.00065,
+    "DIAMOND": 0.00065
    }
   },
   "prefill": {
@@ -1219,10 +1219,10 @@
   ],
   "price": {
    "unit": "place",
-   "usd": 0.0005,
+   "usd": 0.00035,
    "tiers": {
-    "FREE": 0.0005,
-    "BRONZE": 0.0004,
+    "FREE": 0.00035,
+    "BRONZE": 0.00035,
     "SILVER": 0.00035,
     "GOLD": 0.0003,
     "PLATINUM": 0.0003,
@@ -1283,14 +1283,14 @@
   ],
   "price": {
    "unit": "company",
-   "usd": 0.05,
+   "usd": 0.02,
    "tiers": {
-    "FREE": 0.05,
-    "BRONZE": 0.04,
-    "SILVER": 0.035,
-    "GOLD": 0.03,
-    "PLATINUM": 0.03,
-    "DIAMOND": 0.03
+    "FREE": 0.02,
+    "BRONZE": 0.016,
+    "SILVER": 0.014,
+    "GOLD": 0.012,
+    "PLATINUM": 0.012,
+    "DIAMOND": 0.012
    }
   },
   "prefill": {
@@ -1351,14 +1351,14 @@
   ],
   "price": {
    "unit": "app",
-   "usd": 0.002,
+   "usd": 0.00081,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.00081,
+    "BRONZE": 0.00065,
+    "SILVER": 0.00057,
+    "GOLD": 0.00049,
+    "PLATINUM": 0.00049,
+    "DIAMOND": 0.00049
    }
   },
   "prefill": {
@@ -1490,14 +1490,14 @@
   ],
   "price": {
    "unit": "Quote",
-   "usd": 0.001,
+   "usd": 0.00044,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.00044,
+    "BRONZE": 0.00044,
+    "SILVER": 0.00035,
+    "GOLD": 0.00035,
+    "PLATINUM": 0.00035,
+    "DIAMOND": 0.00035
    }
   },
   "prefill": {
@@ -1558,14 +1558,14 @@
   ],
   "price": {
    "unit": "Post",
-   "usd": 0.0005,
+   "usd": 0.00039,
    "tiers": {
-    "FREE": 0.0005,
-    "BRONZE": 0.0004,
-    "SILVER": 0.00035,
-    "GOLD": 0.0003,
-    "PLATINUM": 0.0003,
-    "DIAMOND": 0.0003
+    "FREE": 0.00039,
+    "BRONZE": 0.00034,
+    "SILVER": 0.000265,
+    "GOLD": 0.0002,
+    "PLATINUM": 0.0002,
+    "DIAMOND": 0.0002
    }
   },
   "prefill": {
@@ -1662,14 +1662,14 @@
   ],
   "price": {
    "unit": "Page",
-   "usd": 0.002,
+   "usd": 0.0005,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.0005,
+    "BRONZE": 0.00045,
+    "SILVER": 0.0004,
+    "GOLD": 0.00035,
+    "PLATINUM": 0.00035,
+    "DIAMOND": 0.00035
    }
   },
   "prefill": {
@@ -1708,14 +1708,14 @@
   ],
   "price": {
    "unit": "review",
-   "usd": 0.0001,
+   "usd": 0.00007,
    "tiers": {
-    "FREE": 0.0001,
-    "BRONZE": 0.0001,
-    "SILVER": 0.0001,
-    "GOLD": 0.0001,
-    "PLATINUM": 0.0001,
-    "DIAMOND": 0.0001
+    "FREE": 0.00007,
+    "BRONZE": 0.00007,
+    "SILVER": 0.000063,
+    "GOLD": 0.000055,
+    "PLATINUM": 0.000055,
+    "DIAMOND": 0.000055
    }
   },
   "prefill": {
@@ -1807,14 +1807,14 @@
   ],
   "price": {
    "unit": "screenshot",
-   "usd": 0.002,
+   "usd": 0.00071,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.00071,
+    "BRONZE": 0.00066,
+    "SILVER": 0.00059,
+    "GOLD": 0.00049,
+    "PLATINUM": 0.00049,
+    "DIAMOND": 0.00049
    }
   },
   "prefill": {
@@ -1871,14 +1871,14 @@
   ],
   "price": {
    "unit": "short",
-   "usd": 0.002,
+   "usd": 0.0002,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.002,
-    "SILVER": 0.002,
-    "GOLD": 0.0018,
-    "PLATINUM": 0.0018,
-    "DIAMOND": 0.0018
+    "FREE": 0.0002,
+    "BRONZE": 0.0001,
+    "SILVER": 0.0001,
+    "GOLD": 0.00009,
+    "PLATINUM": 0.00009,
+    "DIAMOND": 0.00009
    }
   },
   "prefill": {
@@ -1935,14 +1935,14 @@
   ],
   "price": {
    "unit": "ad",
-   "usd": 0.001,
+   "usd": 0.0004,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.0004,
+    "BRONZE": 0.00036,
+    "SILVER": 0.00033,
+    "GOLD": 0.0003,
+    "PLATINUM": 0.0003,
+    "DIAMOND": 0.0003
    }
   },
   "prefill": {
@@ -1965,14 +1965,14 @@
   ],
   "price": {
    "unit": "job",
-   "usd": 0.002,
+   "usd": 0.0013,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.002,
-    "SILVER": 0.002,
-    "GOLD": 0.0018,
-    "PLATINUM": 0.0018,
-    "DIAMOND": 0.0018
+    "FREE": 0.0013,
+    "BRONZE": 0.0012,
+    "SILVER": 0.00105,
+    "GOLD": 0.00072,
+    "PLATINUM": 0.00072,
+    "DIAMOND": 0.00072
    }
   },
   "prefill": {
@@ -1996,14 +1996,14 @@
   ],
   "price": {
    "unit": "place",
-   "usd": 0.00024,
+   "usd": 0.000097,
    "tiers": {
-    "FREE": 0.00024,
-    "BRONZE": 0.00024,
-    "SILVER": 0.00024,
-    "GOLD": 0.00024,
-    "PLATINUM": 0.00024,
-    "DIAMOND": 0.00024
+    "FREE": 0.000097,
+    "BRONZE": 0.000097,
+    "SILVER": 0.000097,
+    "GOLD": 0.000097,
+    "PLATINUM": 0.000097,
+    "DIAMOND": 0.000097
    }
   },
   "prefill": {
@@ -2122,14 +2122,14 @@
   ],
   "price": {
    "unit": "tweet",
-   "usd": 0.00012,
+   "usd": 0.000105,
    "tiers": {
-    "FREE": 0.00012,
-    "BRONZE": 0.00012,
-    "SILVER": 0.00012,
-    "GOLD": 0.00012,
-    "PLATINUM": 0.00012,
-    "DIAMOND": 0.00012
+    "FREE": 0.000105,
+    "BRONZE": 0.000105,
+    "SILVER": 0.000095,
+    "GOLD": 0.000088,
+    "PLATINUM": 0.000088,
+    "DIAMOND": 0.000088
    }
   },
   "prefill": {
@@ -2154,14 +2154,14 @@
   ],
   "price": {
    "unit": "page",
-   "usd": 0.001,
+   "usd": 0.0004,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.0004,
+    "BRONZE": 0.00032,
+    "SILVER": 0.00028,
+    "GOLD": 0.00024,
+    "PLATINUM": 0.00024,
+    "DIAMOND": 0.00024
    }
   },
   "prefill": {
@@ -2222,14 +2222,14 @@
   ],
   "price": {
    "unit": "chunk",
-   "usd": 0.0002,
+   "usd": 0.00018,
    "tiers": {
-    "FREE": 0.0002,
-    "BRONZE": 0.00016,
-    "SILVER": 0.00014,
-    "GOLD": 0.00012,
-    "PLATINUM": 0.00012,
-    "DIAMOND": 0.00012
+    "FREE": 0.00018,
+    "BRONZE": 0.00014,
+    "SILVER": 0.000115,
+    "GOLD": 0.00009,
+    "PLATINUM": 0.00009,
+    "DIAMOND": 0.00009
    }
   },
   "prefill": {
@@ -2286,14 +2286,14 @@
   ],
   "price": {
    "unit": "stay",
-   "usd": 0.00024,
+   "usd": 0.000097,
    "tiers": {
-    "FREE": 0.00024,
-    "BRONZE": 0.00014,
-    "SILVER": 0.00014,
-    "GOLD": 0.00014,
-    "PLATINUM": 0.00014,
-    "DIAMOND": 0.00014
+    "FREE": 0.000097,
+    "BRONZE": 0.000088,
+    "SILVER": 0.00007,
+    "GOLD": 0.00007,
+    "PLATINUM": 0.00007,
+    "DIAMOND": 0.00007
    }
   },
   "prefill": {
@@ -2348,14 +2348,14 @@
   ],
   "price": {
    "unit": "job",
-   "usd": 0.001,
+   "usd": 0.0004,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.0004,
+    "BRONZE": 0.00032,
+    "SILVER": 0.00028,
+    "GOLD": 0.00025,
+    "PLATINUM": 0.00025,
+    "DIAMOND": 0.00025
    }
   },
   "prefill": {
@@ -2384,9 +2384,9 @@
     "FREE": 0.003,
     "BRONZE": 0.0024,
     "SILVER": 0.0021,
-    "GOLD": 0.0018,
-    "PLATINUM": 0.0018,
-    "DIAMOND": 0.0018
+    "GOLD": 0.0015,
+    "PLATINUM": 0.0015,
+    "DIAMOND": 0.0015
    }
   },
   "prefill": {
@@ -2410,14 +2410,14 @@
   ],
   "price": {
    "unit": "job",
-   "usd": 0.0008,
+   "usd": 0.00036,
    "tiers": {
-    "FREE": 0.0008,
-    "BRONZE": 0.00064,
-    "SILVER": 0.00056,
-    "GOLD": 0.00048,
-    "PLATINUM": 0.00048,
-    "DIAMOND": 0.00048
+    "FREE": 0.00036,
+    "BRONZE": 0.00032,
+    "SILVER": 0.00029,
+    "GOLD": 0.00025,
+    "PLATINUM": 0.00025,
+    "DIAMOND": 0.00025
    }
   },
   "prefill": {
@@ -2481,14 +2481,14 @@
   ],
   "price": {
    "unit": "pin",
-   "usd": 0.0022,
+   "usd": 0.0013,
    "tiers": {
-    "FREE": 0.0022,
-    "BRONZE": 0.00176,
-    "SILVER": 0.00154,
-    "GOLD": 0.00132,
-    "PLATINUM": 0.00132,
-    "DIAMOND": 0.00132
+    "FREE": 0.0013,
+    "BRONZE": 0.00117,
+    "SILVER": 0.00104,
+    "GOLD": 0.00091,
+    "PLATINUM": 0.00091,
+    "DIAMOND": 0.00091
    }
   },
   "prefill": {
@@ -2676,14 +2676,14 @@
   ],
   "price": {
    "unit": "listing",
-   "usd": 0.001,
+   "usd": 0.00042,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.00042,
+    "BRONZE": 0.00042,
+    "SILVER": 0.00042,
+    "GOLD": 0.00042,
+    "PLATINUM": 0.00042,
+    "DIAMOND": 0.00042
    }
   },
   "prefill": {
@@ -2789,14 +2789,14 @@
   ],
   "price": {
    "unit": "flight",
-   "usd": 0.002,
+   "usd": 0.0008,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.0008,
+    "BRONZE": 0.00072,
+    "SILVER": 0.00063,
+    "GOLD": 0.00056,
+    "PLATINUM": 0.00056,
+    "DIAMOND": 0.00056
    }
   },
   "prefill": {
@@ -2885,10 +2885,10 @@
   ],
   "price": {
    "unit": "day",
-   "usd": 0.0005,
+   "usd": 0.00035,
    "tiers": {
-    "FREE": 0.0005,
-    "BRONZE": 0.0004,
+    "FREE": 0.00035,
+    "BRONZE": 0.00035,
     "SILVER": 0.00035,
     "GOLD": 0.0003,
     "PLATINUM": 0.0003,
@@ -2912,14 +2912,14 @@
   ],
   "price": {
    "unit": "row",
-   "usd": 0.0005,
+   "usd": 0.00024,
    "tiers": {
-    "FREE": 0.0005,
-    "BRONZE": 0.0004,
-    "SILVER": 0.00035,
-    "GOLD": 0.0003,
-    "PLATINUM": 0.0003,
-    "DIAMOND": 0.0003
+    "FREE": 0.00024,
+    "BRONZE": 0.000235,
+    "SILVER": 0.00023,
+    "GOLD": 0.00023,
+    "PLATINUM": 0.00023,
+    "DIAMOND": 0.00023
    }
   },
   "prefill": {
@@ -2943,14 +2943,14 @@
   ],
   "price": {
    "unit": "symbol",
-   "usd": 0.0015,
+   "usd": 0.0006,
    "tiers": {
-    "FREE": 0.0015,
-    "BRONZE": 0.0012,
-    "SILVER": 0.00105,
-    "GOLD": 0.0009,
-    "PLATINUM": 0.0009,
-    "DIAMOND": 0.0009
+    "FREE": 0.0006,
+    "BRONZE": 0.00048,
+    "SILVER": 0.00042,
+    "GOLD": 0.00036,
+    "PLATINUM": 0.00036,
+    "DIAMOND": 0.00036
    }
   },
   "prefill": {
@@ -2975,14 +2975,14 @@
   ],
   "price": {
    "unit": "market",
-   "usd": 0.00075,
+   "usd": 0.00046,
    "tiers": {
-    "FREE": 0.00075,
-    "BRONZE": 0.00075,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.00046,
+    "BRONZE": 0.00046,
+    "SILVER": 0.00045,
+    "GOLD": 0.00044,
+    "PLATINUM": 0.00044,
+    "DIAMOND": 0.00044
    }
   },
   "prefill": {}
@@ -3060,14 +3060,14 @@
   ],
   "price": {
    "unit": "Place",
-   "usd": 0.002,
+   "usd": 0.0008,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.0008,
+    "BRONZE": 0.00064,
+    "SILVER": 0.00056,
+    "GOLD": 0.00048,
+    "PLATINUM": 0.00048,
+    "DIAMOND": 0.00048
    }
   },
   "prefill": {
@@ -3159,10 +3159,10 @@
   ],
   "price": {
    "unit": "image",
-   "usd": 0.001,
+   "usd": 0.00072,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
+    "FREE": 0.00072,
+    "BRONZE": 0.0007,
     "SILVER": 0.0007,
     "GOLD": 0.0006,
     "PLATINUM": 0.0006,
@@ -3196,14 +3196,14 @@
   ],
   "price": {
    "unit": "event",
-   "usd": 0.001,
+   "usd": 0.00044,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.00044,
+    "BRONZE": 0.00044,
+    "SILVER": 0.00039,
+    "GOLD": 0.00035,
+    "PLATINUM": 0.00035,
+    "DIAMOND": 0.00035
    }
   },
   "prefill": {
@@ -3289,14 +3289,14 @@
   ],
   "price": {
    "unit": "post",
-   "usd": 0.0005,
+   "usd": 0.00027,
    "tiers": {
-    "FREE": 0.0005,
-    "BRONZE": 0.0004,
-    "SILVER": 0.00035,
-    "GOLD": 0.0003,
-    "PLATINUM": 0.0003,
-    "DIAMOND": 0.0003
+    "FREE": 0.00027,
+    "BRONZE": 0.00026,
+    "SILVER": 0.00026,
+    "GOLD": 0.00025,
+    "PLATINUM": 0.00025,
+    "DIAMOND": 0.00025
    }
   },
   "prefill": {
@@ -3497,14 +3497,14 @@
   ],
   "price": {
    "unit": "home",
-   "usd": 0.001,
+   "usd": 0.0004,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.0004,
+    "BRONZE": 0.00032,
+    "SILVER": 0.00028,
+    "GOLD": 0.00024,
+    "PLATINUM": 0.00024,
+    "DIAMOND": 0.00024
    }
   },
   "prefill": {
@@ -3587,9 +3587,9 @@
   ],
   "price": {
    "unit": "product",
-   "usd": 0.00099,
+   "usd": 0.00089,
    "tiers": {
-    "FREE": 0.00099,
+    "FREE": 0.00089,
     "BRONZE": 0.0008,
     "SILVER": 0.0007,
     "GOLD": 0.0006,
@@ -3649,10 +3649,10 @@
    "tiers": {
     "FREE": 0.00025,
     "BRONZE": 0.00025,
-    "SILVER": 0.00025,
-    "GOLD": 0.00025,
-    "PLATINUM": 0.00025,
-    "DIAMOND": 0.00025
+    "SILVER": 0.00022,
+    "GOLD": 0.000165,
+    "PLATINUM": 0.000165,
+    "DIAMOND": 0.000165
    }
   },
   "prefill": {
@@ -4014,14 +4014,14 @@
   ],
   "price": {
    "unit": "job",
-   "usd": 0.0035,
+   "usd": 0.00141,
    "tiers": {
-    "FREE": 0.0035,
-    "BRONZE": 0.0028,
-    "SILVER": 0.00245,
-    "GOLD": 0.0021,
-    "PLATINUM": 0.0021,
-    "DIAMOND": 0.0021
+    "FREE": 0.00141,
+    "BRONZE": 0.00113,
+    "SILVER": 0.00099,
+    "GOLD": 0.00085,
+    "PLATINUM": 0.00085,
+    "DIAMOND": 0.00085
    }
   },
   "prefill": {
@@ -4072,14 +4072,14 @@
   ],
   "price": {
    "unit": "result",
-   "usd": 0.0003,
+   "usd": 0.00026,
    "tiers": {
-    "FREE": 0.0003,
-    "BRONZE": 0.0003,
-    "SILVER": 0.0003,
-    "GOLD": 0.0003,
-    "PLATINUM": 0.0003,
-    "DIAMOND": 0.0003
+    "FREE": 0.00026,
+    "BRONZE": 0.00023,
+    "SILVER": 0.00021,
+    "GOLD": 0.00018,
+    "PLATINUM": 0.00018,
+    "DIAMOND": 0.00018
    }
   },
   "prefill": {
@@ -4129,14 +4129,14 @@
   ],
   "price": {
    "unit": "listing",
-   "usd": 0.0025,
+   "usd": 0.001,
    "tiers": {
-    "FREE": 0.0025,
-    "BRONZE": 0.002,
-    "SILVER": 0.00175,
-    "GOLD": 0.0015,
-    "PLATINUM": 0.0015,
-    "DIAMOND": 0.0015
+    "FREE": 0.001,
+    "BRONZE": 0.00088,
+    "SILVER": 0.00078,
+    "GOLD": 0.00065,
+    "PLATINUM": 0.00065,
+    "DIAMOND": 0.00065
    }
   },
   "prefill": {
@@ -4189,14 +4189,14 @@
   ],
   "price": {
    "unit": "article",
-   "usd": 0.004,
+   "usd": 0.00161,
    "tiers": {
-    "FREE": 0.004,
-    "BRONZE": 0.0032,
-    "SILVER": 0.0028,
-    "GOLD": 0.0024,
-    "PLATINUM": 0.0024,
-    "DIAMOND": 0.0024
+    "FREE": 0.00161,
+    "BRONZE": 0.00129,
+    "SILVER": 0.00113,
+    "GOLD": 0.00097,
+    "PLATINUM": 0.00097,
+    "DIAMOND": 0.00097
    }
   },
   "prefill": {
@@ -4222,14 +4222,14 @@
   ],
   "price": {
    "unit": "row",
-   "usd": 0.002,
+   "usd": 0.0008,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.0008,
+    "BRONZE": 0.00064,
+    "SILVER": 0.00056,
+    "GOLD": 0.00048,
+    "PLATINUM": 0.00048,
+    "DIAMOND": 0.00048
    }
   },
   "prefill": {
@@ -4287,14 +4287,14 @@
   ],
   "price": {
    "unit": "trend",
-   "usd": 0.0003,
+   "usd": 0.000175,
    "tiers": {
-    "FREE": 0.0003,
-    "BRONZE": 0.00024,
-    "SILVER": 0.00021,
-    "GOLD": 0.00018,
-    "PLATINUM": 0.00018,
-    "DIAMOND": 0.00018
+    "FREE": 0.000175,
+    "BRONZE": 0.000175,
+    "SILVER": 0.00016,
+    "GOLD": 0.00014,
+    "PLATINUM": 0.00014,
+    "DIAMOND": 0.00014
    }
   },
   "prefill": {
@@ -4407,14 +4407,14 @@
   ],
   "price": {
    "unit": "listing",
-   "usd": 0.0011,
+   "usd": 0.00045,
    "tiers": {
-    "FREE": 0.0011,
-    "BRONZE": 0.00104,
-    "SILVER": 0.00099,
-    "GOLD": 0.00092,
-    "PLATINUM": 0.00092,
-    "DIAMOND": 0.00092
+    "FREE": 0.00045,
+    "BRONZE": 0.00042,
+    "SILVER": 0.0004,
+    "GOLD": 0.00037,
+    "PLATINUM": 0.00037,
+    "DIAMOND": 0.00037
    }
   },
   "prefill": {
@@ -4438,14 +4438,14 @@
   ],
   "price": {
    "unit": "job",
-   "usd": 0.002,
+   "usd": 0.00081,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.00081,
+    "BRONZE": 0.00065,
+    "SILVER": 0.00057,
+    "GOLD": 0.00049,
+    "PLATINUM": 0.00049,
+    "DIAMOND": 0.00049
    }
   },
   "prefill": {
@@ -4467,14 +4467,14 @@
   ],
   "price": {
    "unit": "review",
-   "usd": 0.0025,
+   "usd": 0.00165,
    "tiers": {
-    "FREE": 0.0025,
-    "BRONZE": 0.0025,
-    "SILVER": 0.0025,
-    "GOLD": 0.0023,
-    "PLATINUM": 0.0023,
-    "DIAMOND": 0.0023
+    "FREE": 0.00165,
+    "BRONZE": 0.00165,
+    "SILVER": 0.00165,
+    "GOLD": 0.00165,
+    "PLATINUM": 0.00165,
+    "DIAMOND": 0.00165
    }
   },
   "prefill": {
@@ -4498,14 +4498,14 @@
   ],
   "price": {
    "unit": "business",
-   "usd": 0.001,
+   "usd": 0.0007,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.00093,
-    "SILVER": 0.00087,
-    "GOLD": 0.00081,
-    "PLATINUM": 0.00081,
-    "DIAMOND": 0.00081
+    "FREE": 0.0007,
+    "BRONZE": 0.000665,
+    "SILVER": 0.00063,
+    "GOLD": 0.0006,
+    "PLATINUM": 0.0006,
+    "DIAMOND": 0.0006
    }
   },
   "prefill": {
@@ -4560,14 +4560,14 @@
   ],
   "price": {
    "unit": "Domain with social profiles",
-   "usd": 0.003,
+   "usd": 0.00125,
    "tiers": {
-    "FREE": 0.003,
-    "BRONZE": 0.0025,
-    "SILVER": 0.002,
-    "GOLD": 0.0017,
-    "PLATINUM": 0.0017,
-    "DIAMOND": 0.0017
+    "FREE": 0.00125,
+    "BRONZE": 0.00105,
+    "SILVER": 0.00085,
+    "GOLD": 0.00069,
+    "PLATINUM": 0.00069,
+    "DIAMOND": 0.00069
    }
   },
   "prefill": {
@@ -4591,14 +4591,14 @@
   ],
   "price": {
    "unit": "job",
-   "usd": 0.001,
+   "usd": 0.00044,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.00044,
+    "BRONZE": 0.00044,
+    "SILVER": 0.00042,
+    "GOLD": 0.00039,
+    "PLATINUM": 0.00039,
+    "DIAMOND": 0.00039
    }
   },
   "prefill": {
@@ -4679,14 +4679,14 @@
   ],
   "price": {
    "unit": "product",
-   "usd": 0.0015,
+   "usd": 0.00066,
    "tiers": {
-    "FREE": 0.0015,
-    "BRONZE": 0.0012,
-    "SILVER": 0.00105,
-    "GOLD": 0.0009,
-    "PLATINUM": 0.0009,
-    "DIAMOND": 0.0009
+    "FREE": 0.00066,
+    "BRONZE": 0.00062,
+    "SILVER": 0.00053,
+    "GOLD": 0.00044,
+    "PLATINUM": 0.00044,
+    "DIAMOND": 0.00044
    }
   },
   "prefill": {}
@@ -4705,14 +4705,14 @@
   ],
   "price": {
    "unit": "track",
-   "usd": 0.001,
+   "usd": 0.0004,
    "tiers": {
-    "FREE": 0.001,
-    "BRONZE": 0.0008,
-    "SILVER": 0.0007,
-    "GOLD": 0.0006,
-    "PLATINUM": 0.0006,
-    "DIAMOND": 0.0006
+    "FREE": 0.0004,
+    "BRONZE": 0.00032,
+    "SILVER": 0.00028,
+    "GOLD": 0.00024,
+    "PLATINUM": 0.00024,
+    "DIAMOND": 0.00024
    }
   },
   "prefill": {
@@ -4735,14 +4735,14 @@
   ],
   "price": {
    "unit": "game",
-   "usd": 0.003,
+   "usd": 0.00234,
    "tiers": {
-    "FREE": 0.003,
-    "BRONZE": 0.0024,
-    "SILVER": 0.0021,
-    "GOLD": 0.0018,
-    "PLATINUM": 0.0018,
-    "DIAMOND": 0.0018
+    "FREE": 0.00234,
+    "BRONZE": 0.00207,
+    "SILVER": 0.00171,
+    "GOLD": 0.00135,
+    "PLATINUM": 0.00135,
+    "DIAMOND": 0.00135
    }
   },
   "prefill": {}
@@ -4761,14 +4761,14 @@
   ],
   "price": {
    "unit": "listing",
-   "usd": 0.002,
+   "usd": 0.00081,
    "tiers": {
-    "FREE": 0.002,
-    "BRONZE": 0.0016,
-    "SILVER": 0.0014,
-    "GOLD": 0.0012,
-    "PLATINUM": 0.0012,
-    "DIAMOND": 0.0012
+    "FREE": 0.00081,
+    "BRONZE": 0.00078,
+    "SILVER": 0.00069,
+    "GOLD": 0.00061,
+    "PLATINUM": 0.00061,
+    "DIAMOND": 0.00061
    }
   },
   "prefill": {}
@@ -4844,14 +4844,514 @@
   "categories": [],
   "price": {
    "unit": "Result",
-   "usd": 0.0002,
+   "usd": 0.00017,
    "tiers": {
-    "FREE": 0.0002
+    "FREE": 0.00017
    }
   },
   "prefill": {
    "appIds": [
     "570"
+   ]
+  }
+ },
+ "indeed-jobs-scraper": {
+  "name": "indeed-jobs-scraper",
+  "title": "Indeed Jobs Scraper - New Jobs Monitor, Deep Search",
+  "description": "Indeed Jobs Scraper returns job postings in 30 countries with full descriptions, salary ranges, company data and posting dates, from $0.019 per 1,000 jobs. Monitor mode saves and charges only jobs not delivered before. Deep search goes past Indeed's ~800 results per search. No login.",
+  "url": "https://apify.com/webdatatools/indeed-jobs-scraper",
+  "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/1o1Aj5GdADHQnlL35-actor-Bbh5pRkACDt4IMNQe-ti7hXLvLcM-indeed-jobs-scraper.png",
+  "users30": 1,
+  "runs": 142,
+  "categories": [
+   "JOBS",
+   "LEAD_GENERATION"
+  ],
+  "price": {
+   "unit": "apify-default-dataset-item",
+   "usd": 0.000024,
+   "tiers": {
+    "FREE": 0.000024,
+    "BRONZE": 0.000024,
+    "SILVER": 0.000019,
+    "GOLD": 0.000019,
+    "PLATINUM": 0.000019,
+    "DIAMOND": 0.000019
+   }
+  },
+  "prefill": {
+   "queries": [
+    "python developer"
+   ],
+   "location": "Remote",
+   "maxItems": 50,
+   "proxyConfiguration": {
+    "useApifyProxy": true
+   }
+  }
+ },
+ "hellowork-jobs-scraper": {
+  "name": "hellowork-jobs-scraper",
+  "title": "HelloWork Jobs Scraper (France Jobs, Salaries, Agencies)",
+  "description": "Scrape HelloWork France job offers by keyword and location: title, company, contract, salary as numbers, remote work, match type, plus a free market snapshot of the whole search (contract, agency vs direct employer, experience).",
+  "url": "https://apify.com/webdatatools/hellowork-jobs-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 38,
+  "categories": [
+   "JOBS",
+   "LEAD_GENERATION",
+   "BUSINESS"
+  ],
+  "price": {
+   "unit": "job",
+   "usd": 0.0007,
+   "tiers": {
+    "FREE": 0.0007,
+    "BRONZE": 0.0007,
+    "SILVER": 0.0007,
+    "GOLD": 0.00068,
+    "PLATINUM": 0.00068,
+    "DIAMOND": 0.00068
+   }
+  },
+  "prefill": {
+   "keywords": "comptable",
+   "location": "Lyon",
+   "monitorName": "default"
+  }
+ },
+ "allabolag-company-scraper": {
+  "name": "allabolag-company-scraper",
+  "title": "Allabolag Scraper: Swedish Company Data & Market Counts",
+  "description": "Scrape Swedish companies from allabolag.se by SNI code, county, size, revenue or org number: revenue, profit, employees, phone, address, board, F-skatt/VAT, 5 years of accounts, plus a free count of the whole search by county, size and revenue.",
+  "url": "https://apify.com/webdatatools/allabolag-company-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 54,
+  "categories": [
+   "LEAD_GENERATION",
+   "BUSINESS"
+  ],
+  "price": {
+   "unit": "Company",
+   "usd": 0.00035,
+   "tiers": {
+    "FREE": 0.00035,
+    "BRONZE": 0.00032,
+    "SILVER": 0.00029,
+    "GOLD": 0.00027,
+    "PLATINUM": 0.00027,
+    "DIAMOND": 0.00027
+   }
+  },
+  "prefill": {
+   "industryCodes": [
+    "56.110"
+   ],
+   "location": "Uppsala",
+   "maxResults": 20
+  }
+ },
+ "infostud-jobs-scraper": {
+  "name": "infostud-jobs-scraper",
+  "title": "Poslovi Infostud Jobs Scraper (Serbia Jobs, Salaries)",
+  "description": "Scrape Poslovi Infostud (Serbia's largest job board) by keyword, town and category: title, company, salary as numbers, remote/hybrid, posting and expiry dates, plus a free market snapshot of the whole search and an only-new-jobs monitor.",
+  "url": "https://apify.com/webdatatools/infostud-jobs-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 41,
+  "categories": [
+   "JOBS",
+   "LEAD_GENERATION",
+   "BUSINESS"
+  ],
+  "price": {
+   "unit": "Job",
+   "usd": 0.0007,
+   "tiers": {
+    "FREE": 0.0007,
+    "BRONZE": 0.0007,
+    "SILVER": 0.0006,
+    "GOLD": 0.00044,
+    "PLATINUM": 0.00044,
+    "DIAMOND": 0.00044
+   }
+  },
+  "prefill": {
+   "keywords": "programer",
+   "cities": [],
+   "monitorName": "default"
+  }
+ },
+ "cardekho-used-cars-scraper": {
+  "name": "cardekho-used-cars-scraper",
+  "title": "CarDekho Used Cars Scraper: India Car Prices & Market Counts",
+  "description": "Scrape used cars from CarDekho.com by city, brand or model, fuel, gearbox, body, owners and price: INR price, market price, km, year, dealer, EMI, photos and specs, plus a free count of the whole search by price band, brand, model, fuel and owners.",
+  "url": "https://apify.com/webdatatools/cardekho-used-cars-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 42,
+  "categories": [
+   "ECOMMERCE",
+   "LEAD_GENERATION"
+  ],
+  "price": {
+   "unit": "Car",
+   "usd": 0.00115,
+   "tiers": {
+    "FREE": 0.00115,
+    "BRONZE": 0.00088,
+    "SILVER": 0.00086,
+    "GOLD": 0.00084,
+    "PLATINUM": 0.00084,
+    "DIAMOND": 0.00084
+   }
+  },
+  "prefill": {
+   "city": "Mumbai",
+   "brands": [
+    "hyundai"
+   ],
+   "maxResults": 25
+  }
+ },
+ "carsensor-used-cars-scraper": {
+  "name": "carsensor-used-cars-scraper",
+  "title": "Carsensor Japan Used Cars Scraper (カーセンサー)",
+  "description": "Scrape used cars from Carsensor (carsensor.net) by maker, model, prefecture, year, mileage and price: JPY total/base price, mileage, shaken, repair history, dealer, photos, optional specs, plus a free whole-search count by region, prefecture, maker, model and generation.",
+  "url": "https://apify.com/webdatatools/carsensor-used-cars-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 28,
+  "categories": [
+   "ECOMMERCE",
+   "LEAD_GENERATION"
+  ],
+  "price": {
+   "unit": "Car",
+   "usd": 0.00098,
+   "tiers": {
+    "FREE": 0.00098,
+    "BRONZE": 0.000245,
+    "SILVER": 0.000228,
+    "GOLD": 0.00022,
+    "PLATINUM": 0.00022,
+    "DIAMOND": 0.00022
+   }
+  },
+  "prefill": {
+   "makers": [
+    "toyota"
+   ]
+  }
+ },
+ "mynavi-tenshoku-jobs-scraper": {
+  "name": "mynavi-tenshoku-jobs-scraper",
+  "title": "Mynavi Tenshoku Jobs Scraper (Japan Jobs, Salaries)",
+  "description": "Scrape Mynavi Tenshoku (マイナビ転職) jobs in Japan by keyword, prefecture, occupation and conditions: title, company, salary and first-year income in yen, tags in English, plus a free market snapshot of the whole search.",
+  "url": "https://apify.com/webdatatools/mynavi-tenshoku-jobs-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 33,
+  "categories": [
+   "JOBS",
+   "LEAD_GENERATION",
+   "BUSINESS"
+  ],
+  "price": {
+   "unit": "Job",
+   "usd": 0.00052,
+   "tiers": {
+    "FREE": 0.00052,
+    "BRONZE": 0.00052,
+    "SILVER": 0.00052,
+    "GOLD": 0.00051,
+    "PLATINUM": 0.00051,
+    "DIAMOND": 0.00051
+   }
+  },
+  "prefill": {
+   "keywords": "エンジニア"
+  }
+ },
+ "doda-jobs-scraper": {
+  "name": "doda-jobs-scraper",
+  "title": "doda Jobs Scraper (Japan Jobs, Salaries)",
+  "description": "Scrape doda.jp (デューダ) jobs in Japan by keyword, prefecture, occupation, industry and conditions: title, company, yen salary, stations, job text, optional full job pages, plus a free market snapshot of the whole search.",
+  "url": "https://apify.com/webdatatools/doda-jobs-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 43,
+  "categories": [
+   "JOBS",
+   "LEAD_GENERATION",
+   "BUSINESS"
+  ],
+  "price": {
+   "unit": "Job",
+   "usd": 0.00044,
+   "tiers": {
+    "FREE": 0.00044,
+    "BRONZE": 0.0004,
+    "SILVER": 0.00035,
+    "GOLD": 0.0003,
+    "PLATINUM": 0.0003,
+    "DIAMOND": 0.0003
+   }
+  },
+  "prefill": {
+   "keywords": "エンジニア"
+  }
+ },
+ "taiwan-591-property-scraper": {
+  "name": "taiwan-591-property-scraper",
+  "title": "591.com.tw Scraper: Taiwan Rent and Sale with Market Counts",
+  "description": "Scrape 591.com.tw rentals (租屋) and homes for sale (售屋) by city, district, kind and price: rent or price, area in ping, layout, floor, address, tags, plus a free whole-search count by district, kind and price band. Optional details, only-new mode.",
+  "url": "https://apify.com/webdatatools/taiwan-591-property-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 180,
+  "categories": [
+   "REAL_ESTATE",
+   "LEAD_GENERATION"
+  ],
+  "price": {
+   "unit": "Property listing",
+   "usd": 0.00087,
+   "tiers": {
+    "FREE": 0.00087,
+    "BRONZE": 0.00069,
+    "SILVER": 0.00064,
+    "GOLD": 0.00061,
+    "PLATINUM": 0.00061,
+    "DIAMOND": 0.00061
+   }
+  },
+  "prefill": {
+   "regions": [
+    "台北市"
+   ]
+  }
+ },
+ "kufar-scraper": {
+  "name": "kufar-scraper",
+  "title": "Kufar Scraper: Belarus Classifieds, Prices & Market Counts",
+  "description": "Scrape Kufar.by adverts (phones, cars, flats, anything) by URL, keyword, category, region, price, seller type or condition: price in BYN, USD, EUR, RUB, attributes, address, GPS and photos, plus free whole-search counts by section, region, seller type, condition and price band.",
+  "url": "https://apify.com/webdatatools/kufar-scraper",
+  "icon": null,
+  "users30": 1,
+  "runs": 58,
+  "categories": [
+   "ECOMMERCE",
+   "REAL_ESTATE",
+   "LEAD_GENERATION"
+  ],
+  "price": {
+   "unit": "Advert",
+   "usd": 0.00106,
+   "tiers": {
+    "FREE": 0.00106,
+    "BRONZE": 0.00105,
+    "SILVER": 0.00104,
+    "GOLD": 0.00103,
+    "PLATINUM": 0.00103,
+    "DIAMOND": 0.00103
+   }
+  },
+  "prefill": {
+   "searchUrls": [
+    "https://www.kufar.by/l/minsk/mobilnye-telefony"
+   ],
+   "maxResults": 50
+  }
+ },
+ "md999-classifieds-scraper": {
+  "name": "md999-classifieds-scraper",
+  "title": "999.md Scraper: Moldova Classifieds, Prices & Market Counts",
+  "description": "Scrape 999.md adverts (cars, flats, jobs, anything) by URL, keyword, category, region, seller type or price: price in EUR, MDL and USD, the site's own price history, characteristics, photos, plus free whole-search counts by every filter and price band.",
+  "url": "https://apify.com/webdatatools/md999-classifieds-scraper",
+  "icon": null,
+  "users30": 1,
+  "runs": 73,
+  "categories": [
+   "ECOMMERCE",
+   "REAL_ESTATE",
+   "LEAD_GENERATION"
+  ],
+  "price": {
+   "unit": "Advert",
+   "usd": 0.0153,
+   "tiers": {
+    "FREE": 0.0153,
+    "BRONZE": 0.0131,
+    "SILVER": 0.0118,
+    "GOLD": 0.0109,
+    "PLATINUM": 0.0109,
+    "DIAMOND": 0.0109
+   }
+  },
+  "prefill": {
+   "searchUrls": [
+    "https://999.md/ru/list/transport/cars"
+   ]
+  }
+ },
+ "chotot-scraper": {
+  "name": "chotot-scraper",
+  "title": "Chợ Tốt Scraper: Vietnam Classifieds, Prices & Market Counts",
+  "description": "Scrape Chợ Tốt (chotot.com, xe.chotot.com, Nhà Tốt) adverts by URL, keyword, category, province, district, price or seller type: VND price, earlier price, attributes, GPS, photos, plus free whole-search counts by province, brand and price band. $0.70–0.88 per 1,000 ads.",
+  "url": "https://apify.com/webdatatools/chotot-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 45,
+  "categories": [
+   "ECOMMERCE",
+   "REAL_ESTATE",
+   "LEAD_GENERATION"
+  ],
+  "price": {
+   "unit": "Advert",
+   "usd": 0.00088,
+   "tiers": {
+    "FREE": 0.00088,
+    "BRONZE": 0.00088,
+    "SILVER": 0.00079,
+    "GOLD": 0.0007,
+    "PLATINUM": 0.0007,
+    "DIAMOND": 0.0007
+   }
+  },
+  "prefill": {
+   "searchUrls": [
+    "https://xe.chotot.com/mua-ban-oto-tp-ho-chi-minh"
+   ],
+   "maxResults": 50
+  }
+ },
+ "polovniautomobili-scraper": {
+  "name": "polovniautomobili-scraper",
+  "title": "Polovni Automobili Scraper: Serbia Car Ads & Market Counts",
+  "description": "Scrape Polovni Automobili (polovniautomobili.com) car, motorcycle, van, truck and tractor ads by URL, brand, model, price, year, fuel or region: EUR price, earlier price, specs, dealer and photos, plus free whole-search counts by brand, region, fuel and price band.",
+  "url": "https://apify.com/webdatatools/polovniautomobili-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 34,
+  "categories": [
+   "ECOMMERCE",
+   "LEAD_GENERATION"
+  ],
+  "price": {
+   "unit": "Advert",
+   "usd": 0.0012,
+   "tiers": {
+    "FREE": 0.0012,
+    "BRONZE": 0.00088,
+    "SILVER": 0.00088,
+    "GOLD": 0.00087,
+    "PLATINUM": 0.00087,
+    "DIAMOND": 0.00087
+   }
+  },
+  "prefill": {
+   "searchUrls": [
+    "https://www.polovniautomobili.com/auto-oglasi/pretraga?brand=Volkswagen&model%5B%5D=Golf"
+   ],
+   "maxResults": 50
+  }
+ },
+ "sslv-scraper": {
+  "name": "sslv-scraper",
+  "title": "SS.lv Scraper: Latvia Classifieds, Prices & Market Counts",
+  "description": "Scrape SS.lv / SS.com adverts (cars, flats, houses, jobs, anything) by category URL or keyword: price, price per m², listing columns, category, photos, optional full text, GPS and date, plus free counts of every subcategory and new adverts today and in 5 days.",
+  "url": "https://apify.com/webdatatools/sslv-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 84,
+  "categories": [
+   "ECOMMERCE",
+   "REAL_ESTATE",
+   "LEAD_GENERATION"
+  ],
+  "price": {
+   "unit": "Advert",
+   "usd": 0.0007,
+   "tiers": {
+    "FREE": 0.0007,
+    "BRONZE": 0.000175,
+    "SILVER": 0.000167,
+    "GOLD": 0.000158,
+    "PLATINUM": 0.000158,
+    "DIAMOND": 0.000158
+   }
+  },
+  "prefill": {
+   "startUrls": [
+    "https://www.ss.lv/lv/transport/cars/volkswagen/"
+   ],
+   "maxResults": 50
+  }
+ },
+ "pakwheels-scraper": {
+  "name": "pakwheels-scraper",
+  "title": "PakWheels Scraper: Pakistan Used Cars, Prices & Market Counts",
+  "description": "Scrape PakWheels used cars and bikes in Pakistan by search URL or filters: price in PKR, make, model, version, year, km, engine, city, seller type, optional ad details, plus free whole-search counts by city, make, model and more.",
+  "url": "https://apify.com/webdatatools/pakwheels-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 50,
+  "categories": [
+   "ECOMMERCE",
+   "LEAD_GENERATION",
+   "AUTOMATION"
+  ],
+  "price": {
+   "unit": "Ad",
+   "usd": 0.0008,
+   "tiers": {
+    "FREE": 0.0008,
+    "BRONZE": 0.00072,
+    "SILVER": 0.00059,
+    "GOLD": 0.00043,
+    "PLATINUM": 0.00043,
+    "DIAMOND": 0.00043
+   }
+  },
+  "prefill": {
+   "startUrls": [
+    {
+     "url": "https://www.pakwheels.com/used-cars/search/-/mk_honda/md_civic/ct_lahore/"
+    }
+   ]
+  }
+ },
+ "drom-cars-scraper": {
+  "name": "drom-cars-scraper",
+  "title": "Drom.ru Scraper: Russia Car Ads & Market Counts",
+  "description": "Scrape Drom.ru (auto.drom.ru) car ads by search URL, make, model, city, region, price, year or mileage: RUB price, Drom price rating, specs, city, dealer, photos, optional description and market price, plus free whole-search counts by seller, gearbox, fuel, drive and region.",
+  "url": "https://apify.com/webdatatools/drom-cars-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 53,
+  "categories": [
+   "ECOMMERCE",
+   "LEAD_GENERATION"
+  ],
+  "price": {
+   "unit": "Advert",
+   "usd": 0.00175,
+   "tiers": {
+    "FREE": 0.00175,
+    "BRONZE": 0.0015,
+    "SILVER": 0.00122,
+    "GOLD": 0.00104,
+    "PLATINUM": 0.00104,
+    "DIAMOND": 0.00104
+   }
+  },
+  "prefill": {
+   "searchUrls": [
+    "https://auto.drom.ru/toyota/camry/"
    ]
   }
  }
