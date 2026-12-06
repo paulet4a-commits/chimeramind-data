@@ -5354,5 +5354,68 @@
     "https://auto.drom.ru/toyota/camry/"
    ]
   }
+ },
+ "carwow-scraper": {
+  "name": "carwow-scraper",
+  "title": "Carwow Scraper: UK Used & New Car Prices & Counts",
+  "description": "Scrape Carwow UK stock cars (used, nearly new and new) by search URL or filters: price, RRP saving, deal score, make, model, derivative, year, mileage, fuel, gearbox, dealer town, plus free whole-search counts by model, fuel, body, gearbox, price and mileage band.",
+  "url": "https://apify.com/webdatatools/carwow-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 45,
+  "categories": [
+   "ECOMMERCE",
+   "LEAD_GENERATION",
+   "AUTOMATION"
+  ],
+  "price": {
+   "unit": "Car",
+   "usd": 0.0044,
+   "tiers": {
+    "FREE": 0.0044,
+    "BRONZE": 0.00377,
+    "SILVER": 0.0032,
+    "GOLD": 0.0026,
+    "PLATINUM": 0.0026,
+    "DIAMOND": 0.0026
+   }
+  },
+  "prefill": {
+   "startUrls": [
+    {
+     "url": "https://quotes.carwow.co.uk/stock_cars?vehicle_state_group=used&brand_slug=volkswagen&model_slug=golf"
+    }
+   ]
+  }
+ },
+ "autohero-scraper": {
+  "name": "autohero-scraper",
+  "title": "Autohero Scraper: Used Cars, Price Drops & Market Counts",
+  "description": "Scrape Autohero used cars in 9 European countries by make, model, price, year, mileage, fuel or gearbox: price, price drops, financing, specs, body, colour, accidents, damages, owners and branch, plus free whole-search counts by make, fuel, body, price and year.",
+  "url": "https://apify.com/webdatatools/autohero-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 35,
+  "categories": [
+   "ECOMMERCE",
+   "LEAD_GENERATION"
+  ],
+  "price": {
+   "unit": "Car",
+   "usd": 0.0011,
+   "tiers": {
+    "FREE": 0.0011,
+    "BRONZE": 0.0009,
+    "SILVER": 0.00085,
+    "GOLD": 0.0008,
+    "PLATINUM": 0.0008,
+    "DIAMOND": 0.0008
+   }
+  },
+  "prefill": {
+   "countries": [
+    "de"
+   ]
+  }
  }
 }
