@@ -5417,5 +5417,69 @@
     "de"
    ]
   }
+ },
+ "taiwan-8891-cars-scraper": {
+  "name": "taiwan-8891-cars-scraper",
+  "title": "8891 Taiwan Used Cars Scraper: Prices & Market Counts",
+  "description": "Scrape 8891 (Taiwan) used cars by search URL or filters: price in TWD, mileage, year, engine, gearbox, colour, region, views, dealer badges, video, post dates in English, plus free whole-search counts by make, model, region, price, year, fuel and body.",
+  "url": "https://apify.com/webdatatools/taiwan-8891-cars-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 22,
+  "categories": [
+   "ECOMMERCE",
+   "LEAD_GENERATION",
+   "AUTOMATION"
+  ],
+  "price": {
+   "unit": "Car",
+   "usd": 0.0013,
+   "tiers": {
+    "FREE": 0.0013,
+    "BRONZE": 0.00087,
+    "SILVER": 0.00087,
+    "GOLD": 0.00087,
+    "PLATINUM": 0.00087,
+    "DIAMOND": 0.00087
+   }
+  },
+  "prefill": {
+   "startUrls": [
+    {
+     "url": "https://auto.8891.com.tw/toyota/camry"
+    }
+   ]
+  }
+ },
+ "ruten-scraper": {
+  "name": "ruten-scraper",
+  "title": "Ruten Scraper: Taiwan Marketplace Products, Prices & Sales",
+  "description": "Scrape Ruten (露天市集, ruten.com.tw) by keyword, search URL or category: TWD price, stock, units sold, watchers, photos, shipping fees, payment, seller credit and completion rate, plus free whole-search counts by category, condition, price band, seller type and delivery.",
+  "url": "https://apify.com/webdatatools/ruten-scraper",
+  "icon": null,
+  "users30": 0,
+  "runs": 37,
+  "categories": [
+   "ECOMMERCE",
+   "LEAD_GENERATION",
+   "AUTOMATION"
+  ],
+  "price": {
+   "unit": "Product row",
+   "usd": 0.0017,
+   "tiers": {
+    "FREE": 0.0017,
+    "BRONZE": 0.0017,
+    "SILVER": 0.0017,
+    "GOLD": 0.0017,
+    "PLATINUM": 0.0017,
+    "DIAMOND": 0.0017
+   }
+  },
+  "prefill": {
+   "searchQueries": [
+    "樂高"
+   ]
+  }
  }
 }
