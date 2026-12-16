@@ -11,6 +11,7 @@ import { validateData, hash } from './src/quality.mjs';
 import { QUICKSTARTS, n8nStarter } from './src/quickstarts.mjs';
 import { comparisonFrame } from './src/export-comparison.mjs';
 import { firstRun } from './src/first-run.mjs';
+import { linkedInSheet, columns as postColumns } from './src/linkedin-sheet.mjs';
 import { distributionManifest } from './src/distribution.mjs';
 import { agentAccess, agentIndex } from './src/agent-access.mjs';
 
@@ -102,6 +103,8 @@ const home = `<div class="wrap"><section class="hero"><div><div class="kicker">C
 write('index.html', page({ path: '/', title: `${SITE.name} — ${SITE.tagline}`, description: 'Monitor LinkedIn posts, Markdown pages, Lazada prices and Taipei rentals with Apify, n8n and Make. Small starter inputs, output checks and transparent event pricing.', body: home, actors, jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.origin }] }));
 
 // Intent-specific pages provide a stable path for acquisition measurement.
+write('templates/linkedin-posts-to-sheets.n8n.json', JSON.stringify(linkedInSheet(), null, 2) + '\n');
+write('templates/linkedin-posts-headers.csv', postColumns.join(',') + '\r\n');
 for (const r of QUICKSTARTS) {
     const a = actors[r.actor];
     if (!a) throw new Error(`Missing starter Actor: ${r.actor}`);
@@ -112,6 +115,7 @@ for (const r of QUICKSTARTS) {
     write(`start/${r.slug}/index.html`, page({ path: route, title: `${r.title} | ${SITE.name}`, description: r.description, actors,
         body: `<main class="wrap"><div class="crumbs"><a href="/">Home</a> / Get started</div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">Small first run</div><h1>${esc(r.title)}</h1><p class="lede">${esc(r.description)}</p></div></section><article class="prose">
 ${r.key ? '<p><a href="#compare">Already have two exports? Compare them locally ↓</a></p>' : ''}
+${r.actor === 'linkedin-company-posts-scraper' ? '<p><a href="/guides/linkedin-company-posts/#set-up-the-google-sheets-workflow">Update a Google Sheet with n8n</a> · Get the workflow and sheet headers.</p>' : ''}
 <h2>1. Copy the starter input</h2><p>Use this bounded input for your first run. It is a recipe, not recorded output. <a href="/templates/${r.slug}.input.json" download>Download input JSON</a></p><pre id="starter-input"><code>${esc(JSON.stringify(r.input, null, 2))}</code></pre><p><button class="btn" type="button" data-copy-input hidden>Copy input JSON</button> <span data-copy-status role="status"></span></p>
 <h2>2. Open the Actor and review your budget</h2><p>Open the Actor, switch Input to JSON and paste the input above. Review the Pricing tab and set Maximum cost per run before you start. The link does not start a paid run.</p><p class="cta-row"><a class="btn" href="${esc(destination)}">Open ${esc(a.title)} →</a></p>
 <h2>3. Check the result before exporting</h2><p>${esc(r.check)}</p><p>Export the successful dataset as JSON, CSV or Excel. <a href="/guides/${r.guide}/">Read the full guide</a> for field meanings and the next step.</p>

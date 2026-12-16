@@ -1,14 +1,25 @@
 ---
-title: LinkedIn Company Posts Scraper for n8n and Make
-h1: Track new LinkedIn company posts
+title: LinkedIn Company Posts to Google Sheets with n8n
+h1: Track LinkedIn company posts in Google Sheets
 short: LinkedIn company posts
 kicker: Company research
 actor: linkedin-company-posts-scraper
-description: Export recent posts from one public company page. Use the post ID to keep your spreadsheet free of duplicates.
+description: Download a manual n8n workflow to update one Google Sheets row per public LinkedIn company post. Keep long IDs intact and track reaction and comment counts.
 updated: 2026-12-16
 ---
 
 A weekly company update is easier to review when each post appears once. Start with one organization and a small spreadsheet. [Download the input or the n8n workflow](/start/linkedin-company-posts/).
+
+## Set up the Google Sheets workflow
+
+[Download the n8n workflow](/templates/linkedin-posts-to-sheets.n8n.json) and [the CSV header row](/templates/linkedin-posts-headers.csv). If the JSON opens in your browser, save the file. Importing it leaves the workflow inactive. Each manual execution can incur Apify charges.
+
+1. Import the CSV into a new, dedicated Google Sheets tab. Keep the seven headers in row 1. Leave the rows below empty.
+2. Import the JSON into n8n. In the final Google Sheets node, connect your account and select the spreadsheet and tab. Choose **Append or Update Row**, match on `postKey` and keep the values in raw format.
+3. In the HTTP Request node, select an n8n HTTP Header Auth credential for Apify. Store the bearer value in that credential. Replace the sample company in the JSON body. The request sets `maxTotalChargeUsd` to 0.10. Review current pricing and keep your first test small.
+4. Execute once. Open a post link from the sheet and verify the counts. A second run with the same post should update its row. Run one sync at a time. Check Apify after a timeout before retrying.
+
+The workflow prefixes each ID with `li:` to preserve its digits. It stores the latest visible text and counts and leaves absent posts in place. An invalid or duplicate ID stops the batch before the sheet update. A write failure may leave a partial spreadsheet. Check the dataset before retrying. Use [the local export comparison](/start/linkedin-company-posts/#compare) for a before-and-after report.
 
 ## Check the first export
 
