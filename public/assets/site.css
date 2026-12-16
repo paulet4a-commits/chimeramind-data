@@ -178,3 +178,10 @@ footer.site a { color: var(--ink-2); }
     .reveal { opacity: 1; transform: none; }
     .card, .btn { transition: none; }
 }
+
+.monitor input { display: block; width: 100%; min-width: 0; margin-top: 6px; padding: 10px; background: var(--card); color: var(--ink); border: 1px solid var(--rule); border-radius: 4px; font: 16px var(--sans); }
+.monitor .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 265px), 1fr)); }
+.monitor .card h3 { margin: 0; }
+.monitor .card .btn { color: var(--paper); margin-top: auto; text-align: center; }
+.monitor [role=status] { overflow-wrap: anywhere; color: var(--ink-2); }
+.monitor a[id]:not([href]) { color: var(--ink-3); text-decoration: none; }

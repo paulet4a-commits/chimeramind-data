@@ -1,4 +1,5 @@
 export const WORKFLOWS = [
+    { slug: 'news-monitor', title: 'Google News and press release monitor', description: 'Track a company or topic across Google News, PR Newswire and GlobeNewswire. Build two 24-hour searches and combine their results into one CSV.', actors: ['google-news-scraper', 'press-release-monitor'] },
     { slug: 'lead', title: 'Lead research', description: 'Build a local business list, discover contact channels, check email addresses and enrich company profiles.', actors: ['google-maps-scraper', 'contact-extractor', 'email-validator', 'company-360'] },
     { slug: 'rag', title: 'RAG knowledge pipeline', description: 'Discover pages, extract website content, split text into chunks and prepare an llms.txt entry point.', actors: ['sitemap-extractor', 'website-to-markdown', 'rag-text-chunker', 'llms-txt-generator'] },
     { slug: 'seo', title: 'SEO audit workflow', description: 'Collect page URLs, audit on-page SEO, inspect structured data and measure Core Web Vitals.', actors: ['sitemap-extractor', 'seo-page-audit', 'structured-data-extractor', 'core-web-vitals-audit'] },

@@ -1,14 +1,16 @@
 ---
 title: PR Newswire API Alternative: Press Release Monitor
-h1: PR Newswire, Business Wire and GlobeNewswire releases in one keyword-filtered feed
+h1: Monitor PR Newswire and GlobeNewswire releases by keyword
 short: Press release monitor
 kicker: News & competitor monitoring
 actor: press-release-monitor
-description: Get PR Newswire, Business Wire and GlobeNewswire releases from their public RSS feeds as keyword-filtered rows. Not an official vendor API.
-updated: 2026-11-07
+description: Filter PR Newswire and GlobeNewswire feeds by keyword, add Business Wire optionally and skip previously delivered releases on scheduled runs.
+updated: 2026-12-16
 ---
 
-If you are looking for a **PR Newswire API**, a **Business Wire API** or a **GlobeNewswire API**, this guide covers a practical alternative: **Press Release Monitor**, an Apify Actor that reads the public RSS feeds of the three wires and returns one row per press release, filtered by the keywords you choose. It is not an official vendor API. It reads the public feeds the wires publish, so you can search a **press release API**-style feed without writing a scraper.
+**Press Release Monitor** reads public RSS feeds from PR Newswire and GlobeNewswire by default. Add Business Wire to the sources if needed. Its feed can be sparse or empty. The Actor returns one row per matching release and works independently of the wires’ official APIs.
+
+[Build a Google News and press release watchlist](/workflows/news-monitor/) with two bounded JSON inputs and a local CSV merger.
 
 ## What you get
 
@@ -23,7 +25,7 @@ Each row is one press release with these fields:
 - `body`: up to 8,000 characters of full text, only when **Fetch full release text** is on
 - `guid`, `error` and `scrapedAt`
 
-`error` is set only on a row that stands for a wire whose feed could not be read. The other wires still return their rows. A sample row:
+Check the run’s `OUTPUT` and `ERRORS` records for failed feeds. The other wires can still return releases.
 
 {{sample}}
 
@@ -61,7 +63,7 @@ The README states that the Actor is pay-per-event and callable through the Apify
 
 ## How much does it cost?
 
-Press Release Monitor charges per release row: **$0.001 per row, which is $1 per 1,000 releases**, plus a negligible actor-start fee. Current event rates by Apify plan:
+The Free plan rate is **{{price}}** plus Actor Start fees. Compare primary event rates across plans below.
 
 {{pricing}}
 
@@ -71,7 +73,7 @@ Set **Maximum cost per run** and the Actor trims the collected releases, newest 
 
 | Option | Good at | Watch out for |
 |---|---|---|
-| **This Actor** | Three wires in one run, keyword filter, flat rows, schedule, webhook and export | Reads only the latest feed entries (the README says PR Newswire and GlobeNewswire feeds hold up to 20, Business Wire 30 to 50); it is a live monitor, not a historical archive |
+| **This Actor** | Two default wires, optional Business Wire, keyword filters, saved watchlists and structured export | Feeds hold recent items only. Older releases can drop out between runs. |
 | A wire's own website | Reading any release in full in a browser | Manual; no keyword alerts and no structured export |
 | Google Alerts | Simple email alerts | The README notes it indexes with a delay and sends email rather than a dataset |
 | Paid PR databases or media monitoring | Searchable archives, usually a subscription | Check what the vendor covers and what it costs before you commit |
@@ -83,7 +85,7 @@ Set **Maximum cost per run** and the Actor trims the collected releases, newest 
 This guide does not confirm whether PR Newswire offers an API. What the Actor does is read PR Newswire's public RSS feed. To get PR Newswire releases, select the PR Newswire source and run the Actor. Release pages are fetched only when **Fetch full release text** is on.
 
 ### Is there a Business Wire API?
-The same applies: this guide does not confirm a Business Wire API. The Actor reads Business Wire's public RSS feed. Its `body` is always null, because the README says businesswire.com returns HTTP 403 to non-browser requests, so the Actor never fetches Business Wire release pages.
+This Actor reads the public RSS feed when you add `businesswire` to `sources`. Coverage can be limited. Check the run summary for missing feeds.
 
 ### Is this the full wire archive?
 No. Each feed holds only the wire's most recent releases. Run the Actor on a schedule with **Only releases from the last N hours** to build your own history over time.
@@ -98,7 +100,7 @@ The README says their RSS feeds do not publish a standard category tag on releas
 No. The README says the Actor needs no API key.
 
 ### How do I avoid getting the same release twice?
-Use **Only releases from the last N hours** on a schedule. Results are also deduped by URL within a single run. The README does not describe deduplication across separate runs, so check overlap between runs yourself.
+Set `monitorStoreName` to a unique name such as `funding-releases`. Keep that name on later runs to skip releases the Actor remembers. Use a different name for each watchlist. The time filter alone can return duplicates across runs.
 
 ### Can I export the results?
 Yes. You can export JSON, CSV, Excel or HTML from the Output tab or through the API, and the dataset has ready-made Overview and Full detail views.
