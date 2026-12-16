@@ -36,6 +36,7 @@
 </div></header>
 <div class="ticker" aria-hidden="true"><div class="track"><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span></div></div>
 <main class="wrap"><div class="crumbs"><a href="/">Home</a> / Get started</div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">Small first run</div><h1>Track Lazada product prices in Malaysia</h1><p class="lede">Collect up to five listings from one Lazada search. Compare local prices by product ID without mixing currencies or sponsored placements.</p></div></section><article class="prose">
+<p><a href="#compare">Already have two exports? Compare them locally ↓</a></p>
 <h2>1. Copy the starter input</h2><p>Use this bounded input for your first run. It is a recipe, not recorded output. <a href="/templates/lazada-price-tracker.input.json" download>Download input JSON</a></p><pre id="starter-input"><code>{
   &quot;keywords&quot;: &quot;phone case&quot;,
   &quot;countries&quot;: &quot;MY&quot;,
@@ -46,6 +47,116 @@
 <h2>2. Open the Actor and review your budget</h2><p>Open the Actor, switch Input to JSON and paste the input above. Review the Pricing tab and set Maximum cost per run before you start. The link does not start a paid run.</p><p class="cta-row"><a class="btn" href="https://apify.com/webdatatools/lazada-scraper?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=repeat_use_20261216&amp;utm_content=%2Fstart%2Flazada-price-tracker%2F%3Astarter&amp;utm_term=lazada-scraper&amp;source_page=%2Fstart%2Flazada-price-tracker%2F&amp;source_actor=lazada-scraper">Open Lazada Product Scraper: Prices, Units Sold and Reviews →</a></p>
 <h2>3. Check the result before exporting</h2><p>Confirm the country, currency and product URL. Keep price and scrapedAt together. Use the item ID within a single marketplace to match later observations.</p><p>Export the successful dataset as JSON, CSV or Excel. <a href="/guides/lazada-price-tracker/">Read the full guide</a> for field meanings and the next step.</p>
 <h2>Know the limits</h2><p>Search results can rotate. A missing listing does not establish a stockout. Shipping, vouchers and selected variants can change the price at checkout.</p>
+<section id="compare"><h2>Compare two exports</h2><p>Match products by country and item ID. See price changes in local currency and percent. Use complete, successful runs with the same filters and limits. Files stay in your browser. Choose JSON arrays up to 8 MB and 20,000 rows each.</p>
+<iframe title="Compare two JSON exports locally" sandbox="allow-scripts allow-downloads" style="width:100%;height:clamp(260px,calc(660px - 65vw),390px);border:1px solid var(--rule);border-radius:12px" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;en&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#39;none&#39;; script-src &#39;sha256-bGu0/PfmeuJYPq9qZhzXt7SpDO+sNAqNJLMTwLIZ4Fc=&#39;; style-src &#39;unsafe-inline&#39;; form-action &#39;none&#39;; base-uri &#39;none&#39;&quot;&gt;
+&lt;style&gt;
+*{box-sizing:border-box}body{margin:0;background:#fbfaf6;color:#16150f;font:15px/1.5 system-ui,sans-serif;padding:16px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:12px}
+label{display:grid;gap:6px;min-width:0;font-weight:600}input{width:100%;min-width:0;border:1px dashed #898775;padding:10px;border-radius:8px;background:#f3f0e8}
+input::file-selector-button{font:inherit;border:0;background:none;font-weight:bold;color:#06664b;cursor:pointer}
+button,a{display:inline-block;font:inherit;font-weight:650;border:0;border-radius:7px;padding:10px 14px;cursor:pointer}
+button{background:#06664b;color:white}button:disabled{background:#605e54;cursor:default}a{color:#06664b}a[hidden]{display:none}
+p{margin:12px 0 0}#status{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;section&gt;&lt;label&gt;1 · Earlier JSON&lt;input type=&quot;file&quot; accept=&quot;.json,application/json&quot; id=&quot;before&quot;&gt;&lt;/label&gt;
+&lt;label&gt;2 · Later JSON&lt;input type=&quot;file&quot; accept=&quot;.json,application/json&quot; id=&quot;after&quot;&gt;&lt;/label&gt;&lt;/section&gt;
+&lt;p&gt;&lt;button id=&quot;run&quot; type=&quot;button&quot; disabled&gt;Compare files&lt;/button&gt; &lt;a id=&quot;save&quot; download=&quot;changes.json&quot; hidden&gt;Save report ↓&lt;/a&gt;&lt;/p&gt;
+&lt;p role=&quot;status&quot; id=&quot;status&quot;&gt;Select both exports from the same search or source.&lt;/p&gt;
+&lt;script&gt;(function bindComparison(kind, compare) {
+    const el = id =&gt; document.getElementById(id);
+    const status = el(&#39;status&#39;), link = el(&#39;save&#39;), button = el(&#39;run&#39;);
+    const inputs = [el(&#39;before&#39;), el(&#39;after&#39;)];
+    let blobURL;
+    function clear() {
+        link.hidden = true;
+        link.removeAttribute(&#39;href&#39;);
+        if (blobURL) URL.revokeObjectURL(blobURL);
+        blobURL = null;
+        status.textContent = &#39;Select both exports from the same search or source.&#39;;
+        button.disabled = !inputs.every(x =&gt; x.files.length);
+    }
+    for (const input of inputs) input.addEventListener(&#39;change&#39;,clear);
+    button.addEventListener(&#39;click&#39;,async () =&gt; {
+        clear();
+        button.disabled = true;
+        for (const input of inputs) input.disabled = true;
+        try {
+            const files = inputs.map(x=&gt;x.files[0]);
+            if (files.some(x=&gt;!x || x.size &gt; 8*1024*1024)) throw Error(&#39;Use two JSON files up to 8 MB each.&#39;);
+            const data = await Promise.all(files.map(async f=&gt;JSON.parse((await f.text()).replace(/^\uFEFF/,&#39;&#39;))));
+            const report = compare(kind,...data);
+            status.textContent = [report.added.length+&#39; new&#39;,report.changes.length+&#39; changed&#39;,report.unchanged+&#39; unchanged&#39;,report.absent.length+&#39; absent&#39;].join(&#39;  ·  &#39;);
+            blobURL = URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:&#39;application/json&#39;}));
+            link.href = blobURL;
+            link.hidden = false;
+        } catch (error) {
+            status.textContent = error instanceof SyntaxError ? &#39;Invalid JSON. Use the JSON array export, not JSONL or CSV.&#39; : error.message;
+        } finally {
+            for (const input of inputs) input.disabled = false;
+            button.disabled = false;
+        }
+    });
+})(&quot;itemId&quot;,function compareExports(kind, previous, current) {
+    const modes = {
+        postId: {key:[&#39;postId&#39;], fields:[&#39;text&#39;,&#39;reactions&#39;,&#39;comments&#39;]},
+        url: {key:[&#39;url&#39;], fields:[&#39;markdown&#39;]},
+        itemId: {key:[&#39;country&#39;,&#39;itemId&#39;], fields:[&#39;price&#39;], money:&#39;currency&#39;},
+        listingId: {key:[&#39;type&#39;,&#39;listingId&#39;], fields:[&#39;priceTwd&#39;]},
+    };
+    if (!Object.hasOwn(modes,kind)) throw Error(&#39;Choose a supported export.&#39;);
+    const mode = modes[kind];
+    const str = x =&gt; typeof x === &#39;string&#39; &amp;&amp; x.trim().length &gt; 0;
+    const index = (data, label) =&gt; {
+        if (!Array.isArray(data) || !data.length || data.length &gt; 20000)
+            throw Error(label + &#39; needs a JSON array with 1 to 20,000 rows.&#39;);
+        const out = new Map();
+        for (const [i,r] of data.entries()) {
+            const fail = reason =&gt; { throw Error(label + &#39; row &#39; + (i+1) + &#39; · &#39; + reason); };
+            if (!r || typeof r !== &#39;object&#39; || Array.isArray(r) || r.error || r.errorCode || r.partial === true)
+                fail(&#39;Check run errors or partial output first.&#39;);
+            const id = mode.key.map(k =&gt; {
+                if (str(r[k])) return r[k].trim();
+                if (k.endsWith(&#39;Id&#39;) &amp;&amp; Number.isSafeInteger(r[k]) &amp;&amp; r[k] &gt;= 0) return String(r[k]);
+                fail(&#39;Missing or unsafe &#39; + k + &#39;. Export long IDs as text.&#39;);
+            });
+            if (kind === &#39;listingId&#39; &amp;&amp; r.type !== &#39;rent&#39;) fail(&#39;Use rental listings only.&#39;);
+            if (kind === &#39;postId&#39; &amp;&amp; !str(r.text) &amp;&amp; !str(r.postUrl)) fail(&#39;Missing post content and URL.&#39;);
+            if (kind === &#39;url&#39; &amp;&amp; (!str(r.markdown) || (r.statusCode != null &amp;&amp; !(r.statusCode &gt;= 200 &amp;&amp; r.statusCode &lt; 300))))
+                fail(&#39;Use full successful pages with Markdown included.&#39;);
+            if (mode.money &amp;&amp; !str(r.currency)) fail(&#39;Currency is missing.&#39;);
+            if (kind === &#39;itemId&#39; || kind === &#39;listingId&#39;) {
+                const value = r[mode.fields[0]];
+                if (!Number.isFinite(value) || value &lt; 0) fail(&#39;Price must be a non-negative number.&#39;);
+            }
+            const key = JSON.stringify(id);
+            if (out.has(key)) fail(&#39;Duplicate key. Use one observation per item.&#39;);
+            out.set(key, {row:r,id});
+        }
+        return out;
+    };
+    const a = index(previous,&#39;Earlier file&#39;), b = index(current,&#39;Later file&#39;);
+    const added = [], changes = [], absent = [];
+    let unchanged = 0;
+    for (const [key,{row,id}] of b) {
+        const old = a.get(key)?.row;
+        if (!old) { added.push(row); continue; }
+        if (mode.money &amp;&amp; old.currency !== row.currency) throw Error(&#39;Currency changed for a matching item. Compare one currency at a time.&#39;);
+        const fields = mode.fields.filter(f =&gt; old[f] !== row[f]);
+        if (!fields.length) { unchanged++; continue; }
+        const change = {id,fields,previous:old,current:row};
+        if (kind === &#39;itemId&#39; || kind === &#39;listingId&#39;) {
+            const f = fields[0];
+            change.currency = mode.money ? row.currency : &#39;TWD/month&#39;;
+            change.delta = Number((row[f]-old[f]).toFixed(6));
+            change.percent = old[f] === 0 ? null : Number((100*change.delta/old[f]).toFixed(2));
+        }
+        changes.push(change);
+    }
+    for (const [key,{id}] of a) if (!b.has(key)) absent.push(id);
+    return {added, changes, unchanged, absent};
+});&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe>
+<p class="fine">The report contains new rows and both versions of changed rows. An absent ID can reflect a search limit or an incomplete run. Check the source before treating it as removed.</p></section>
 
 
 <h2>Pricing</h2><div class="table-wrap"><table class="pricing"><thead><tr><th>Apify plan</th><th>Per product</th><th>Per 1,000</th></tr></thead><tbody><tr><td>Free plan</td><td class="num">$0.001</td><td class="num">$1</td></tr><tr><td>Starter</td><td class="num">$0.0008</td><td class="num">$0.80</td></tr><tr><td>Scale</td><td class="num">$0.0007</td><td class="num">$0.70</td></tr><tr><td>Business</td><td class="num">$0.0006</td><td class="num">$0.60</td></tr></tbody></table></div>
