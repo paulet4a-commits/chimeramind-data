@@ -38,8 +38,8 @@
 - [TikTok Video Scraper and Views Tracker: Likes, Shares, Stats](https://data.chimeramind.com/tools/tiktok-video-scraper/): input, pricing, API and MCP instructions.
 - [Website Screenshot API: Full Page PNG and JPEG](https://data.chimeramind.com/tools/website-screenshot/): input, pricing, API and MCP instructions.
 - [Booking.com Hotel Prices Scraper: Taxes, Deals, Room Rates](https://data.chimeramind.com/tools/booking-scraper/): input, pricing, API and MCP instructions.
-- [591 Scraper (591.com.tw): Taiwan Rentals and Homes for Sale](https://data.chimeramind.com/tools/taiwan-591-property-scraper/): input, pricing, API and MCP instructions.
 - [Google Play Reviews Scraper and Monitor: Developer Replies](https://data.chimeramind.com/tools/google-play-reviews-scraper/): input, pricing, API and MCP instructions.
+- [591 Scraper (591.com.tw): Taiwan Rentals and Homes for Sale](https://data.chimeramind.com/tools/taiwan-591-property-scraper/): input, pricing, API and MCP instructions.
 - [YouTube Transcript Scraper: Channels, Playlists & Only New](https://data.chimeramind.com/tools/youtube-transcript-scraper/): input, pricing, API and MCP instructions.
 - [Email Extractor & Contact Details Scraper for Websites](https://data.chimeramind.com/tools/contact-extractor/): input, pricing, API and MCP instructions.
 - [Domain DNS & Email Security Checker](https://data.chimeramind.com/tools/dns-email-security-checker/): input, pricing, API and MCP instructions.
@@ -59,10 +59,10 @@
 - [On-Page SEO Audit](https://data.chimeramind.com/tools/seo-page-audit/): input, pricing, API and MCP instructions.
 - [Amazon Best Sellers Scraper: Rank and Price Tracker](https://data.chimeramind.com/tools/amazon-bestsellers-scraper/): input, pricing, API and MCP instructions.
 - [Company 360: full company profile from a domain](https://data.chimeramind.com/tools/company-360/): input, pricing, API and MCP instructions.
-- [Hiring Signals Scraper (Greenhouse, Lever, Ashby, Workable)](https://data.chimeramind.com/tools/hiring-signals/): input, pricing, API and MCP instructions.
 - [Chrome Web Store Scraper](https://data.chimeramind.com/tools/chrome-web-store-extensions/): input, pricing, API and MCP instructions.
-- [Zillow Property Details Scraper: Home Photos, Price History](https://data.chimeramind.com/tools/zillow-detail-scraper/): input, pricing, API and MCP instructions.
+- [Hiring Signals Scraper (Greenhouse, Lever, Ashby, Workable)](https://data.chimeramind.com/tools/hiring-signals/): input, pricing, API and MCP instructions.
 - [Wellfound Jobs Scraper: AngelList Startup Jobs, USD Salary](https://data.chimeramind.com/tools/wellfound-jobs-scraper/): input, pricing, API and MCP instructions.
+- [Zillow Property Details Scraper: Home Photos, Price History](https://data.chimeramind.com/tools/zillow-detail-scraper/): input, pricing, API and MCP instructions.
 - [Structured Data & JSON-LD Extractor (Schema.org, Open Graph)](https://data.chimeramind.com/tools/structured-data-extractor/): input, pricing, API and MCP instructions.
 - [Google Maps Scraper: Grid Search & Place Change Monitor](https://data.chimeramind.com/tools/google-maps-scraper/): input, pricing, API and MCP instructions.
 - [Twitter Trends Scraper: X Trending Topics by Country](https://data.chimeramind.com/tools/twitter-trends-scraper/): input, pricing, API and MCP instructions.
@@ -87,9 +87,9 @@
 - [Bulk Core Web Vitals & PageSpeed Audit](https://data.chimeramind.com/tools/core-web-vitals-audit/): input, pricing, API and MCP instructions.
 - [StepStone Scraper (Germany, Austria, Belgium Jobs)](https://data.chimeramind.com/tools/stepstone-scraper/): input, pricing, API and MCP instructions.
 - [LinkedIn Company Scraper: Company Details & Data](https://data.chimeramind.com/tools/linkedin-company-scraper/): input, pricing, API and MCP instructions.
-- [Greenhouse Jobs Scraper](https://data.chimeramind.com/tools/greenhouse-jobs-scraper/): input, pricing, API and MCP instructions.
-- [Google Hotels Scraper (Prices, Ratings, Reviews)](https://data.chimeramind.com/tools/google-hotels-scraper/): input, pricing, API and MCP instructions.
 - [iCal / ICS Calendar Feed to Events Extractor](https://data.chimeramind.com/tools/ical-calendar-extractor/): input, pricing, API and MCP instructions.
+- [Google Hotels Scraper (Prices, Ratings, Reviews)](https://data.chimeramind.com/tools/google-hotels-scraper/): input, pricing, API and MCP instructions.
+- [Greenhouse Jobs Scraper](https://data.chimeramind.com/tools/greenhouse-jobs-scraper/): input, pricing, API and MCP instructions.
 - [FDA Recalls & Adverse Events Monitor (openFDA)](https://data.chimeramind.com/tools/openfda-recall-monitor/): input, pricing, API and MCP instructions.
 - [Craigslist Scraper: Listings, Housing, Cars & Price Alerts](https://data.chimeramind.com/tools/craigslist-scraper/): input, pricing, API and MCP instructions.
 - [VS Code Marketplace Extension Scraper (installs, ratings)](https://data.chimeramind.com/tools/vscode-marketplace-extensions/): input, pricing, API and MCP instructions.
@@ -98,16 +98,16 @@
 - [Y Combinator Companies & Founders Scraper](https://data.chimeramind.com/tools/yc-companies-scraper/): input, pricing, API and MCP instructions.
 - [Wayback Machine Snapshot & Page Change Tracker](https://data.chimeramind.com/tools/wayback-page-diff/): input, pricing, API and MCP instructions.
 - [Yellow Pages Scraper: YellowPages USA Business Leads](https://data.chimeramind.com/tools/yellowpages-scraper/): input, pricing, API and MCP instructions.
-- [Woolworths AU Scraper (Products, Prices, Specials)](https://data.chimeramind.com/tools/woolworths-au-scraper/): input, pricing, API and MCP instructions.
 - [Wikidata Entity & Company Enrichment (facts, IDs, links)](https://data.chimeramind.com/tools/wikidata-entity-enrichment/): input, pricing, API and MCP instructions.
+- [Woolworths AU Scraper (Products, Prices, Specials)](https://data.chimeramind.com/tools/woolworths-au-scraper/): input, pricing, API and MCP instructions.
 - [Ashby Jobs Scraper](https://data.chimeramind.com/tools/ashby-jobs-scraper/): input, pricing, API and MCP instructions.
 - [Apple Podcasts Lookup & Episodes Scraper](https://data.chimeramind.com/tools/podcast-lookup/): input, pricing, API and MCP instructions.
 - [InfoJobs Scraper and Monitor: Spain Jobs, Salaries, Alerts](https://data.chimeramind.com/tools/infojobs-scraper/): input, pricing, API and MCP instructions.
 - [Stock, Crypto & FX Quotes](https://data.chimeramind.com/tools/market-quotes/): input, pricing, API and MCP instructions.
 - [Totaljobs Scraper | UK Jobs, Salaries, Market Snapshot](https://data.chimeramind.com/tools/totaljobs-scraper/): input, pricing, API and MCP instructions.
 - [Google Play Scraper](https://data.chimeramind.com/tools/google-play-scraper/): input, pricing, API and MCP instructions.
-- [Dice Jobs Scraper: Tech Jobs, Remote Only, Salaries](https://data.chimeramind.com/tools/dice-jobs-scraper/): input, pricing, API and MCP instructions.
 - [Rightmove Scraper](https://data.chimeramind.com/tools/rightmove-scraper/): input, pricing, API and MCP instructions.
+- [Dice Jobs Scraper: Tech Jobs, Remote Only, Salaries](https://data.chimeramind.com/tools/dice-jobs-scraper/): input, pricing, API and MCP instructions.
 - [Meetup Scraper: Events by Keyword and City](https://data.chimeramind.com/tools/meetup-events-scraper/): input, pricing, API and MCP instructions.
 - [999.md Scraper | Парсер 999.md: Moldova Classifieds, Prices](https://data.chimeramind.com/tools/md999-classifieds-scraper/): input, pricing, API and MCP instructions.
 - [Stack Overflow & Stack Exchange Q&A Scraper](https://data.chimeramind.com/tools/stackexchange-scraper/): input, pricing, API and MCP instructions.
@@ -116,8 +116,8 @@
 - [Google Scholar Scraper (Papers, Citations, Free PDFs)](https://data.chimeramind.com/tools/google-scholar-scraper/): input, pricing, API and MCP instructions.
 - [Lever Jobs Scraper: jobs.lever.co Boards, New & Closed Jobs](https://data.chimeramind.com/tools/lever-jobs-scraper/): input, pricing, API and MCP instructions.
 - [Pinterest Pins Scraper: Board and Profile Pins, No Login](https://data.chimeramind.com/tools/pinterest-pins-scraper/): input, pricing, API and MCP instructions.
-- [PDF to Markdown Converter (Text, Headings, Metadata)](https://data.chimeramind.com/tools/pdf-to-markdown/): input, pricing, API and MCP instructions.
 - [Google Flights Scraper: Flight Prices, Layovers · $0.80/1K](https://data.chimeramind.com/tools/google-flights-scraper/): input, pricing, API and MCP instructions.
+- [PDF to Markdown Converter (Text, Headings, Metadata)](https://data.chimeramind.com/tools/pdf-to-markdown/): input, pricing, API and MCP instructions.
 - [Google Autocomplete Keyword Suggestions Scraper & Monitor](https://data.chimeramind.com/tools/keyword-suggestions-scraper/): input, pricing, API and MCP instructions.
 - [SS.lv Scraper: Latvia Classifieds, Prices & Market Counts](https://data.chimeramind.com/tools/sslv-scraper/): input, pricing, API and MCP instructions.
 - [Kufar Scraper | Парсер Куфар: Belarus Classifieds and Prices](https://data.chimeramind.com/tools/kufar-scraper/): input, pricing, API and MCP instructions.
@@ -135,8 +135,8 @@
 - [App Store Reviews Scraper: All Reviews, Developer Replies](https://data.chimeramind.com/tools/app-store-reviews-scraper/): input, pricing, API and MCP instructions.
 - [SmartRecruiters Jobs Scraper](https://data.chimeramind.com/tools/smartrecruiters-jobs-scraper/): input, pricing, API and MCP instructions.
 - [ESPN Sports Scraper (Scores, Standings, Teams, Rosters)](https://data.chimeramind.com/tools/espn-scraper/): input, pricing, API and MCP instructions.
-- [Gumtree Scraper UK: Cars, Prices, New and Sold Ads Monitor](https://data.chimeramind.com/tools/gumtree-scraper/): input, pricing, API and MCP instructions.
 - [Medium Scraper and Monitor: Articles, Claps Tracker](https://data.chimeramind.com/tools/medium-scraper/): input, pricing, API and MCP instructions.
+- [Gumtree Scraper UK: Cars, Prices, New and Sold Ads Monitor](https://data.chimeramind.com/tools/gumtree-scraper/): input, pricing, API and MCP instructions.
 - [Vinted Scraper (Listings, Prices, Brands, Sizes)](https://data.chimeramind.com/tools/vinted-scraper/): input, pricing, API and MCP instructions.
 - [Drom.ru Scraper | Парсер Дром: Car Ads and Market Counts](https://data.chimeramind.com/tools/drom-cars-scraper/): input, pricing, API and MCP instructions.
 - [Crypto Fear & Greed Index (Daily History, Bitcoin Sentiment)](https://data.chimeramind.com/tools/crypto-fear-greed-index/): input, pricing, API and MCP instructions.
@@ -158,8 +158,8 @@
 - [Chotot Scraper | Chợ Tốt: Vietnam Classifieds and Prices](https://data.chimeramind.com/tools/chotot-scraper/): input, pricing, API and MCP instructions.
 - [Sports Odds Scraper (Moneyline, Spread, Totals)](https://data.chimeramind.com/tools/sports-odds-scraper/): input, pricing, API and MCP instructions.
 - [Allabolag Scraper: Swedish Company Data & Market Counts](https://data.chimeramind.com/tools/allabolag-company-scraper/): input, pricing, API and MCP instructions.
-- [Flipkart Product Scraper (Prices & Ratings)](https://data.chimeramind.com/tools/flipkart-scraper/): input, pricing, API and MCP instructions.
 - [Social Media Finder (Brand Website Profile Links)](https://data.chimeramind.com/tools/social-media-finder/): input, pricing, API and MCP instructions.
+- [Flipkart Product Scraper (Prices & Ratings)](https://data.chimeramind.com/tools/flipkart-scraper/): input, pricing, API and MCP instructions.
 - [PakWheels Scraper: Pakistan Used Cars, Prices & Market Counts](https://data.chimeramind.com/tools/pakwheels-scraper/): input, pricing, API and MCP instructions.
 - [Reed Jobs Scraper | Reed.co.uk UK Jobs, Salaries, Radius](https://data.chimeramind.com/tools/reed-jobs-scraper/): input, pricing, API and MCP instructions.
 - [Spotify Playlist Scraper (Tracks, Artists, Previews)](https://data.chimeramind.com/tools/spotify-playlist-scraper/): input, pricing, API and MCP instructions.

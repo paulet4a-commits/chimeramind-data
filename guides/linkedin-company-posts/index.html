@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LinkedIn Company Posts Scraper for n8n and Make | ChimeraMiND Data</title>
-<meta name="description" content="Export recent posts from one public company page. Use the post ID to keep your spreadsheet free of duplicates.">
+<title>LinkedIn Company Posts to Google Sheets with n8n | ChimeraMiND Data</title>
+<meta name="description" content="Download a manual n8n workflow to update one Google Sheets row per public LinkedIn company post. Keep long IDs intact and track reaction and comment counts.">
 
 <link rel="canonical" href="https://data.chimeramind.com/guides/linkedin-company-posts/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="LinkedIn Company Posts Scraper for n8n and Make | ChimeraMiND Data">
-<meta property="og:description" content="Export recent posts from one public company page. Use the post ID to keep your spreadsheet free of duplicates.">
+<meta property="og:title" content="LinkedIn Company Posts to Google Sheets with n8n | ChimeraMiND Data">
+<meta property="og:description" content="Download a manual n8n workflow to update one Google Sheets row per public LinkedIn company post. Keep long IDs intact and track reaction and comment counts.">
 <meta property="og:url" content="https://data.chimeramind.com/guides/linkedin-company-posts/">
 <meta property="og:site_name" content="ChimeraMiND Data">
 <meta property="og:image" content="https://data.chimeramind.com/assets/social/catalog.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="LinkedIn Company Posts Scraper for n8n and Make | ChimeraMiND Data — ChimeraMiND Data">
+<meta property="og:image:alt" content="LinkedIn Company Posts to Google Sheets with n8n | ChimeraMiND Data — ChimeraMiND Data">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b8f6a">
 
@@ -26,9 +26,9 @@
 <link rel="stylesheet" href="/assets/site.css">
 <script type="module" src="/assets/sample-status.js"></script>
 <script type="module" src="/assets/attribution.mjs"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"LinkedIn Company Posts Scraper for n8n and Make","description":"Export recent posts from one public company page. Use the post ID to keep your spreadsheet free of duplicates.","dateModified":"2026-12-16","author":{"@type":"Organization","name":"ChimeraMiND Data","url":"https://data.chimeramind.com"},"mainEntityOfPage":"https://data.chimeramind.com/guides/linkedin-company-posts/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"LinkedIn Company Posts to Google Sheets with n8n","description":"Download a manual n8n workflow to update one Google Sheets row per public LinkedIn company post. Keep long IDs intact and track reaction and comment counts.","dateModified":"2026-12-16","author":{"@type":"Organization","name":"ChimeraMiND Data","url":"https://data.chimeramind.com"},"mainEntityOfPage":"https://data.chimeramind.com/guides/linkedin-company-posts/"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LinkedIn Company Posts Scraper (No Login, No Cookies)","applicationCategory":"DeveloperApplication","operatingSystem":"Web, API","url":"https://apify.com/webdatatools/linkedin-company-posts-scraper","offers":{"@type":"Offer","price":"0.45","priceCurrency":"USD","description":"per 1,000 posts"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guides","item":"https://data.chimeramind.com/guides/"},{"@type":"ListItem","position":2,"name":"LinkedIn Company Posts Scraper for n8n and Make","item":"https://data.chimeramind.com/guides/linkedin-company-posts/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guides","item":"https://data.chimeramind.com/guides/"},{"@type":"ListItem","position":2,"name":"LinkedIn Company Posts to Google Sheets with n8n","item":"https://data.chimeramind.com/guides/linkedin-company-posts/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I use this to collect comments?","acceptedAnswer":{"@type":"Answer","text":"The post card gives a comment count. This company feed does not provide a list of people who commented."}},{"@type":"Question","name":"Why did a successful run return no rows?","acceptedAnswer":{"@type":"Answer","text":"When only-new mode is on, check the zero-result reason and the monitor name. Confirm an earlier run returned the posts before treating the feed as unchanged."}}]}</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"fadbc13040624319a834f09c5b167e36"}'></script>
 </head>
@@ -39,9 +39,18 @@
 </div></header>
 <div class="ticker" aria-hidden="true"><div class="track"><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span></div></div>
 <div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / LinkedIn company posts</div>
-<div class="guide"><div><header><div class="kicker">Company research</div><h1>Track new LinkedIn company posts</h1><p class="lede">Export recent posts from one public company page. Use the post ID to keep your spreadsheet free of duplicates.</p>
+<div class="guide"><div><header><div class="kicker">Company research</div><h1>Track LinkedIn company posts in Google Sheets</h1><p class="lede">Download a manual n8n workflow to update one Google Sheets row per public LinkedIn company post. Keep long IDs intact and track reaction and comment counts.</p>
 <div class="byline"><span>Updated 2026-12-16</span><span>Catalog prices and dated sample snapshots from Apify</span></div></header>
 <article class="prose"><p>A weekly company update is easier to review when each post appears once. Start with one organization and a small spreadsheet. <a href="/start/linkedin-company-posts/">Download the input or the n8n workflow</a>.</p>
+<h2 id="set-up-the-google-sheets-workflow">Set up the Google Sheets workflow</h2>
+<p><a href="/templates/linkedin-posts-to-sheets.n8n.json">Download the n8n workflow</a> and <a href="/templates/linkedin-posts-headers.csv">the CSV header row</a>. If the JSON opens in your browser, save the file. Importing it leaves the workflow inactive. Each manual execution can incur Apify charges.</p>
+<ol>
+<li>Import the CSV into a new, dedicated Google Sheets tab. Keep the seven headers in row 1. Leave the rows below empty.</li>
+<li>Import the JSON into n8n. In the final Google Sheets node, connect your account and select the spreadsheet and tab. Choose <strong>Append or Update Row</strong>, match on <code>postKey</code> and keep the values in raw format.</li>
+<li>In the HTTP Request node, select an n8n HTTP Header Auth credential for Apify. Store the bearer value in that credential. Replace the sample company in the JSON body. The request sets <code>maxTotalChargeUsd</code> to 0.10. Review current pricing and keep your first test small.</li>
+<li>Execute once. Open a post link from the sheet and verify the counts. A second run with the same post should update its row. Run one sync at a time. Check Apify after a timeout before retrying.</li>
+</ol>
+<p>The workflow prefixes each ID with <code>li:</code> to preserve its digits. It stores the latest visible text and counts and leaves absent posts in place. An invalid or duplicate ID stops the batch before the sheet update. A write failure may leave a partial spreadsheet. Check the dataset before retrying. Use <a href="/start/linkedin-company-posts/#compare">the local export comparison</a> for a before-and-after report.</p>
 <h2 id="check-the-first-export">Check the first export</h2>
 <p>Use the public company slug after <code>/company/</code>. For example, the slug for the Microsoft company page is <code>microsoft</code>. Run the input below once after checking the maximum cost in Apify.</p>
 <pre><code class="language-json">{
@@ -67,7 +76,7 @@
 <div class="row"><img src="https://images.apifyusercontent.com/6-E7dJa7iMrzgXNcopKmkTo_6walQ-O9OY2bgeXYFWU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vMW8xQWo1R2RBREhRbmxMMzUtYWN0b3ItRFpVZ0VxdDdOV09iQnFkTUItSzkxV3VtNW9NRy1saW5rZWRpbi1jb21wYW55LXBvc3RzLXNjcmFwZXIucG5n.webp" alt="" width="44" height="44"><h4>LinkedIn Company Posts Scraper (No Login, No Cookies)</h4></div>
 <dl><dt>Primary event rate</dt><dd>$0.45 / 1k posts</dd><dt>Billing</dt><dd>Event rates; additional fees may apply</dd><dt>Output</dt><dd>JSON · CSV · Excel</dd><dt>Access</dt><dd>API · MCP · no-code</dd></dl>
 <a class="btn" href="https://apify.com/webdatatools/linkedin-company-posts-scraper?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Fguides%2Flinkedin-company-posts%2F%3Aspec&amp;utm_term=linkedin-company-posts-scraper&amp;source_page=%2Fguides%2Flinkedin-company-posts%2F&amp;source_actor=linkedin-company-posts-scraper">View pricing and input on Apify</a><p><a href="/tools/linkedin-company-posts-scraper/">Tool details</a></p></div>
-<nav class="toc"><b>On this page</b><ol><li><a href="#check-the-first-export">Check the first export</a></li><li><a href="#keep-one-row-per-post">Keep one row per post</a></li><li><a href="#decide-when-to-check-again">Decide when to check again</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
+<nav class="toc"><b>On this page</b><ol><li><a href="#set-up-the-google-sheets-workflow">Set up the Google Sheets workflow</a></li><li><a href="#check-the-first-export">Check the first export</a></li><li><a href="#keep-one-row-per-post">Keep one row per post</a></li><li><a href="#decide-when-to-check-again">Decide when to check again</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
 </aside></div></div>
 <footer class="site"><div class="wrap">
 <div>© 2026 ChimeraMiND · Tools run on the <a href="https://apify.com/webdatatools?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Fguides%2Flinkedin-company-posts%2F%3Afooter&amp;utm_term=catalog&amp;source_page=%2Fguides%2Flinkedin-company-posts%2F&amp;source_actor=catalog">Apify platform</a> under the webdatatools account.</div>
