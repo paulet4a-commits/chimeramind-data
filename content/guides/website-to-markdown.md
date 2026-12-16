@@ -5,10 +5,10 @@ short: Website to Markdown
 kicker: AI and LLM data
 actor: website-to-markdown
 description: Start with one public HTML page, inspect the Markdown and run diagnostics, then expand to a bounded crawl for your RAG pipeline. Includes a free local alternative.
-updated: 2026-11-04
+updated: 2026-12-16
 ---
 
-Collect readable content from public documentation, blogs or help centers for a knowledge base. This Actor fetches HTML without running page scripts. Inspect one representative page before expanding the crawl or paying for embeddings. A login screen or cookie notice is not the document you wanted to index.
+Collect readable content from public documentation, blogs or help centers for a knowledge base. The example below selects plain HTML. [Download the change tracking starter for n8n or follow the Make steps](/start/website-to-markdown/). Inspect one representative page before expanding the crawl or paying for embeddings. A login screen or cookie notice is not the document you wanted to index.
 
 ## Start with one page
 
@@ -18,6 +18,7 @@ Open the Actor, switch Input to JSON and paste this input. Replace the URL with 
 {
   "url": "https://docs.apify.com/platform",
   "outputFormat": "markdown",
+  "renderJs": "never",
   "maxConcurrency": 1,
   "respectRobots": true,
   "chunkForRag": false,
@@ -91,7 +92,7 @@ The recorded sample below illustrates field format. Its displayed date applies t
 
 ### Does the crawler execute JavaScript or log in?
 
-It fetches public HTML without a browser. Pages requiring client-side rendering or authentication need another permitted extraction path.
+The default `auto` mode can render a JavaScript shell in a browser. Set `renderJs` to `never` for plain HTML. Check the `rendered` field when reviewing a result. Use public pages you have permission to access.
 
 ### Is a successful run a complete copy of the website?
 

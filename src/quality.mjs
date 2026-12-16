@@ -125,7 +125,7 @@ export function validateDist(root) {
     assert.deepEqual(manifest.pages.map(p => p.url).sort(), [...urls].sort(), 'Manifest/sitemap mismatch');
     for (const p of manifest.pages) assert.equal(p.sha256, hash(fs.readFileSync(path.join(dist, p.file))), `Manifest content hash mismatch: ${p.file}`);
     const distribution = JSON.parse(fs.readFileSync(path.join(dist, 'distribution-manifest.json')));
-    assert.deepEqual(distribution.products.map(p => p.actor).sort(), Object.keys(actors).sort(), 'Distribution/catalog mismatch');
+    assert.deepEqual(distribution.products.map(p => p.actor).sort(), Object.keys(actors).filter(k => !actors[k].deprecated).sort(), 'Distribution/catalog mismatch');
     for (const p of distribution.products) {
         assert.equal(p.product, `apify--${p.actor}`);
         for (const url of [p.toolUrl,p.preferredUrl,...p.starters.map(x=>x.url),...p.guides.map(x=>x.url),...p.workflows.map(x=>x.url)]) assert.ok(seen.has(url), `Unpublished distribution route: ${url}`);

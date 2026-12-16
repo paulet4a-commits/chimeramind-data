@@ -7,7 +7,10 @@ import { fileURLToPath } from 'node:url';
 import { getApifyToken } from '../src/credentials.mjs';
 import { validateData, validateDist, hash } from '../src/quality.mjs';
 const root = fileURLToPath(new URL('..', import.meta.url));
-getApifyToken();
+if (process.argv.length === 3 && process.argv[2] === '--public-catalog') {
+    const meta = JSON.parse(fs.readFileSync(path.join(root, 'data/fetch-meta.json')));
+    assert.equal(meta.source, 'public-store', 'A verified public Store fetch is required');
+} else getApifyToken();
 assert.ok(process.env.GH_TOKEN, 'GH_TOKEN with contents/write and pages/write is required; publish blocked');
 assert.equal(process.env.GITHUB_REF, 'refs/heads/main', 'Publication is restricted to main');
 assert.equal(process.env.GITHUB_REPOSITORY, 'paulet4a-commits/chimeramind-data', 'Unexpected repository');

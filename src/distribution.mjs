@@ -1,6 +1,6 @@
 // Generated from published content, never a second hand-maintained product catalog.
 export function distributionManifest({ actors, guides, quickstarts, workflows, origin, sourceCommit = null }) {
-    const rows = Object.values(actors).map(actor => {
+    const rows = Object.values(actors).filter(a => !a.deprecated).map(actor => {
         const starters = quickstarts.filter(r => r.actor === actor.name).map(r => ({ url: `${origin}/start/${r.slug}/`, title: r.title }));
         const articles = guides.filter(g => g.meta.actor === actor.name).map(g => ({ url: `${origin}/guides/${g.slug}/`, title: g.meta.title }));
         const toolUrl = `${origin}/tools/${actor.name}/`;

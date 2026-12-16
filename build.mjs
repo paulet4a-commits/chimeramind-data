@@ -83,20 +83,21 @@ const card = (a, i = 0, preferGuide = false) => {
     return `<a class="card reveal" style="animation-delay:${Math.min(i, 12) * 40}ms" href="${esc(href)}"><div class="row">${a.icon ? `<img src="${esc(a.icon)}" alt="" loading="lazy" width="38" height="38">` : ''}<h3>${esc(a.title)}</h3></div><p>${esc((a.description ?? '').slice(0, 150))}${(a.description ?? '').length > 150 ? '…' : ''}</p><div class="meta"><span class="price">${a.price ? `${money(a.price.usd)}/1k` : ''}</span><span>${preferGuide === true && g ? 'Read guide →' : 'Tool details →'}</span></div></a>`;
 };
 const all = Object.values(actors).sort((x, y) => y.runs - x.runs);
+const active = Object.fromEntries(all.filter(a => !a.deprecated).map(a => [a.name,a]));
 const market = all.filter((a) => MARKET.has(a.name));
 const cheapest = Math.min(...all.filter((a) => a.price).map((a) => a.price.usd));
 
 // ---- home
 const startCards = QUICKSTARTS.map(r => `<a class="card" href="/start/${r.slug}/"><h3>${esc(r.title)}</h3><p>${esc(r.description)}</p><div class="meta"><span>Small input · output checks</span><span>Get started →</span></div></a>`).join('');
 const home = `<div class="wrap"><section class="hero"><div><div class="kicker">ChimeraMiND · Data desk</div>
-<h1>Website fields and YouTube videos, <em>ready for your workflow</em>.</h1>
-<p class="lede">Turn pages into structured fields, export a channel inventory, or build a repeatable upload check. Start with a small input, check the output, then scale with your budget. Explore ${all.length} tools for web, market and company data.</p><p class="cta-row"><a class="btn" href="#start">Choose a starting point →</a> <a href="/tools/">Browse all tools</a></p></div>
-<div class="stat-board"><div><b>${all.length}</b><span>catalog tools</span></div><div><b>API</b><span>REST · MCP · no-code</span></div><div><b>${money(cheapest)}</b><span>from, per 1k results</span></div><div><b>$0</b><span>to start · $5 free credit</span></div></div></section>
+<h1>Track changes in <em>company posts, prices and pages</em>.</h1>
+<p class="lede">Choose a small example, check the first result and reuse the input in n8n or Make. Explore ${Object.keys(active).length} tools for web, market and company data.</p><p class="cta-row"><a class="btn" href="#start">Choose a starting point →</a> <a href="/tools/">Browse all tools</a></p></div>
+<div class="stat-board"><div><b>${Object.keys(active).length}</b><span>catalog tools</span></div><div><b>API</b><span>REST · MCP · no-code</span></div><div><b>${money(cheapest)}</b><span>from, per 1k results</span></div><div><b>$0</b><span>to start · $5 free credit</span></div></div></section>
 <section class="block" id="start"><div class="block-head"><h2>Get your first useful result</h2><p>Ready-to-copy input, limits and a checklist before you scale.</p></div><div class="grid">${startCards}</div></section>
 <section class="block" id="market-data"><div class="block-head"><h2>Market data</h2><p>Stocks, crypto and FX — public sources, no API key.</p></div><div class="grid">${market.map(card).join('')}</div></section>
 <section class="block"><div class="block-head"><h2>Guides</h2><p>Step-by-step, with dated output and catalog pricing.</p></div><div class="grid">${guides.map((g, i) => card(g.actor, i, true)).join('')}</div></section>
-<section class="block"><div class="block-head"><h2>Most used tools</h2><p><a href="/tools/">See all ${all.length} →</a></p></div><div class="grid">${all.slice(0, 9).map(card).join('')}</div></section></div>`;
-write('index.html', page({ path: '/', title: `${SITE.name} — ${SITE.tagline}`, description: 'Extract website fields, export YouTube channel videos and build repeatable data workflows. Small starter inputs, output checks and transparent event pricing.', body: home, actors, jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.origin }] }));
+<section class="block"><div class="block-head"><h2>Most used tools</h2><p><a href="/tools/">See all ${Object.keys(active).length} →</a></p></div><div class="grid">${Object.values(active).slice(0, 9).map(card).join('')}</div></section></div>`;
+write('index.html', page({ path: '/', title: `${SITE.name} — ${SITE.tagline}`, description: 'Monitor LinkedIn posts, Markdown pages, Lazada prices and Taipei rentals with Apify, n8n and Make. Small starter inputs, output checks and transparent event pricing.', body: home, actors, jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.origin }] }));
 
 // Intent-specific pages provide a stable path for acquisition measurement.
 for (const r of QUICKSTARTS) {
@@ -105,17 +106,18 @@ for (const r of QUICKSTARTS) {
     const route = `/start/${r.slug}/`;
     write(`templates/${r.slug}.input.json`, JSON.stringify(r.input, null, 2) + '\n');
     write(`templates/${r.slug}.n8n.json`, JSON.stringify(n8nStarter(r), null, 2) + '\n');
-    const destination = attributedUrl(a, { page: route, placement: 'starter', campaign: 'flagship_20261023' });
+    const destination = attributedUrl(a, { page: route, placement: 'starter', campaign: r.campaign ?? 'flagship_20261023' });
     write(`start/${r.slug}/index.html`, page({ path: route, title: `${r.title} | ${SITE.name}`, description: r.description, actors,
         body: `<main class="wrap"><div class="crumbs"><a href="/">Home</a> / Get started</div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">Small first run</div><h1>${esc(r.title)}</h1><p class="lede">${esc(r.description)}</p></div></section><article class="prose">
 <h2>1. Copy the starter input</h2><p>Use this bounded input for your first run. It is a recipe, not recorded output. <a href="/templates/${r.slug}.input.json" download>Download input JSON</a></p><pre id="starter-input"><code>${esc(JSON.stringify(r.input, null, 2))}</code></pre><p><button class="btn" type="button" data-copy-input hidden>Copy input JSON</button> <span data-copy-status role="status"></span></p>
 <h2>2. Open the Actor and review your budget</h2><p>Open the Actor, switch Input to JSON and paste the input above. Review the Pricing tab and set Maximum cost per run before you start. The link does not start a paid run.</p><p class="cta-row"><a class="btn" href="${esc(destination)}">Open ${esc(a.title)} →</a></p>
 <h2>3. Check the result before exporting</h2><p>${esc(r.check)}</p><p>Export the successful dataset as JSON, CSV or Excel. <a href="/guides/${r.guide}/">Read the full guide</a> for field meanings and the next step.</p>
 <h2>Know the limits</h2><p>${esc(r.limit)}</p>
-<h2>Check exported JSON on your computer</h2><p><a href="/templates/check-results.mjs" download>Download the local result checker</a>. It requires Node.js 20 or newer, has no dependencies and makes no network requests. Export a JSON array from Apify and keep the file on your computer.</p><pre><code>${r.actor === 'css-selector-extractor' ? 'node check-results.mjs css current.json title' : 'node check-results.mjs youtube current.json'}</code></pre><p>${r.actor === 'css-selector-extractor' ? 'Replace title with your required field names, separated by commas, such as title,price. Every required field must have a value and at least one selector match; zero is a valid value.' : 'Each row must have a channel ID, video ID, title and HTTP URL. Duplicate IDs and error rows fail the check. This checks exported fields, not the accuracy or completeness of YouTube data.'} Exit code 0 means the field checks passed; 2 means review the rows; 1 means the file or command could not be read. An empty dataset needs review.</p>
+${r.key ? '' : `<h2>Check exported JSON on your computer</h2><p><a href="/templates/check-results.mjs" download>Download the local result checker</a>. It requires Node.js 20 or newer, has no dependencies and makes no network requests. Export a JSON array from Apify and keep the file on your computer.</p><pre><code>${r.actor === 'css-selector-extractor' ? 'node check-results.mjs css current.json title' : 'node check-results.mjs youtube current.json'}</code></pre><p>${r.actor === 'css-selector-extractor' ? 'Replace title with your required field names, separated by commas, such as title,price. Every required field must have a value and at least one selector match; zero is a valid value.' : 'Each row must have a channel ID, video ID, title and HTTP URL. Duplicate IDs and error rows fail the check. This checks exported fields, not the accuracy or completeness of YouTube data.'} Exit code 0 means the field checks passed; 2 means review the rows; 1 means the file or command could not be read. An empty dataset needs review.</p>`}
 ${r.actor === 'youtube-channel-scraper' ? '<h2>Compare with the previous successful export</h2><pre><code>node check-results.mjs youtube-diff previous.json current.json</code></pre><p>Use the same channels, tab, sort order and limits. Both snapshots must pass before comparison. The report lists newly observed IDs; it does not prove when a video was uploaded or that a missing video was deleted. Keep the previous successful file if a check fails. A bounded latest-video window can miss uploads between checks. Scheduling and notifications remain separate.</p>' : ''}
 <h2>Pricing</h2>${pricingTable(a)}
 <h2>Use the input in n8n</h2><p><a href="/templates/${r.slug}.n8n.json" download>Download the manual n8n starter</a>. Import it and select an HTTP Header Auth credential in the HTTP Request node: name <code>Authorization</code>, value <code>Bearer</code> followed by your Apify token. Store it in n8n credentials, never in the exported JSON.</p><p>The workflow is inactive and extracts data only. It does not schedule, compare results or send alerts. Import and a live run must be checked in your n8n installation. If the synchronous request times out, check Apify before retrying to avoid duplicate work and charges.</p>
+${r.key ? `<h2>Set up a manual check in Make</h2><ol><li>Connect Apify in Make. In <strong>Run an Actor</strong>, choose <code>webdatatools/${esc(r.actor)}</code>, paste the starter JSON and select synchronous mode for this small check.</li><li>Add <strong>Get Dataset Items</strong> and map the successful run’s <code>defaultDatasetId</code> into Dataset ID. Check the budget before choosing Run once.</li><li>For a single source, use <code>${esc(r.key)}</code> to match existing rows. Compare a second successful export before turning on a schedule.</li></ol><p>Leave scheduling off while testing. A run can incur charges. See the <a href="https://apps.make.com/apify">Apify modules in Make</a>.</p>` : ''}
 <h2>Need a different task?</h2><ul>${QUICKSTARTS.filter(x => x.slug !== r.slug).map(x => `<li><a href="/start/${x.slug}/">${esc(x.title)}</a></li>`).join('')}<li><a href="/guides/website-to-markdown/">Prepare website content for an LLM or RAG pipeline</a></li></ul>
 </article></main><script type="module" src="/assets/starter.js"></script>` }));
 }
@@ -125,15 +127,20 @@ write('guides/index.html', page({ path: '/guides/', title: `Data scraping guides
 
 // ---- tools catalog by category
 const byCat = {};
-for (const a of all) for (const c of (a.categories.length ? a.categories : ['OTHER']).slice(0, 1)) (byCat[c] ??= []).push(a);
+for (const a of Object.values(active)) for (const c of (a.categories.length ? a.categories : ['OTHER']).slice(0, 1)) (byCat[c] ??= []).push(a);
 const catalog = Object.entries(byCat)
     .sort((x, y) => y[1].length - x[1].length)
     .map(([c, list]) => `<section class="block"><div class="block-head"><h2>${esc(CAT_LABEL[c] ?? c)}</h2><p>${list.length} tools</p></div><div class="grid">${list.map(card).join('')}</div></section>`)
     .join('');
-write('tools/index.html', page({ path: '/tools/', title: `All ${all.length} data tools | ${SITE.name}`, description: `Catalog of ${all.length} data extraction tools: market data, search, leads, jobs, social, real estate and AI-ready website content.`, nav: 'tools', actors, body: `<div class="wrap"><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">Catalog</div><h1>All tools</h1><p class="lede">Grouped by what they return. Cards show the primary event rate per 1,000 events from a catalog snapshot; additional charge events and start fees may apply. Check each Actor's Pricing tab for its full rates and conditions.</p><p><a href="https://paulet4a-commits.github.io/webdatatools/#catalog">Search tools by name or task →</a></p></div></section>${catalog}</div>` }));
+write('tools/index.html', page({ path: '/tools/', title: `All ${Object.keys(active).length} data tools | ${SITE.name}`, description: `Catalog of ${all.length} data extraction tools: market data, search, leads, jobs, social, real estate and AI-ready website content.`, nav: 'tools', actors, body: `<div class="wrap"><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">Catalog</div><h1>All tools</h1><p class="lede">Grouped by what they return. Cards show the primary event rate per 1,000 events from a catalog snapshot; additional charge events and start fees may apply. Check each Actor's Pricing tab for its full rates and conditions.</p><p><a href="https://paulet4a-commits.github.io/webdatatools/#catalog">Search tools by name or task →</a></p></div></section>${catalog}</div>` }));
 
 // ---- individual tool pages and workflow pages
 for (const a of all) {
+    if (a.deprecated) {
+        const route = '/tools/' + a.name + '/';
+        write('tools/' + a.name + '/index.html', page({ path:route, actors, title:a.title + ' · Retired tool', description:'This Actor has been retired. Browse available data tools instead.', body:'<main class="wrap"><h1>Retired tool</h1><p>This Actor is deprecated. <a href="/tools/">Browse active tools</a></p></main>' }));
+        continue;
+    }
     const toolPath = `/tools/${a.name}/`;
     write(`inputs/${a.name}.json`, JSON.stringify(a.prefill ?? {}, null, 2) + '\n');
     const guide = guideFor[a.name];
@@ -153,7 +160,7 @@ const today = new Date().toISOString().slice(0, 10);
 const urls = renderedPages.map(p => new URL(p.url).pathname);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE.origin}${u}</loc><lastmod>${guides.find((g) => `/guides/${g.slug}/` === u)?.meta.updated ?? today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE.origin}/sitemap.xml\n`);
-write('llms.txt', agentIndex(actors, SITE.origin));
+write('llms.txt', agentIndex(active, SITE.origin));
 write('CNAME', 'data.chimeramind.com\n');
 write('.nojekyll', '');
 write('build-manifest.json', `${JSON.stringify({ builtAt: new Date().toISOString(), sourceCommit: process.env.GITHUB_SHA ?? null, pages: renderedPages }, null, 2)}\n`);

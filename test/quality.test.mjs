@@ -36,7 +36,8 @@ test('generated pages cover every locked tool, every guide file, every workflow 
         const input = JSON.parse(fs.readFileSync(path.join(fixture, 'dist/templates', `${recipe.slug}.input.json`)));
         assert.deepEqual(input, recipe.input);
         const html = fs.readFileSync(path.join(fixture, 'dist/start', recipe.slug, 'index.html'), 'utf8');
-        assert.ok(html.includes('flagship_20261023'));
+        assert.ok(html.includes(recipe.campaign ?? 'flagship_20261023'));
+        if (recipe.key) { assert.ok(html.includes('Get Dataset Items')); assert.ok(!html.includes('check-results.mjs youtube')); }
         assert.ok(html.includes('not recorded output'));
     }
 });

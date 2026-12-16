@@ -51,14 +51,6 @@ jobs:
       group: chimeramind-data-gh-pages
       cancel-in-progress: false
     steps:
-      - name: Block deploy if Apify secret is missing
-        env:
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-        run: |
-          if [ -z "$APIFY_TOKEN" ]; then
-            echo '::error::APIFY_TOKEN secret is missing. Live fetch, publication and IndexNow are blocked.'
-            exit 1
-          fi
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
@@ -68,10 +60,8 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci --ignore-scripts --no-audit --no-fund
-      - name: Read-only live data fetch
-        env:
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-        run: npm run fetch
+      - name: Validate public Store catalog without private run access
+        run: node fetch-data.mjs --public-catalog
       - run: npm run check:data -- --release
       - run: npm run check:secrets
       - run: npm test
@@ -85,9 +75,8 @@ jobs:
           restore-keys: indexnow-v2-
       - name: Publish gh-pages and request Pages build
         env:
-          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           GH_TOKEN: ${{ github.token }}
-        run: npm run deploy
+        run: node scripts/deploy.mjs --public-catalog
       - name: Verify published build, URLs and sitemap
         run: npm run verify:live
       - name: Notify IndexNow only after live smoke succeeds

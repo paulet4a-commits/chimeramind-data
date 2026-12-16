@@ -17,6 +17,16 @@ test('starter imports remain inactive and require stored header credentials', ()
         assert.deepEqual(JSON.parse(request.parameters.jsonBody), recipe.input);
         assert.equal(workflow.connections['Manual trigger'].main[0][0].node, request.name);
         assert.ok(!JSON.stringify(workflow).includes('YOUR_APIFY_TOKEN'));
+        if (recipe.key) {
+            const bounds = {
+                'linkedin-company-posts-scraper': r => r.companies.length === 1,
+                'website-to-markdown': r => r.url.startsWith('https://') && r.maxConcurrency === 1 && !r.startUrls,
+                'lazada-scraper': r => r.maxProducts === 5 && r.countries === 'MY',
+                'taiwan-591-property-scraper': r => r.maxResults === 5 && r.regions.length === 1,
+            };
+            assert.ok(bounds[recipe.actor](recipe.input));
+            continue;
+        }
         assert.equal(recipe.input.maxConcurrency, 1);
         if (recipe.actor === 'youtube-channel-scraper') {
             assert.equal(recipe.input.channels.length, 1);

@@ -28,6 +28,7 @@ export function pricingTable(actor) {
     const p = actor?.price;
     if (!p) return '';
     const rows = Object.entries(p.tiers)
+        .filter(([key]) => !actor.publishedTiers || actor.publishedTiers.includes(key))
         .map(([k, v]) => `<tr><td>${esc(TIER_NAMES[k] ?? k)}</td><td class="num">$${v}</td><td class="num">${money(v)}</td></tr>`)
         .join('');
     return `<div class="table-wrap"><table class="pricing"><thead><tr><th>Apify plan</th><th>Per ${esc(p.unit)}</th><th>Per 1,000</th></tr></thead><tbody>${rows}</tbody></table></div>

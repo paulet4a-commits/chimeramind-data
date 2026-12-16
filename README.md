@@ -18,9 +18,11 @@ Rehber placeholder'ları: `{{sample}}`, `{{code}}`, `{{pricing}}`, `{{cta}}`, `{
 
 ## Kimlik bilgileri
 
-`APIFY_TOKEN` yalnız environment veya GitHub Actions secret olarak verilir. Token'ı repoya, `.env` dosyasına,
+Pages yayını `node fetch-data.mjs --public-catalog` ile webdatatools Store listesini doğrular. Özel koşu ve dataset erişimi kullanmaz, kayıtlı örneklerin tarihini korur. Kimlik, eksik Actor, girdi ve fiyat kilitleri zorunludur. Store’dan kaldırılan Reddit girdisinin yalnız eski adresi ve kapatma bilgisi kalır. Yayın için `node scripts/deploy.mjs --public-catalog` güncel public-store makbuzu ve GitHub yetkisi ister.
+
+Özel örnekleri yenileyen `npm run fetch` için `APIFY_TOKEN` yalnız korumalı ortamda verilir.
 komut argümanına veya API URL'sine yazmayın. Fetch Authorization header kullanır; token ve API hata gövdesi loglanmaz.
-CI'da keyring fallback yapılmaz. `APIFY_TOKEN` eksikse fetch ve deploy yazma işlemlerinden önce durur.
+Özel veri modunda keyring fallback CI’da kullanılmaz. Yetki yoksa özel fetch ve özel deploy çalışmaz.
 
 Yerel keyring seçeneği: güvenilir Python ortamında `keyring` kurulu olmalı. Bir defa interaktif olarak
 `python -m keyring set chimeramind-data APIFY_TOKEN` çalıştırın; token'ı yalnız gizli parola sorusunda girin.
@@ -46,7 +48,7 @@ Sample bulunmayan tool sayfalarında örnek uydurulmaz. Workflow'lar önerilen a
 ## Kontrollü GitHub Pages yayını
 
 `.github/workflows/growth-v2.yml` PR ve geliştirme branch'inde offline test/build/smoke ve preview artifact üretir.
-Yayın yalnız `main` üzerinde çalışır. Repo Actions secret'ı `APIFY_TOKEN` zorunludur. GitHub'ın otomatik
+Yayın yalnız `main` üzerinde çalışır. Store metadatası herkese açıktır. GitHub Actions, otomatik
 `GITHUB_TOKEN` kimliği `contents: write` ve `pages: write` yetkisiyle kullanılır; ek PAT secret gerekmez.
 Pages mevcut `gh-pages` kaynak branch'i ve `data.chimeramind.com` CNAME ile çalışmalıdır.
 
