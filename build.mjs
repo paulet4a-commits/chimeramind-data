@@ -9,6 +9,7 @@ import { esc, money, parseFrontmatter, renderGuide, sampleBlock, pricingTable, c
 import { WORKFLOWS, relatedActors, attributedUrl } from './src/growth.mjs';
 import { validateData, hash } from './src/quality.mjs';
 import { QUICKSTARTS, n8nStarter } from './src/quickstarts.mjs';
+import { comparisonFrame } from './src/export-comparison.mjs';
 import { distributionManifest } from './src/distribution.mjs';
 import { agentAccess, agentIndex } from './src/agent-access.mjs';
 
@@ -109,10 +110,12 @@ for (const r of QUICKSTARTS) {
     const destination = attributedUrl(a, { page: route, placement: 'starter', campaign: r.campaign ?? 'flagship_20261023' });
     write(`start/${r.slug}/index.html`, page({ path: route, title: `${r.title} | ${SITE.name}`, description: r.description, actors,
         body: `<main class="wrap"><div class="crumbs"><a href="/">Home</a> / Get started</div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">Small first run</div><h1>${esc(r.title)}</h1><p class="lede">${esc(r.description)}</p></div></section><article class="prose">
+${r.key ? '<p><a href="#compare">Already have two exports? Compare them locally ↓</a></p>' : ''}
 <h2>1. Copy the starter input</h2><p>Use this bounded input for your first run. It is a recipe, not recorded output. <a href="/templates/${r.slug}.input.json" download>Download input JSON</a></p><pre id="starter-input"><code>${esc(JSON.stringify(r.input, null, 2))}</code></pre><p><button class="btn" type="button" data-copy-input hidden>Copy input JSON</button> <span data-copy-status role="status"></span></p>
 <h2>2. Open the Actor and review your budget</h2><p>Open the Actor, switch Input to JSON and paste the input above. Review the Pricing tab and set Maximum cost per run before you start. The link does not start a paid run.</p><p class="cta-row"><a class="btn" href="${esc(destination)}">Open ${esc(a.title)} →</a></p>
 <h2>3. Check the result before exporting</h2><p>${esc(r.check)}</p><p>Export the successful dataset as JSON, CSV or Excel. <a href="/guides/${r.guide}/">Read the full guide</a> for field meanings and the next step.</p>
 <h2>Know the limits</h2><p>${esc(r.limit)}</p>
+${r.key ? comparisonFrame(r.key) : ''}
 ${r.key ? '' : `<h2>Check exported JSON on your computer</h2><p><a href="/templates/check-results.mjs" download>Download the local result checker</a>. It requires Node.js 20 or newer, has no dependencies and makes no network requests. Export a JSON array from Apify and keep the file on your computer.</p><pre><code>${r.actor === 'css-selector-extractor' ? 'node check-results.mjs css current.json title' : 'node check-results.mjs youtube current.json'}</code></pre><p>${r.actor === 'css-selector-extractor' ? 'Replace title with your required field names, separated by commas, such as title,price. Every required field must have a value and at least one selector match; zero is a valid value.' : 'Each row must have a channel ID, video ID, title and HTTP URL. Duplicate IDs and error rows fail the check. This checks exported fields, not the accuracy or completeness of YouTube data.'} Exit code 0 means the field checks passed; 2 means review the rows; 1 means the file or command could not be read. An empty dataset needs review.</p>`}
 ${r.actor === 'youtube-channel-scraper' ? '<h2>Compare with the previous successful export</h2><pre><code>node check-results.mjs youtube-diff previous.json current.json</code></pre><p>Use the same channels, tab, sort order and limits. Both snapshots must pass before comparison. The report lists newly observed IDs; it does not prove when a video was uploaded or that a missing video was deleted. Keep the previous successful file if a check fails. A bounded latest-video window can miss uploads between checks. Scheduling and notifications remain separate.</p>' : ''}
 <h2>Pricing</h2>${pricingTable(a)}
