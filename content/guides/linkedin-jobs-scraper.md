@@ -1,14 +1,38 @@
 ---
-title: Scrape LinkedIn Jobs Without Login — Export Job Listings to JSON, CSV or Excel
-h1: Scrape LinkedIn jobs without logging in
+title: LinkedIn Jobs Scraper | Daily Job Alerts, CSV and Alternatives
+h1: Track new LinkedIn jobs and export them to CSV
 short: LinkedIn Jobs Scraper
 kicker: Jobs
 actor: linkedin-jobs-scraper
-description: Scrape LinkedIn job postings by keyword, location, date, work type and seniority, drop unwanted titles and companies, and export titles, companies, pay ranges, applicant counts and descriptions — from public guest job pages, no account or cookies.
-updated: 2026-10-11
+description: Set up a daily LinkedIn job search, skip listings you already saw and compare four Apify alternatives by result cost, startup fee and filters.
+updated: 2026-12-16
 ---
 
-LinkedIn is the largest job board in the world, but its search pages are built for scrolling, not for analysis. If you want to track new roles every day, compare pay across cities or feed postings into your own job board, you need them as rows. This guide shows how to scrape LinkedIn job searches into JSON, CSV or Excel — **without a LinkedIn account, cookies or a browser extension** — for {{price}}.
+For an occasional search, start with [LinkedIn Jobs](https://www.linkedin.com/jobs/) for free. If your team keeps a hiring spreadsheet, run one public search on a schedule and append the new postings. You can [compare four Apify alternatives](#linkedin-jobs-scraper-alternatives) before choosing a tool.
+
+## Start a daily hiring tracker
+
+[Open the sample input](/assets/linkedin-jobs-daily.json) or copy it below. This example checks up to 25 results for a Berlin team. The seven-day window gives successive runs overlapping listings.
+
+```json
+{
+  "keywords": "data analyst",
+  "location": "Berlin",
+  "datePosted": "pastWeek",
+  "maxJobs": 25,
+  "includeDescription": false,
+  "monitorStoreName": "analyst-berlin-week",
+  "onlyNewJobs": true,
+  "checkClosedJobs": false
+}
+```
+
+1. Edit the role, location and store name. Use a distinct store name for each feed. Leave descriptions off for a quick first check.
+2. Paste the JSON in the Actor's input editor. Set a run budget, run once and verify the titles, companies and links. The first run establishes a baseline and can return billable rows.
+3. Repeat with the same account, settings and store. With `onlyNewJobs` on, previously seen jobs are skipped. An empty second export can be normal. Check the run status before treating it as a quiet day.
+4. Once the sample fits, schedule a daily run. Append new rows to your sheet using `jobId` as the unique key. A result cap can miss postings in a busy market. Split busy feeds by city or role.
+
+{{cta}}
 
 ## How it works (and what it doesn't do)
 
@@ -80,8 +104,9 @@ Synchronous calls wait for the run to finish, so use them for small searches. Fo
 
 ## Recipes
 
-### Daily alert for new roles
-Schedule a run each morning with **Date posted** set to `past24h`, your keywords and locations, and descriptions off. Send the new rows to Slack or email through Apify's integrations, n8n, Make or Zapier, and you get yesterday's postings without opening LinkedIn.
+### Follow applicant growth
+
+For a weekly hiring report, set `onlyNewJobs` to false and retain each dated export. Join rows on `jobId`. Use `applicantsGained` when both checks have counts. Leave unknown values blank. Returning known jobs again can increase the number of billable rows.
 
 ### Compare a role across cities
 Search one title with several entries in **Locations**, for example London, Manchester, Berlin and Amsterdam, and set **Max jobs** high enough to cover them. Group the results by `searchLocation` to compare volume, the `seniority` mix, `applicants` (competition) and, where published, `salary`.
@@ -93,15 +118,21 @@ Open LinkedIn's job search, filter it to one company, copy the URL and paste it 
 
 {{pricing}}
 
-You pay per job returned; there is no separate charge for compute or proxies. Filtered-out jobs are not charged. Set **Maximum cost per run** and the Actor stops when the budget is used up.
+A run can incur a start fee even if the export is empty. Set **Maximum cost per run** before scheduling. Check the current plan and event prices on Apify.
 
-## How it compares
+## LinkedIn Jobs scraper alternatives
 
-| Approach | Good at | Watch out for |
-|---|---|---|
-| **This tool** | No login and no account risk; LinkedIn's own filters plus title and company filters; descriptions, pay and applicant counts when public | Logged-out view only; about 1,000 results per search; some jobs may be region-locked |
-| Logged-in scrapers and browser extensions | Data that only signed-in users see | They use your account session, which LinkedIn's terms prohibit and which can get the account restricted |
-| Copy-paste from linkedin.com | Small one-off checks | Does not scale and keeps no history |
+Apify Store snapshot from 16 December 2026. Prices in USD use the FREE plan. The result column multiplies the primary event price by 1,000, excluding the separate start fee and optional events. The last column highlights documented inputs.
+
+| Actor | 1,000 results | Per start | Useful for |
+|---|---:|---:|---|
+| [WebDataTools](/tools/linkedin-jobs-scraper/) | $0.25 | $0.00005 | Save a search history and return only new jobs |
+| [valig](https://apify.com/valig/linkedin-jobs-scraper) | $0.40 | $0.001 | Skip specified job IDs and filter titles |
+| [cheap_scraper](https://apify.com/cheap_scraper/linkedin-job-scraper) | $0.70 | $0.005 | Include or exclude locations and companies |
+| [bebity](https://apify.com/bebity/linkedin-jobs-scraper) | $1.50 | $0.00005 | Search by industry and enrich company records |
+| [curious_coder](https://apify.com/curious_coder/linkedin-jobs-scraper) | $2.00 | $0.00005 | Split a search by location and filter by distance |
+
+For 30 starts with 25 billable results each, the WebDataTools events in this snapshot cost **$0.189** (750 × $0.00025 + 30 × $0.00005). Actual volume can change as the feed repeats. Optional AI analysis or company enrichment on other tools can add fees. Check each listing before running. To evaluate coverage, compare the job IDs that match your own filters on a small sample. Listed prices alone cannot tell you how many usable matches you will get.
 
 ## FAQ
 

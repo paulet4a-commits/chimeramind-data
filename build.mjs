@@ -19,6 +19,12 @@ const here = import.meta.dirname;
 const dist = path.join(here, 'dist');
 validateData(here, { release: process.argv.includes('--release') });
 const actors = JSON.parse(fs.readFileSync(path.join(here, 'data', 'actors.json'), 'utf8'));
+// Use local artwork only while the public Store has no image for this tool.
+for (const [slug, actor] of Object.entries(actors)) {
+    if (!actor.icon && fs.existsSync(path.join(here, 'public/assets/actor-icons', slug + '.png'))) {
+        actor.icon = '/assets/actor-icons/' + slug + '.png';
+    }
+}
 // Search phrases Google already shows a tool page for (Search Console); they lead the title and get a short "searched as" note.
 const intents = JSON.parse(fs.readFileSync(path.join(here, 'data', 'search-intents.json'), 'utf8'));
 const renderedPages = [];

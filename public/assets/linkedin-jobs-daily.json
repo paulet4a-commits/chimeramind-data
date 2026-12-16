@@ -1,0 +1,10 @@
+{
+  "keywords": "data analyst",
+  "location": "Berlin",
+  "datePosted": "pastWeek",
+  "maxJobs": 25,
+  "includeDescription": false,
+  "monitorStoreName": "analyst-berlin-week",
+  "onlyNewJobs": true,
+  "checkClosedJobs": false
+}
