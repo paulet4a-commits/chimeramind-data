@@ -10,6 +10,7 @@ import { WORKFLOWS, relatedActors, attributedUrl } from './src/growth.mjs';
 import { validateData, hash } from './src/quality.mjs';
 import { QUICKSTARTS, n8nStarter } from './src/quickstarts.mjs';
 import { comparisonFrame } from './src/export-comparison.mjs';
+import { firstRun } from './src/first-run.mjs';
 import { distributionManifest } from './src/distribution.mjs';
 import { agentAccess, agentIndex } from './src/agent-access.mjs';
 
@@ -67,7 +68,7 @@ for (const g of guides) {
     const spec = `<aside class="spec"><div class="spec-card">
 <div class="row">${a.icon ? `<img src="${esc(a.icon)}" alt="" width="44" height="44">` : ''}<h4>${esc(a.title)}</h4></div>
 <dl><dt>Primary event rate</dt><dd>${a.price ? `${money(a.price.usd)} / 1k ${esc(a.price.unit)}s` : '—'}</dd><dt>Billing</dt><dd>Event rates; additional fees may apply</dd><dt>Output</dt><dd>JSON · CSV · Excel</dd><dt>Access</dt><dd>API · MCP · no-code</dd></dl>
-<a class="btn" href="${esc(attributedUrl(a, { page: `/guides/${g.slug}/`, placement: 'spec' }))}">Try it free on Apify</a><p><a href="/tools/${a.name}/">Tool details</a></p></div>
+<a class="btn" href="${esc(attributedUrl(a, { page: `/guides/${g.slug}/`, placement: 'spec' }))}">View pricing and input on Apify</a><p><a href="/tools/${a.name}/">Tool details</a></p></div>
 ${toc.length > 2 ? `<nav class="toc"><b>On this page</b><ol>${toc.map((t) => `<li><a href="#${t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}">${esc(t)}</a></li>`).join('')}</ol></nav>` : ''}
 </aside>`;
     const body = `<div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / ${esc(g.meta.short ?? a.title)}</div>
@@ -149,7 +150,7 @@ for (const a of all) {
     const guide = guideFor[a.name];
     const asked = Array.isArray(intents[a.name]) ? intents[a.name] : [];
     const searched = asked.length ? `<p class="lede">Use it as a ${asked.map(esc).join(', ')}: one call returns structured rows you can export as JSON, CSV or Excel.</p>` : '';
-    const body = `<div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / ${esc(a.title)}</div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">${esc(CAT_LABEL[a.categories[0]] ?? 'Data tool')}</div><h1>${esc(asked[0] ? `${asked[0]} — ${a.title.split(/ [(—–:]/)[0]}` : a.title)}</h1><p class="lede">${esc(a.description)}</p>${searched}<p class="cta-row"><a class="btn" href="${esc(attributedUrl(a, { page: toolPath, placement: 'tool_primary' }))}">Run ${esc(a.title)} on Apify →</a></p>${guide ? `<p><a href="/guides/${guide.slug}/">Read the step-by-step guide</a></p>` : ''}</div></section><article class="prose"><h2>Pricing</h2>${pricingTable(a)}<h2>Sample output</h2>${sampleBlock(sampleOf(a.name))}<h2>Call from code</h2><p>Use the existing catalog input below as a starting point. Review the tool's input form on Apify before running it.</p>${codeTabs(a)}${agentAccess(a)}</article>${growthLinks(a)}</div>`;
+    const body = `<div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / ${esc(a.title)}</div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">${esc(CAT_LABEL[a.categories[0]] ?? 'Data tool')}</div><h1>${esc(asked[0] ? `${asked[0]} — ${a.title.split(/ [(—–:]/)[0]}` : a.title)}</h1><p class="lede">${esc(a.description)}</p>${searched}${firstRun(a)}<p class="cta-row"><a class="btn" href="${esc(attributedUrl(a, { page: toolPath, placement: 'tool_primary' }))}">Open on Apify →</a></p>${guide ? `<p><a href="/guides/${guide.slug}/">Read the step-by-step guide</a></p>` : ''}</div></section><article class="prose"><h2>Pricing</h2>${pricingTable(a)}<h2>Sample output</h2>${sampleBlock(sampleOf(a.name))}<h2>Call from code</h2><p>Use the existing catalog input below as a starting point. Review the tool's input form on Apify before running it.</p>${codeTabs(a)}${agentAccess(a)}</article>${growthLinks(a)}</div>`;
     write(`tools/${a.name}/index.html`, page({ path: toolPath, title: asked[0] ? `${asked[0]} — ${a.title.split(/ [(—–:]/)[0]} | ${SITE.name}` : `${a.title} — API, output & pricing | ${SITE.name}`, description: asked[0] ? `${asked[0]}: ${a.description}` : a.description, nav: 'tools', actors, body, jsonLd: [{ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.title, description: a.description, applicationCategory: 'DeveloperApplication', operatingSystem: 'Web, API', url: `${SITE.origin}${toolPath}`, offers: { '@type': 'Offer', price: a.price.usd, priceCurrency: 'USD', description: `Catalog price per ${a.price.unit}` } }, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Tools', item: `${SITE.origin}/tools/` }, { '@type': 'ListItem', position: 2, name: a.title, item: `${SITE.origin}${toolPath}` }] }] }));
 }
 for (const w of WORKFLOWS) {
@@ -159,9 +160,10 @@ write('workflows/index.html', page({ path: '/workflows/', title: `Lead, RAG, SEO
 
 // ---- 404, sitemap, robots, CNAME
 write('404.html', page({ path: '/404.html', title: `Not found | ${SITE.name}`, description: 'Page not found.', actors, noindex: true, body: '<div class="wrap"><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">404</div><h1>That page moved or never existed.</h1><p class="lede"><a href="/guides/">Browse the guides</a> or <a href="/tools/">all tools</a>.</p></div></section></div>' }));
-const today = new Date().toISOString().slice(0, 10);
+// Only report an editorial date when the source provides one.
+const editorialDates = new Map(guides.filter(g => /^\d{4}-\d{2}-\d{2}$/.test(g.meta.updated)).map(g => [`/guides/${g.slug}/`,g.meta.updated]));
 const urls = renderedPages.map(p => new URL(p.url).pathname);
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE.origin}${u}</loc><lastmod>${guides.find((g) => `/guides/${g.slug}/` === u)?.meta.updated ?? today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE.origin}${u}</loc>${editorialDates.has(u) ? `<lastmod>${editorialDates.get(u)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE.origin}/sitemap.xml\n`);
 write('llms.txt', agentIndex(active, SITE.origin));
 write('CNAME', 'data.chimeramind.com\n');

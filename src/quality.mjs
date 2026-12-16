@@ -119,6 +119,13 @@ export function validateDist(root) {
     for (const a of Object.values(actors)) assert.ok(seen.has(`https://data.chimeramind.com/tools/${a.name}/`), `Missing actor landing: ${a.name}`);
     for (const w of WORKFLOWS) assert.ok(seen.has(`https://data.chimeramind.com/workflows/${w.slug}/`), `Missing workflow page: ${w.slug}`);
     for (const r of QUICKSTARTS) assert.ok(seen.has(`https://data.chimeramind.com/start/${r.slug}/`), `Missing starter page: ${r.slug}`);
+    for (const actor of Object.values(actors).filter(a => !a.deprecated)) {
+        const html = fs.readFileSync(path.join(dist,'tools',actor.name,'index.html'),'utf8');
+        const recipes = QUICKSTARTS.filter(r => r.actor === actor.name);
+        const kind = recipes.length ? 'recipe' : Object.keys(actor.prefill ?? {}).length ? 'input' : 'configure';
+        assert.ok(html.includes('data-first-run="'+kind+'"'), 'Missing first-run instructions for '+actor.name);
+        for (const r of recipes) assert.ok(html.includes('href="/start/'+r.slug+'/"'), 'Missing direct link to '+r.slug);
+    }
     assert.equal(fs.readFileSync(path.join(dist, 'CNAME'), 'utf8').trim(), 'data.chimeramind.com');
     assert.ok(fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8').includes('Sitemap: https://data.chimeramind.com/sitemap.xml'));
     const manifest = JSON.parse(fs.readFileSync(path.join(dist, 'build-manifest.json')));
