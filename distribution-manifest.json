@@ -1,8 +1,8 @@
 {
   "version": 1,
   "origin": "https://data.chimeramind.com",
-  "generatedAt": "2026-12-16T14:59:20.856Z",
-  "sourceCommit": "4173fddc7ddd4e7a9057f6c3c2885b375987f3e6",
+  "generatedAt": "2026-12-16T17:36:21.043Z",
+  "sourceCommit": "4cb5f3be104a41f4b07655258be013fdccc28ee5",
   "products": [
     {
       "product": "apify--css-selector-extractor",
@@ -106,7 +106,12 @@
           "title": "Google News Scraper API — Articles, Sources and Publisher Links"
         }
       ],
-      "workflows": []
+      "workflows": [
+        {
+          "url": "https://data.chimeramind.com/workflows/news-monitor/",
+          "title": "Google News and press release monitor"
+        }
+      ]
     },
     {
       "product": "apify--bulk-image-downloader",
@@ -218,7 +223,12 @@
           "title": "PR Newswire API Alternative: Press Release Monitor"
         }
       ],
-      "workflows": []
+      "workflows": [
+        {
+          "url": "https://data.chimeramind.com/workflows/news-monitor/",
+          "title": "Google News and press release monitor"
+        }
+      ]
     },
     {
       "product": "apify--article-extractor",
@@ -227,6 +237,17 @@
       "storeUrl": "https://apify.com/webdatatools/article-extractor",
       "toolUrl": "https://data.chimeramind.com/tools/article-extractor/",
       "preferredUrl": "https://data.chimeramind.com/tools/article-extractor/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--tiktok-video-scraper",
+      "actor": "tiktok-video-scraper",
+      "title": "TikTok Video Scraper and Views Tracker: Likes, Shares, Stats",
+      "storeUrl": "https://apify.com/webdatatools/tiktok-video-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/tiktok-video-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/tiktok-video-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -253,28 +274,6 @@
       ]
     },
     {
-      "product": "apify--tiktok-video-scraper",
-      "actor": "tiktok-video-scraper",
-      "title": "TikTok Video Scraper and Views Tracker: Likes, Shares, Stats",
-      "storeUrl": "https://apify.com/webdatatools/tiktok-video-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/tiktok-video-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/tiktok-video-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--telegram-channel-scraper",
-      "actor": "telegram-channel-scraper",
-      "title": "Telegram Channel Scraper: Posts & Views per Hour",
-      "storeUrl": "https://apify.com/webdatatools/telegram-channel-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/telegram-channel-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/telegram-channel-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--amazon-product-scraper",
       "actor": "amazon-product-scraper",
       "title": "Amazon Product Scraper and Price Monitor: ASIN, BSR, Offers",
@@ -297,34 +296,12 @@
       "workflows": []
     },
     {
-      "product": "apify--tiktok-comments-scraper",
-      "actor": "tiktok-comments-scraper",
-      "title": "TikTok Comments Scraper and Monitor: Replies, New Comments",
-      "storeUrl": "https://apify.com/webdatatools/tiktok-comments-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/tiktok-comments-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/tiktok-comments-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--2gis-places-scraper",
-      "actor": "2gis-places-scraper",
-      "title": "2GIS Scraper (Парсер 2ГИС): Places, Phones, Websites",
-      "storeUrl": "https://apify.com/webdatatools/2gis-places-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/2gis-places-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/2gis-places-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--yandex-maps-scraper",
-      "actor": "yandex-maps-scraper",
-      "title": "Yandex Maps Scraper and Monitor | Парсер Яндекс Карт",
-      "storeUrl": "https://apify.com/webdatatools/yandex-maps-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/yandex-maps-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/yandex-maps-scraper/",
+      "product": "apify--telegram-channel-scraper",
+      "actor": "telegram-channel-scraper",
+      "title": "Telegram Channel Scraper: Posts & Views per Hour",
+      "storeUrl": "https://apify.com/webdatatools/telegram-channel-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/telegram-channel-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/telegram-channel-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -341,28 +318,34 @@
       "workflows": []
     },
     {
-      "product": "apify--google-maps-email-extractor",
-      "actor": "google-maps-email-extractor",
-      "title": "Google Maps Email Scraper: Only Places With Emails",
-      "storeUrl": "https://apify.com/webdatatools/google-maps-email-extractor",
-      "toolUrl": "https://data.chimeramind.com/tools/google-maps-email-extractor/",
-      "preferredUrl": "https://data.chimeramind.com/guides/google-maps-email-extractor/",
+      "product": "apify--2gis-places-scraper",
+      "actor": "2gis-places-scraper",
+      "title": "2GIS Scraper (Парсер 2ГИС): Places, Phones, Websites",
+      "storeUrl": "https://apify.com/webdatatools/2gis-places-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/2gis-places-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/2gis-places-scraper/",
       "starters": [],
-      "guides": [
-        {
-          "url": "https://data.chimeramind.com/guides/google-maps-email-extractor/",
-          "title": "How to Get Emails from Google Maps — Export Business Leads to CSV or JSON"
-        }
-      ],
+      "guides": [],
       "workflows": []
     },
     {
-      "product": "apify--google-play-reviews-scraper",
-      "actor": "google-play-reviews-scraper",
-      "title": "Google Play Reviews Scraper and Monitor: Developer Replies",
-      "storeUrl": "https://apify.com/webdatatools/google-play-reviews-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/google-play-reviews-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/google-play-reviews-scraper/",
+      "product": "apify--tiktok-comments-scraper",
+      "actor": "tiktok-comments-scraper",
+      "title": "TikTok Comments Scraper and Monitor: Replies, New Comments",
+      "storeUrl": "https://apify.com/webdatatools/tiktok-comments-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/tiktok-comments-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/tiktok-comments-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--yandex-maps-scraper",
+      "actor": "yandex-maps-scraper",
+      "title": "Yandex Maps Scraper and Monitor | Парсер Яндекс Карт",
+      "storeUrl": "https://apify.com/webdatatools/yandex-maps-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/yandex-maps-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/yandex-maps-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -410,6 +393,33 @@
       ]
     },
     {
+      "product": "apify--google-play-reviews-scraper",
+      "actor": "google-play-reviews-scraper",
+      "title": "Google Play Reviews Scraper and Monitor: Developer Replies",
+      "storeUrl": "https://apify.com/webdatatools/google-play-reviews-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/google-play-reviews-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/google-play-reviews-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--google-maps-email-extractor",
+      "actor": "google-maps-email-extractor",
+      "title": "Google Maps Email Scraper: Only Places With Emails",
+      "storeUrl": "https://apify.com/webdatatools/google-maps-email-extractor",
+      "toolUrl": "https://data.chimeramind.com/tools/google-maps-email-extractor/",
+      "preferredUrl": "https://data.chimeramind.com/guides/google-maps-email-extractor/",
+      "starters": [],
+      "guides": [
+        {
+          "url": "https://data.chimeramind.com/guides/google-maps-email-extractor/",
+          "title": "How to Get Emails from Google Maps — Export Business Leads to CSV or JSON"
+        }
+      ],
+      "workflows": []
+    },
+    {
       "product": "apify--md999-classifieds-scraper",
       "actor": "md999-classifieds-scraper",
       "title": "999.md Scraper | Парсер 999.md: Moldova Classifieds, Prices",
@@ -421,33 +431,12 @@
       "workflows": []
     },
     {
-      "product": "apify--lazada-scraper",
-      "actor": "lazada-scraper",
-      "title": "Lazada Product Scraper: Prices, Units Sold and Reviews",
-      "storeUrl": "https://apify.com/webdatatools/lazada-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/lazada-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/start/lazada-price-tracker/",
-      "starters": [
-        {
-          "url": "https://data.chimeramind.com/start/lazada-price-tracker/",
-          "title": "Track Lazada product prices in Malaysia"
-        }
-      ],
-      "guides": [
-        {
-          "url": "https://data.chimeramind.com/guides/lazada-price-tracker/",
-          "title": "Lazada Price Tracker for Malaysia with n8n and Make"
-        }
-      ],
-      "workflows": []
-    },
-    {
-      "product": "apify--overpass-poi-extractor",
-      "actor": "overpass-poi-extractor",
-      "title": "OpenStreetMap Scraper: OSM POI Extractor (Overpass API)",
-      "storeUrl": "https://apify.com/webdatatools/overpass-poi-extractor",
-      "toolUrl": "https://data.chimeramind.com/tools/overpass-poi-extractor/",
-      "preferredUrl": "https://data.chimeramind.com/tools/overpass-poi-extractor/",
+      "product": "apify--youtube-search-scraper",
+      "actor": "youtube-search-scraper",
+      "title": "YouTube Search Scraper: Keyword Rank Tracker, No API Key",
+      "storeUrl": "https://apify.com/webdatatools/youtube-search-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/youtube-search-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/youtube-search-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -474,14 +463,35 @@
       ]
     },
     {
-      "product": "apify--youtube-search-scraper",
-      "actor": "youtube-search-scraper",
-      "title": "YouTube Search Scraper: Keyword Rank Tracker, No API Key",
-      "storeUrl": "https://apify.com/webdatatools/youtube-search-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/youtube-search-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/youtube-search-scraper/",
+      "product": "apify--overpass-poi-extractor",
+      "actor": "overpass-poi-extractor",
+      "title": "OpenStreetMap Scraper: OSM POI Extractor (Overpass API)",
+      "storeUrl": "https://apify.com/webdatatools/overpass-poi-extractor",
+      "toolUrl": "https://data.chimeramind.com/tools/overpass-poi-extractor/",
+      "preferredUrl": "https://data.chimeramind.com/tools/overpass-poi-extractor/",
       "starters": [],
       "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--lazada-scraper",
+      "actor": "lazada-scraper",
+      "title": "Lazada Product Scraper: Prices, Units Sold and Reviews",
+      "storeUrl": "https://apify.com/webdatatools/lazada-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/lazada-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/start/lazada-price-tracker/",
+      "starters": [
+        {
+          "url": "https://data.chimeramind.com/start/lazada-price-tracker/",
+          "title": "Track Lazada product prices in Malaysia"
+        }
+      ],
+      "guides": [
+        {
+          "url": "https://data.chimeramind.com/guides/lazada-price-tracker/",
+          "title": "Lazada Price Tracker for Malaysia with n8n and Make"
+        }
+      ],
       "workflows": []
     },
     {
@@ -529,23 +539,34 @@
       "workflows": []
     },
     {
-      "product": "apify--booking-scraper",
-      "actor": "booking-scraper",
-      "title": "Booking.com Hotel Prices Scraper: Taxes, Deals, Room Rates",
-      "storeUrl": "https://apify.com/webdatatools/booking-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/booking-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/booking-scraper/",
+      "product": "apify--seek-jobs-scraper",
+      "actor": "seek-jobs-scraper",
+      "title": "Seek Jobs Scraper: Australia and New Zealand Job Listings",
+      "storeUrl": "https://apify.com/webdatatools/seek-jobs-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/seek-jobs-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/seek-jobs-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
     },
     {
-      "product": "apify--trustpilot-reviews-scraper",
-      "actor": "trustpilot-reviews-scraper",
-      "title": "Trustpilot Reviews Scraper and Monitor: Replies, No Login",
-      "storeUrl": "https://apify.com/webdatatools/trustpilot-reviews-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/trustpilot-reviews-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/trustpilot-reviews-scraper/",
+      "product": "apify--airbnb-scraper",
+      "actor": "airbnb-scraper",
+      "title": "Airbnb Scraper - Listings, Prices & Daily Price Tracker",
+      "storeUrl": "https://apify.com/webdatatools/airbnb-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/airbnb-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/airbnb-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--spotify-playlist-scraper",
+      "actor": "spotify-playlist-scraper",
+      "title": "Spotify Playlist Scraper (Tracks, Artists, Previews)",
+      "storeUrl": "https://apify.com/webdatatools/spotify-playlist-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/spotify-playlist-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/spotify-playlist-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -567,23 +588,23 @@
       "workflows": []
     },
     {
-      "product": "apify--seek-jobs-scraper",
-      "actor": "seek-jobs-scraper",
-      "title": "Seek Jobs Scraper: Australia and New Zealand Job Listings",
-      "storeUrl": "https://apify.com/webdatatools/seek-jobs-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/seek-jobs-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/seek-jobs-scraper/",
+      "product": "apify--booking-scraper",
+      "actor": "booking-scraper",
+      "title": "Booking.com Hotel Prices Scraper: Taxes, Deals, Room Rates",
+      "storeUrl": "https://apify.com/webdatatools/booking-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/booking-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/booking-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
     },
     {
-      "product": "apify--spotify-playlist-scraper",
-      "actor": "spotify-playlist-scraper",
-      "title": "Spotify Playlist Scraper (Tracks, Artists, Previews)",
-      "storeUrl": "https://apify.com/webdatatools/spotify-playlist-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/spotify-playlist-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/spotify-playlist-scraper/",
+      "product": "apify--trustpilot-reviews-scraper",
+      "actor": "trustpilot-reviews-scraper",
+      "title": "Trustpilot Reviews Scraper and Monitor: Replies, No Login",
+      "storeUrl": "https://apify.com/webdatatools/trustpilot-reviews-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/trustpilot-reviews-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/trustpilot-reviews-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -621,17 +642,6 @@
       "workflows": []
     },
     {
-      "product": "apify--airbnb-scraper",
-      "actor": "airbnb-scraper",
-      "title": "Airbnb Scraper - Listings, Prices & Daily Price Tracker",
-      "storeUrl": "https://apify.com/webdatatools/airbnb-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/airbnb-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/airbnb-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--github-trending-scraper",
       "actor": "github-trending-scraper",
       "title": "GitHub Trending Repositories Scraper",
@@ -654,12 +664,12 @@
       "workflows": []
     },
     {
-      "product": "apify--social-media-finder",
-      "actor": "social-media-finder",
-      "title": "Social Media Finder (Brand Website Profile Links)",
-      "storeUrl": "https://apify.com/webdatatools/social-media-finder",
-      "toolUrl": "https://data.chimeramind.com/tools/social-media-finder/",
-      "preferredUrl": "https://data.chimeramind.com/tools/social-media-finder/",
+      "product": "apify--rss-feed-reader",
+      "actor": "rss-feed-reader",
+      "title": "RSS Feed Reader (RSS and Atom Items)",
+      "storeUrl": "https://apify.com/webdatatools/rss-feed-reader",
+      "toolUrl": "https://data.chimeramind.com/tools/rss-feed-reader/",
+      "preferredUrl": "https://data.chimeramind.com/tools/rss-feed-reader/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -671,17 +681,6 @@
       "storeUrl": "https://apify.com/webdatatools/google-patents-scraper",
       "toolUrl": "https://data.chimeramind.com/tools/google-patents-scraper/",
       "preferredUrl": "https://data.chimeramind.com/tools/google-patents-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--rss-feed-reader",
-      "actor": "rss-feed-reader",
-      "title": "RSS Feed Reader (RSS and Atom Items)",
-      "storeUrl": "https://apify.com/webdatatools/rss-feed-reader",
-      "toolUrl": "https://data.chimeramind.com/tools/rss-feed-reader/",
-      "preferredUrl": "https://data.chimeramind.com/tools/rss-feed-reader/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -709,12 +708,12 @@
       "workflows": []
     },
     {
-      "product": "apify--espn-scraper",
-      "actor": "espn-scraper",
-      "title": "ESPN Sports Scraper (Scores, Standings, Teams, Rosters)",
-      "storeUrl": "https://apify.com/webdatatools/espn-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/espn-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/espn-scraper/",
+      "product": "apify--coles-au-scraper",
+      "actor": "coles-au-scraper",
+      "title": "Coles Scraper: Grocery Prices, Specials and Unit Prices",
+      "storeUrl": "https://apify.com/webdatatools/coles-au-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/coles-au-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/coles-au-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -731,23 +730,56 @@
       "workflows": []
     },
     {
-      "product": "apify--aldi-au-scraper",
-      "actor": "aldi-au-scraper",
-      "title": "ALDI Australia Scraper: Prices, Unit Prices & Pack Sizes",
-      "storeUrl": "https://apify.com/webdatatools/aldi-au-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/aldi-au-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/aldi-au-scraper/",
+      "product": "apify--espn-scraper",
+      "actor": "espn-scraper",
+      "title": "ESPN Sports Scraper (Scores, Standings, Teams, Rosters)",
+      "storeUrl": "https://apify.com/webdatatools/espn-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/espn-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/espn-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
     },
     {
-      "product": "apify--coles-au-scraper",
-      "actor": "coles-au-scraper",
-      "title": "Coles Scraper: Grocery Prices, Specials and Unit Prices",
-      "storeUrl": "https://apify.com/webdatatools/coles-au-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/coles-au-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/coles-au-scraper/",
+      "product": "apify--airbnb-reviews-scraper",
+      "actor": "airbnb-reviews-scraper",
+      "title": "Airbnb Reviews Scraper: Ratings, Review Text & Host Replies",
+      "storeUrl": "https://apify.com/webdatatools/airbnb-reviews-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/airbnb-reviews-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/airbnb-reviews-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--social-media-finder",
+      "actor": "social-media-finder",
+      "title": "Social Media Finder (Brand Website Profile Links)",
+      "storeUrl": "https://apify.com/webdatatools/social-media-finder",
+      "toolUrl": "https://data.chimeramind.com/tools/social-media-finder/",
+      "preferredUrl": "https://data.chimeramind.com/tools/social-media-finder/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--flipkart-scraper",
+      "actor": "flipkart-scraper",
+      "title": "Flipkart Product Scraper (Prices & Ratings)",
+      "storeUrl": "https://apify.com/webdatatools/flipkart-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/flipkart-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/flipkart-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--gumtree-scraper",
+      "actor": "gumtree-scraper",
+      "title": "Gumtree Scraper UK: Cars, Prices, New and Sold Ads Monitor",
+      "storeUrl": "https://apify.com/webdatatools/gumtree-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/gumtree-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/gumtree-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -775,23 +807,23 @@
       "workflows": []
     },
     {
-      "product": "apify--airbnb-reviews-scraper",
-      "actor": "airbnb-reviews-scraper",
-      "title": "Airbnb Reviews Scraper: Ratings, Review Text & Host Replies",
-      "storeUrl": "https://apify.com/webdatatools/airbnb-reviews-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/airbnb-reviews-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/airbnb-reviews-scraper/",
+      "product": "apify--foundit-jobs-scraper",
+      "actor": "foundit-jobs-scraper",
+      "title": "Foundit Jobs Scraper: Ex Monster India, Salaries, Skills",
+      "storeUrl": "https://apify.com/webdatatools/foundit-jobs-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/foundit-jobs-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/foundit-jobs-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
     },
     {
-      "product": "apify--gumtree-scraper",
-      "actor": "gumtree-scraper",
-      "title": "Gumtree Scraper UK: Cars, Prices, New and Sold Ads Monitor",
-      "storeUrl": "https://apify.com/webdatatools/gumtree-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/gumtree-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/gumtree-scraper/",
+      "product": "apify--totaljobs-scraper",
+      "actor": "totaljobs-scraper",
+      "title": "Totaljobs Scraper | UK Jobs, Salaries, Market Snapshot",
+      "storeUrl": "https://apify.com/webdatatools/totaljobs-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/totaljobs-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/totaljobs-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -808,12 +840,34 @@
       "workflows": []
     },
     {
-      "product": "apify--flipkart-scraper",
-      "actor": "flipkart-scraper",
-      "title": "Flipkart Product Scraper (Prices & Ratings)",
-      "storeUrl": "https://apify.com/webdatatools/flipkart-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/flipkart-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/flipkart-scraper/",
+      "product": "apify--aldi-au-scraper",
+      "actor": "aldi-au-scraper",
+      "title": "ALDI Australia Scraper: Prices, Unit Prices & Pack Sizes",
+      "storeUrl": "https://apify.com/webdatatools/aldi-au-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/aldi-au-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/aldi-au-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--google-images-scraper",
+      "actor": "google-images-scraper",
+      "title": "Google Images Scraper: Image Search, License & Size Filters",
+      "storeUrl": "https://apify.com/webdatatools/google-images-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/google-images-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/google-images-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--google-shopping-scraper",
+      "actor": "google-shopping-scraper",
+      "title": "Google Shopping Scraper (Product Prices, Sellers, Ratings)",
+      "storeUrl": "https://apify.com/webdatatools/google-shopping-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/google-shopping-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/google-shopping-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -836,50 +890,6 @@
       "storeUrl": "https://apify.com/webdatatools/reed-jobs-scraper",
       "toolUrl": "https://data.chimeramind.com/tools/reed-jobs-scraper/",
       "preferredUrl": "https://data.chimeramind.com/tools/reed-jobs-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--foundit-jobs-scraper",
-      "actor": "foundit-jobs-scraper",
-      "title": "Foundit Jobs Scraper: Ex Monster India, Salaries, Skills",
-      "storeUrl": "https://apify.com/webdatatools/foundit-jobs-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/foundit-jobs-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/foundit-jobs-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--google-shopping-scraper",
-      "actor": "google-shopping-scraper",
-      "title": "Google Shopping Scraper (Product Prices, Sellers, Ratings)",
-      "storeUrl": "https://apify.com/webdatatools/google-shopping-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/google-shopping-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/google-shopping-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--totaljobs-scraper",
-      "actor": "totaljobs-scraper",
-      "title": "Totaljobs Scraper | UK Jobs, Salaries, Market Snapshot",
-      "storeUrl": "https://apify.com/webdatatools/totaljobs-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/totaljobs-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/totaljobs-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--google-images-scraper",
-      "actor": "google-images-scraper",
-      "title": "Google Images Scraper: Image Search, License & Size Filters",
-      "storeUrl": "https://apify.com/webdatatools/google-images-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/google-images-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/google-images-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -945,6 +955,64 @@
       "workflows": []
     },
     {
+      "product": "apify--sitemap-extractor",
+      "actor": "sitemap-extractor",
+      "title": "Sitemap URL Extractor & Change Monitor",
+      "storeUrl": "https://apify.com/webdatatools/sitemap-extractor",
+      "toolUrl": "https://data.chimeramind.com/tools/sitemap-extractor/",
+      "preferredUrl": "https://data.chimeramind.com/tools/sitemap-extractor/",
+      "starters": [],
+      "guides": [],
+      "workflows": [
+        {
+          "url": "https://data.chimeramind.com/workflows/rag/",
+          "title": "RAG knowledge pipeline"
+        },
+        {
+          "url": "https://data.chimeramind.com/workflows/seo/",
+          "title": "SEO audit workflow"
+        }
+      ]
+    },
+    {
+      "product": "apify--structured-data-extractor",
+      "actor": "structured-data-extractor",
+      "title": "Structured Data & JSON-LD Extractor (Schema.org, Open Graph)",
+      "storeUrl": "https://apify.com/webdatatools/structured-data-extractor",
+      "toolUrl": "https://data.chimeramind.com/tools/structured-data-extractor/",
+      "preferredUrl": "https://data.chimeramind.com/tools/structured-data-extractor/",
+      "starters": [],
+      "guides": [],
+      "workflows": [
+        {
+          "url": "https://data.chimeramind.com/workflows/seo/",
+          "title": "SEO audit workflow"
+        }
+      ]
+    },
+    {
+      "product": "apify--wayback-page-diff",
+      "actor": "wayback-page-diff",
+      "title": "Wayback Machine Snapshot & Page Change Tracker",
+      "storeUrl": "https://apify.com/webdatatools/wayback-page-diff",
+      "toolUrl": "https://data.chimeramind.com/tools/wayback-page-diff/",
+      "preferredUrl": "https://data.chimeramind.com/tools/wayback-page-diff/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--app-store-lookup",
+      "actor": "app-store-lookup",
+      "title": "App Store Scraper and Monitor: iOS Ratings, Versions, Charts",
+      "storeUrl": "https://apify.com/webdatatools/app-store-lookup",
+      "toolUrl": "https://data.chimeramind.com/tools/app-store-lookup/",
+      "preferredUrl": "https://data.chimeramind.com/tools/app-store-lookup/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
       "product": "apify--package-health-checker",
       "actor": "package-health-checker",
       "title": "npm, PyPI & Crates.io Package Health Checker",
@@ -973,6 +1041,39 @@
       "storeUrl": "https://apify.com/webdatatools/subdomain-finder",
       "toolUrl": "https://data.chimeramind.com/tools/subdomain-finder/",
       "preferredUrl": "https://data.chimeramind.com/tools/subdomain-finder/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--openfda-recall-monitor",
+      "actor": "openfda-recall-monitor",
+      "title": "FDA Recalls & Adverse Events Monitor (openFDA)",
+      "storeUrl": "https://apify.com/webdatatools/openfda-recall-monitor",
+      "toolUrl": "https://data.chimeramind.com/tools/openfda-recall-monitor/",
+      "preferredUrl": "https://data.chimeramind.com/tools/openfda-recall-monitor/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--vscode-marketplace-extensions",
+      "actor": "vscode-marketplace-extensions",
+      "title": "VS Code Marketplace Extension Scraper (installs, ratings)",
+      "storeUrl": "https://apify.com/webdatatools/vscode-marketplace-extensions",
+      "toolUrl": "https://data.chimeramind.com/tools/vscode-marketplace-extensions/",
+      "preferredUrl": "https://data.chimeramind.com/tools/vscode-marketplace-extensions/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--github-repo-health",
+      "actor": "github-repo-health",
+      "title": "GitHub Repo Health Checker and Scraper: OpenSSF Scorecard",
+      "storeUrl": "https://apify.com/webdatatools/github-repo-health",
+      "toolUrl": "https://data.chimeramind.com/tools/github-repo-health/",
+      "preferredUrl": "https://data.chimeramind.com/tools/github-repo-health/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -1016,97 +1117,6 @@
       "workflows": []
     },
     {
-      "product": "apify--github-repo-health",
-      "actor": "github-repo-health",
-      "title": "GitHub Repo Health Checker and Scraper: OpenSSF Scorecard",
-      "storeUrl": "https://apify.com/webdatatools/github-repo-health",
-      "toolUrl": "https://data.chimeramind.com/tools/github-repo-health/",
-      "preferredUrl": "https://data.chimeramind.com/tools/github-repo-health/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--openfda-recall-monitor",
-      "actor": "openfda-recall-monitor",
-      "title": "FDA Recalls & Adverse Events Monitor (openFDA)",
-      "storeUrl": "https://apify.com/webdatatools/openfda-recall-monitor",
-      "toolUrl": "https://data.chimeramind.com/tools/openfda-recall-monitor/",
-      "preferredUrl": "https://data.chimeramind.com/tools/openfda-recall-monitor/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--wayback-page-diff",
-      "actor": "wayback-page-diff",
-      "title": "Wayback Machine Snapshot & Page Change Tracker",
-      "storeUrl": "https://apify.com/webdatatools/wayback-page-diff",
-      "toolUrl": "https://data.chimeramind.com/tools/wayback-page-diff/",
-      "preferredUrl": "https://data.chimeramind.com/tools/wayback-page-diff/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--sitemap-extractor",
-      "actor": "sitemap-extractor",
-      "title": "Sitemap URL Extractor & Change Monitor",
-      "storeUrl": "https://apify.com/webdatatools/sitemap-extractor",
-      "toolUrl": "https://data.chimeramind.com/tools/sitemap-extractor/",
-      "preferredUrl": "https://data.chimeramind.com/tools/sitemap-extractor/",
-      "starters": [],
-      "guides": [],
-      "workflows": [
-        {
-          "url": "https://data.chimeramind.com/workflows/rag/",
-          "title": "RAG knowledge pipeline"
-        },
-        {
-          "url": "https://data.chimeramind.com/workflows/seo/",
-          "title": "SEO audit workflow"
-        }
-      ]
-    },
-    {
-      "product": "apify--structured-data-extractor",
-      "actor": "structured-data-extractor",
-      "title": "Structured Data & JSON-LD Extractor (Schema.org, Open Graph)",
-      "storeUrl": "https://apify.com/webdatatools/structured-data-extractor",
-      "toolUrl": "https://data.chimeramind.com/tools/structured-data-extractor/",
-      "preferredUrl": "https://data.chimeramind.com/tools/structured-data-extractor/",
-      "starters": [],
-      "guides": [],
-      "workflows": [
-        {
-          "url": "https://data.chimeramind.com/workflows/seo/",
-          "title": "SEO audit workflow"
-        }
-      ]
-    },
-    {
-      "product": "apify--app-store-lookup",
-      "actor": "app-store-lookup",
-      "title": "App Store Scraper and Monitor: iOS Ratings, Versions, Charts",
-      "storeUrl": "https://apify.com/webdatatools/app-store-lookup",
-      "toolUrl": "https://data.chimeramind.com/tools/app-store-lookup/",
-      "preferredUrl": "https://data.chimeramind.com/tools/app-store-lookup/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--vscode-marketplace-extensions",
-      "actor": "vscode-marketplace-extensions",
-      "title": "VS Code Marketplace Extension Scraper (installs, ratings)",
-      "storeUrl": "https://apify.com/webdatatools/vscode-marketplace-extensions",
-      "toolUrl": "https://data.chimeramind.com/tools/vscode-marketplace-extensions/",
-      "preferredUrl": "https://data.chimeramind.com/tools/vscode-marketplace-extensions/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--app-store-reviews-scraper",
       "actor": "app-store-reviews-scraper",
       "title": "App Store Reviews Scraper: All Reviews, Developer Replies",
@@ -1139,17 +1149,6 @@
       ]
     },
     {
-      "product": "apify--polymarket-scraper",
-      "actor": "polymarket-scraper",
-      "title": "Polymarket Scraper (Prediction Markets, Odds, Volume)",
-      "storeUrl": "https://apify.com/webdatatools/polymarket-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/polymarket-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/polymarket-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--economic-calendar-scraper",
       "actor": "economic-calendar-scraper",
       "title": "Economic Calendar Scraper (Forex Events, Impact, Forecasts)",
@@ -1172,6 +1171,17 @@
       "workflows": []
     },
     {
+      "product": "apify--polymarket-scraper",
+      "actor": "polymarket-scraper",
+      "title": "Polymarket Scraper (Prediction Markets, Odds, Volume)",
+      "storeUrl": "https://apify.com/webdatatools/polymarket-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/polymarket-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/polymarket-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
       "product": "apify--crypto-fear-greed-index",
       "actor": "crypto-fear-greed-index",
       "title": "Crypto Fear & Greed Index (Daily History, Bitcoin Sentiment)",
@@ -1189,6 +1199,65 @@
       "storeUrl": "https://apify.com/webdatatools/zillow-detail-scraper",
       "toolUrl": "https://data.chimeramind.com/tools/zillow-detail-scraper/",
       "preferredUrl": "https://data.chimeramind.com/tools/zillow-detail-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--pdf-to-markdown",
+      "actor": "pdf-to-markdown",
+      "title": "PDF to Markdown Converter (Text, Headings, Metadata)",
+      "storeUrl": "https://apify.com/webdatatools/pdf-to-markdown",
+      "toolUrl": "https://data.chimeramind.com/tools/pdf-to-markdown/",
+      "preferredUrl": "https://data.chimeramind.com/tools/pdf-to-markdown/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--llms-txt-generator",
+      "actor": "llms-txt-generator",
+      "title": "llms.txt Generator (Website to llms.txt & llms-full.txt)",
+      "storeUrl": "https://apify.com/webdatatools/llms-txt-generator",
+      "toolUrl": "https://data.chimeramind.com/tools/llms-txt-generator/",
+      "preferredUrl": "https://data.chimeramind.com/guides/llms-txt-generator/",
+      "starters": [],
+      "guides": [
+        {
+          "url": "https://data.chimeramind.com/guides/llms-txt-generator/",
+          "title": "llms.txt Generator — Create llms.txt and llms-full.txt for Any Website"
+        }
+      ],
+      "workflows": [
+        {
+          "url": "https://data.chimeramind.com/workflows/rag/",
+          "title": "RAG knowledge pipeline"
+        }
+      ]
+    },
+    {
+      "product": "apify--zillow-scraper",
+      "actor": "zillow-scraper",
+      "title": "Zillow Scraper with Price Drop Monitor: For Sale, Rent, Sold",
+      "storeUrl": "https://apify.com/webdatatools/zillow-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/zillow-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/guides/zillow-scraper/",
+      "starters": [],
+      "guides": [
+        {
+          "url": "https://data.chimeramind.com/guides/zillow-scraper/",
+          "title": "Zillow Scraper — Export Homes for Sale, Rentals and Recently Sold Listings"
+        }
+      ],
+      "workflows": []
+    },
+    {
+      "product": "apify--craigslist-scraper",
+      "actor": "craigslist-scraper",
+      "title": "Craigslist Scraper: Listings, Housing, Cars & Price Alerts",
+      "storeUrl": "https://apify.com/webdatatools/craigslist-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/craigslist-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/craigslist-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -1232,83 +1301,12 @@
       "workflows": []
     },
     {
-      "product": "apify--craigslist-scraper",
-      "actor": "craigslist-scraper",
-      "title": "Craigslist Scraper: Listings, Housing, Cars & Price Alerts",
-      "storeUrl": "https://apify.com/webdatatools/craigslist-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/craigslist-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/craigslist-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--redfin-scraper",
-      "actor": "redfin-scraper",
-      "title": "Redfin Scraper: Homes for Sale, Prices and Details",
-      "storeUrl": "https://apify.com/webdatatools/redfin-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/redfin-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/redfin-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--kleinanzeigen-scraper",
-      "actor": "kleinanzeigen-scraper",
-      "title": "Kleinanzeigen Scraper and Monitor: Price Drop Alerts",
-      "storeUrl": "https://apify.com/webdatatools/kleinanzeigen-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/kleinanzeigen-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/kleinanzeigen-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--infojobs-scraper",
-      "actor": "infojobs-scraper",
-      "title": "InfoJobs Scraper and Monitor: Spain Jobs, Salaries, Alerts",
-      "storeUrl": "https://apify.com/webdatatools/infojobs-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/infojobs-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/infojobs-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--jobstreet-scraper",
-      "actor": "jobstreet-scraper",
-      "title": "JobStreet Scraper and JobsDB Scraper: Jobs, Salaries, Alerts",
-      "storeUrl": "https://apify.com/webdatatools/jobstreet-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/jobstreet-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/jobstreet-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--career-site-jobs-api",
-      "actor": "career-site-jobs-api",
-      "title": "Greenhouse Lever Jobs Scraper - Career Site Jobs API",
-      "storeUrl": "https://apify.com/webdatatools/career-site-jobs-api",
-      "toolUrl": "https://data.chimeramind.com/tools/career-site-jobs-api/",
-      "preferredUrl": "https://data.chimeramind.com/tools/career-site-jobs-api/",
-      "starters": [],
-      "guides": [],
-      "workflows": [
-        {
-          "url": "https://data.chimeramind.com/workflows/hiring/",
-          "title": "Hiring research"
-        }
-      ]
-    },
-    {
-      "product": "apify--autoscout24-scraper",
-      "actor": "autoscout24-scraper",
-      "title": "AutoScout24 Scraper: Used Car Listings, Prices, Market Data",
-      "storeUrl": "https://apify.com/webdatatools/autoscout24-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/autoscout24-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/autoscout24-scraper/",
+      "product": "apify--greenhouse-jobs-scraper",
+      "actor": "greenhouse-jobs-scraper",
+      "title": "Greenhouse Jobs Scraper",
+      "storeUrl": "https://apify.com/webdatatools/greenhouse-jobs-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/greenhouse-jobs-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/greenhouse-jobs-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -1331,6 +1329,22 @@
         {
           "url": "https://data.chimeramind.com/workflows/lead/",
           "title": "Lead research"
+        }
+      ]
+    },
+    {
+      "product": "apify--career-site-jobs-api",
+      "actor": "career-site-jobs-api",
+      "title": "Greenhouse Lever Jobs Scraper - Career Site Jobs API",
+      "storeUrl": "https://apify.com/webdatatools/career-site-jobs-api",
+      "toolUrl": "https://data.chimeramind.com/tools/career-site-jobs-api/",
+      "preferredUrl": "https://data.chimeramind.com/tools/career-site-jobs-api/",
+      "starters": [],
+      "guides": [],
+      "workflows": [
+        {
+          "url": "https://data.chimeramind.com/workflows/hiring/",
+          "title": "Hiring research"
         }
       ]
     },
@@ -1368,17 +1382,6 @@
       "workflows": []
     },
     {
-      "product": "apify--greenhouse-jobs-scraper",
-      "actor": "greenhouse-jobs-scraper",
-      "title": "Greenhouse Jobs Scraper",
-      "storeUrl": "https://apify.com/webdatatools/greenhouse-jobs-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/greenhouse-jobs-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/greenhouse-jobs-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--workday-jobs-scraper",
       "actor": "workday-jobs-scraper",
       "title": "Workday Jobs Scraper: Any Careers Site, New Jobs & Salary",
@@ -1390,71 +1393,56 @@
       "workflows": []
     },
     {
-      "product": "apify--zillow-scraper",
-      "actor": "zillow-scraper",
-      "title": "Zillow Scraper with Price Drop Monitor: For Sale, Rent, Sold",
-      "storeUrl": "https://apify.com/webdatatools/zillow-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/zillow-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/guides/zillow-scraper/",
-      "starters": [],
-      "guides": [
-        {
-          "url": "https://data.chimeramind.com/guides/zillow-scraper/",
-          "title": "Zillow Scraper — Export Homes for Sale, Rentals and Recently Sold Listings"
-        }
-      ],
-      "workflows": []
-    },
-    {
-      "product": "apify--pdf-to-markdown",
-      "actor": "pdf-to-markdown",
-      "title": "PDF to Markdown Converter (Text, Headings, Metadata)",
-      "storeUrl": "https://apify.com/webdatatools/pdf-to-markdown",
-      "toolUrl": "https://data.chimeramind.com/tools/pdf-to-markdown/",
-      "preferredUrl": "https://data.chimeramind.com/tools/pdf-to-markdown/",
+      "product": "apify--autoscout24-scraper",
+      "actor": "autoscout24-scraper",
+      "title": "AutoScout24 Scraper: Used Car Listings, Prices, Market Data",
+      "storeUrl": "https://apify.com/webdatatools/autoscout24-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/autoscout24-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/autoscout24-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
     },
     {
-      "product": "apify--llms-txt-generator",
-      "actor": "llms-txt-generator",
-      "title": "llms.txt Generator (Website to llms.txt & llms-full.txt)",
-      "storeUrl": "https://apify.com/webdatatools/llms-txt-generator",
-      "toolUrl": "https://data.chimeramind.com/tools/llms-txt-generator/",
-      "preferredUrl": "https://data.chimeramind.com/guides/llms-txt-generator/",
-      "starters": [],
-      "guides": [
-        {
-          "url": "https://data.chimeramind.com/guides/llms-txt-generator/",
-          "title": "llms.txt Generator — Create llms.txt and llms-full.txt for Any Website"
-        }
-      ],
-      "workflows": [
-        {
-          "url": "https://data.chimeramind.com/workflows/rag/",
-          "title": "RAG knowledge pipeline"
-        }
-      ]
-    },
-    {
-      "product": "apify--polovniautomobili-scraper",
-      "actor": "polovniautomobili-scraper",
-      "title": "Polovni Automobili Scraper: Serbia Car Ads & Market Counts",
-      "storeUrl": "https://apify.com/webdatatools/polovniautomobili-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/polovniautomobili-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/polovniautomobili-scraper/",
+      "product": "apify--jobstreet-scraper",
+      "actor": "jobstreet-scraper",
+      "title": "JobStreet Scraper and JobsDB Scraper: Jobs, Salaries, Alerts",
+      "storeUrl": "https://apify.com/webdatatools/jobstreet-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/jobstreet-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/jobstreet-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
     },
     {
-      "product": "apify--drom-cars-scraper",
-      "actor": "drom-cars-scraper",
-      "title": "Drom.ru Scraper | Парсер Дром: Car Ads and Market Counts",
-      "storeUrl": "https://apify.com/webdatatools/drom-cars-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/drom-cars-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/drom-cars-scraper/",
+      "product": "apify--infojobs-scraper",
+      "actor": "infojobs-scraper",
+      "title": "InfoJobs Scraper and Monitor: Spain Jobs, Salaries, Alerts",
+      "storeUrl": "https://apify.com/webdatatools/infojobs-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/infojobs-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/infojobs-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--redfin-scraper",
+      "actor": "redfin-scraper",
+      "title": "Redfin Scraper: Homes for Sale, Prices and Details",
+      "storeUrl": "https://apify.com/webdatatools/redfin-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/redfin-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/redfin-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--kleinanzeigen-scraper",
+      "actor": "kleinanzeigen-scraper",
+      "title": "Kleinanzeigen Scraper and Monitor: Price Drop Alerts",
+      "storeUrl": "https://apify.com/webdatatools/kleinanzeigen-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/kleinanzeigen-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/kleinanzeigen-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -1481,6 +1469,28 @@
       "workflows": []
     },
     {
+      "product": "apify--drom-cars-scraper",
+      "actor": "drom-cars-scraper",
+      "title": "Drom.ru Scraper | Парсер Дром: Car Ads and Market Counts",
+      "storeUrl": "https://apify.com/webdatatools/drom-cars-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/drom-cars-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/drom-cars-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--polovniautomobili-scraper",
+      "actor": "polovniautomobili-scraper",
+      "title": "Polovni Automobili Scraper: Serbia Car Ads & Market Counts",
+      "storeUrl": "https://apify.com/webdatatools/polovniautomobili-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/polovniautomobili-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/polovniautomobili-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
       "product": "apify--steam-reviews-scraper",
       "actor": "steam-reviews-scraper",
       "title": "Steam Reviews Scraper",
@@ -1492,23 +1502,23 @@
       "workflows": []
     },
     {
-      "product": "apify--trendyol-reviews-scraper",
-      "actor": "trendyol-reviews-scraper",
-      "title": "Trendyol Reviews Scraper (Ratings, Comments, Sellers)",
-      "storeUrl": "https://apify.com/webdatatools/trendyol-reviews-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/trendyol-reviews-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/trendyol-reviews-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--google-ai-overviews-scraper",
       "actor": "google-ai-overviews-scraper",
       "title": "Google AI Overviews Scraper: AI Overview Answers and Sources",
       "storeUrl": "https://apify.com/webdatatools/google-ai-overviews-scraper",
       "toolUrl": "https://data.chimeramind.com/tools/google-ai-overviews-scraper/",
       "preferredUrl": "https://data.chimeramind.com/tools/google-ai-overviews-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--trendyol-reviews-scraper",
+      "actor": "trendyol-reviews-scraper",
+      "title": "Trendyol Reviews Scraper (Ratings, Comments, Sellers)",
+      "storeUrl": "https://apify.com/webdatatools/trendyol-reviews-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/trendyol-reviews-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/trendyol-reviews-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -1591,6 +1601,17 @@
       "workflows": []
     },
     {
+      "product": "apify--woolworths-au-scraper",
+      "actor": "woolworths-au-scraper",
+      "title": "Woolworths AU Scraper (Products, Prices, Specials)",
+      "storeUrl": "https://apify.com/webdatatools/woolworths-au-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/woolworths-au-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/woolworths-au-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
       "product": "apify--vinted-scraper",
       "actor": "vinted-scraper",
       "title": "Vinted Scraper (Listings, Prices, Brands, Sizes)",
@@ -1613,17 +1634,6 @@
       "workflows": []
     },
     {
-      "product": "apify--woolworths-au-scraper",
-      "actor": "woolworths-au-scraper",
-      "title": "Woolworths AU Scraper (Products, Prices, Specials)",
-      "storeUrl": "https://apify.com/webdatatools/woolworths-au-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/woolworths-au-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/woolworths-au-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--rag-text-chunker",
       "actor": "rag-text-chunker",
       "title": "RAG Text Chunker (Markdown to Chunks, Token Counts)",
@@ -1640,39 +1650,6 @@
       ]
     },
     {
-      "product": "apify--pinterest-pins-scraper",
-      "actor": "pinterest-pins-scraper",
-      "title": "Pinterest Pins Scraper: Board and Profile Pins, No Login",
-      "storeUrl": "https://apify.com/webdatatools/pinterest-pins-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/pinterest-pins-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/pinterest-pins-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--keyword-suggestions-scraper",
-      "actor": "keyword-suggestions-scraper",
-      "title": "Google Autocomplete Keyword Suggestions Scraper & Monitor",
-      "storeUrl": "https://apify.com/webdatatools/keyword-suggestions-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/keyword-suggestions-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/keyword-suggestions-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--rightmove-scraper",
-      "actor": "rightmove-scraper",
-      "title": "Rightmove Scraper",
-      "storeUrl": "https://apify.com/webdatatools/rightmove-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/rightmove-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/rightmove-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--dice-jobs-scraper",
       "actor": "dice-jobs-scraper",
       "title": "Dice Jobs Scraper: Tech Jobs, Remote Only, Salaries",
@@ -1681,22 +1658,6 @@
       "preferredUrl": "https://data.chimeramind.com/tools/dice-jobs-scraper/",
       "starters": [],
       "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--google-trends-scraper",
-      "actor": "google-trends-scraper",
-      "title": "Google Trends Scraper: Breakout Monitor, Related Queries",
-      "storeUrl": "https://apify.com/webdatatools/google-trends-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/google-trends-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/guides/google-trends-scraper/",
-      "starters": [],
-      "guides": [
-        {
-          "url": "https://data.chimeramind.com/guides/google-trends-scraper/",
-          "title": "Google Trends Scraper: Interest, Regions and Related Queries"
-        }
-      ],
       "workflows": []
     },
     {
@@ -1722,12 +1683,28 @@
       "workflows": []
     },
     {
-      "product": "apify--eventbrite-scraper",
-      "actor": "eventbrite-scraper",
-      "title": "Eventbrite Scraper (Events by Keyword & City)",
-      "storeUrl": "https://apify.com/webdatatools/eventbrite-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/eventbrite-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/eventbrite-scraper/",
+      "product": "apify--google-trends-scraper",
+      "actor": "google-trends-scraper",
+      "title": "Google Trends Scraper: Breakout Monitor, Related Queries",
+      "storeUrl": "https://apify.com/webdatatools/google-trends-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/google-trends-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/guides/google-trends-scraper/",
+      "starters": [],
+      "guides": [
+        {
+          "url": "https://data.chimeramind.com/guides/google-trends-scraper/",
+          "title": "Google Trends Scraper: Interest, Regions and Related Queries"
+        }
+      ],
+      "workflows": []
+    },
+    {
+      "product": "apify--pinterest-pins-scraper",
+      "actor": "pinterest-pins-scraper",
+      "title": "Pinterest Scraper: Latest Board & Profile Pins, No Login",
+      "storeUrl": "https://apify.com/webdatatools/pinterest-pins-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/pinterest-pins-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/pinterest-pins-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -1766,25 +1743,37 @@
       "workflows": []
     },
     {
-      "product": "apify--hiring-signals",
-      "actor": "hiring-signals",
-      "title": "Hiring Signals Scraper (Greenhouse, Lever, Ashby, Workable)",
-      "storeUrl": "https://apify.com/webdatatools/hiring-signals",
-      "toolUrl": "https://data.chimeramind.com/tools/hiring-signals/",
-      "preferredUrl": "https://data.chimeramind.com/guides/greenhouse-lever-job-board-scraper/",
+      "product": "apify--keyword-suggestions-scraper",
+      "actor": "keyword-suggestions-scraper",
+      "title": "Google Autocomplete Keyword Suggestions Scraper & Monitor",
+      "storeUrl": "https://apify.com/webdatatools/keyword-suggestions-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/keyword-suggestions-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/keyword-suggestions-scraper/",
       "starters": [],
-      "guides": [
-        {
-          "url": "https://data.chimeramind.com/guides/greenhouse-lever-job-board-scraper/",
-          "title": "Greenhouse, Lever, Ashby and Workday Job Scraper — Company Hiring Data via Official APIs"
-        }
-      ],
-      "workflows": [
-        {
-          "url": "https://data.chimeramind.com/workflows/hiring/",
-          "title": "Hiring research"
-        }
-      ]
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--rightmove-scraper",
+      "actor": "rightmove-scraper",
+      "title": "Rightmove Scraper",
+      "storeUrl": "https://apify.com/webdatatools/rightmove-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/rightmove-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/rightmove-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--eventbrite-scraper",
+      "actor": "eventbrite-scraper",
+      "title": "Eventbrite Scraper (Events by Keyword & City)",
+      "storeUrl": "https://apify.com/webdatatools/eventbrite-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/eventbrite-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/eventbrite-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
     },
     {
       "product": "apify--wikidata-entity-enrichment",
@@ -1836,36 +1825,25 @@
       "workflows": []
     },
     {
-      "product": "apify--company-360",
-      "actor": "company-360",
-      "title": "Company 360: full company profile from a domain",
-      "storeUrl": "https://apify.com/webdatatools/company-360",
-      "toolUrl": "https://data.chimeramind.com/tools/company-360/",
-      "preferredUrl": "https://data.chimeramind.com/guides/company-data-from-domain/",
+      "product": "apify--hiring-signals",
+      "actor": "hiring-signals",
+      "title": "Hiring Signals Scraper (Greenhouse, Lever, Ashby, Workable)",
+      "storeUrl": "https://apify.com/webdatatools/hiring-signals",
+      "toolUrl": "https://data.chimeramind.com/tools/hiring-signals/",
+      "preferredUrl": "https://data.chimeramind.com/guides/greenhouse-lever-job-board-scraper/",
       "starters": [],
       "guides": [
         {
-          "url": "https://data.chimeramind.com/guides/company-data-from-domain/",
-          "title": "Company Data from a Domain — Contacts, Tech Stack, Firmographics and Hiring in One Row"
+          "url": "https://data.chimeramind.com/guides/greenhouse-lever-job-board-scraper/",
+          "title": "Greenhouse, Lever, Ashby and Workday Job Scraper — Company Hiring Data via Official APIs"
         }
       ],
       "workflows": [
         {
-          "url": "https://data.chimeramind.com/workflows/lead/",
-          "title": "Lead research"
+          "url": "https://data.chimeramind.com/workflows/hiring/",
+          "title": "Hiring research"
         }
       ]
-    },
-    {
-      "product": "apify--bluesky-scraper",
-      "actor": "bluesky-scraper",
-      "title": "Bluesky Post, Search & Profile Scraper",
-      "storeUrl": "https://apify.com/webdatatools/bluesky-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/bluesky-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/bluesky-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
     },
     {
       "product": "apify--seo-page-audit",
@@ -1889,6 +1867,60 @@
       ]
     },
     {
+      "product": "apify--bluesky-scraper",
+      "actor": "bluesky-scraper",
+      "title": "Bluesky Post, Search & Profile Scraper",
+      "storeUrl": "https://apify.com/webdatatools/bluesky-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/bluesky-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/bluesky-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--company-360",
+      "actor": "company-360",
+      "title": "Company 360: full company profile from a domain",
+      "storeUrl": "https://apify.com/webdatatools/company-360",
+      "toolUrl": "https://data.chimeramind.com/tools/company-360/",
+      "preferredUrl": "https://data.chimeramind.com/guides/company-data-from-domain/",
+      "starters": [],
+      "guides": [
+        {
+          "url": "https://data.chimeramind.com/guides/company-data-from-domain/",
+          "title": "Company Data from a Domain — Contacts, Tech Stack, Firmographics and Hiring in One Row"
+        }
+      ],
+      "workflows": [
+        {
+          "url": "https://data.chimeramind.com/workflows/lead/",
+          "title": "Lead research"
+        }
+      ]
+    },
+    {
+      "product": "apify--stocktwits-scraper",
+      "actor": "stocktwits-scraper",
+      "title": "StockTwits Scraper (Messages, Sentiment, Trending)",
+      "storeUrl": "https://apify.com/webdatatools/stocktwits-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/stocktwits-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/stocktwits-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--dexscreener-scraper",
+      "actor": "dexscreener-scraper",
+      "title": "DexScreener Scraper (Trending, DEX Pairs, Prices, Liquidity)",
+      "storeUrl": "https://apify.com/webdatatools/dexscreener-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/dexscreener-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/dexscreener-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
       "product": "apify--tech-stack-detector",
       "actor": "tech-stack-detector",
       "title": "Tech Stack Detector — Wappalyzer & BuiltWith Alternative",
@@ -1905,34 +1937,23 @@
       "workflows": []
     },
     {
-      "product": "apify--dexscreener-scraper",
-      "actor": "dexscreener-scraper",
-      "title": "DexScreener Scraper (Trending, DEX Pairs, Prices, Liquidity)",
-      "storeUrl": "https://apify.com/webdatatools/dexscreener-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/dexscreener-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/dexscreener-scraper/",
+      "product": "apify--naukri-jobs-scraper",
+      "actor": "naukri-jobs-scraper",
+      "title": "Naukri Jobs Scraper: India Jobs, Salary & Company Rating",
+      "storeUrl": "https://apify.com/webdatatools/naukri-jobs-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/naukri-jobs-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/naukri-jobs-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
     },
     {
-      "product": "apify--stocktwits-scraper",
-      "actor": "stocktwits-scraper",
-      "title": "StockTwits Scraper (Messages, Sentiment, Trending)",
-      "storeUrl": "https://apify.com/webdatatools/stocktwits-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/stocktwits-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/stocktwits-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--substack-scraper",
-      "actor": "substack-scraper",
-      "title": "Substack Publication & Posts Scraper",
-      "storeUrl": "https://apify.com/webdatatools/substack-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/substack-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/substack-scraper/",
+      "product": "apify--domain-whois-rdap",
+      "actor": "domain-whois-rdap",
+      "title": "Bulk Domain WHOIS & RDAP Lookup",
+      "storeUrl": "https://apify.com/webdatatools/domain-whois-rdap",
+      "toolUrl": "https://data.chimeramind.com/tools/domain-whois-rdap/",
+      "preferredUrl": "https://data.chimeramind.com/tools/domain-whois-rdap/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -1954,23 +1975,12 @@
       "workflows": []
     },
     {
-      "product": "apify--domain-whois-rdap",
-      "actor": "domain-whois-rdap",
-      "title": "Bulk Domain WHOIS & RDAP Lookup",
-      "storeUrl": "https://apify.com/webdatatools/domain-whois-rdap",
-      "toolUrl": "https://data.chimeramind.com/tools/domain-whois-rdap/",
-      "preferredUrl": "https://data.chimeramind.com/tools/domain-whois-rdap/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--naukri-jobs-scraper",
-      "actor": "naukri-jobs-scraper",
-      "title": "Naukri Jobs Scraper: India Jobs, Salary & Company Rating",
-      "storeUrl": "https://apify.com/webdatatools/naukri-jobs-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/naukri-jobs-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/naukri-jobs-scraper/",
+      "product": "apify--substack-scraper",
+      "actor": "substack-scraper",
+      "title": "Substack Publication & Posts Scraper",
+      "storeUrl": "https://apify.com/webdatatools/substack-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/substack-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/substack-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -2053,17 +2063,6 @@
       "workflows": []
     },
     {
-      "product": "apify--doda-jobs-scraper",
-      "actor": "doda-jobs-scraper",
-      "title": "doda Jobs Scraper (Japan Jobs, Salaries)",
-      "storeUrl": "https://apify.com/webdatatools/doda-jobs-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/doda-jobs-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/doda-jobs-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--mynavi-tenshoku-jobs-scraper",
       "actor": "mynavi-tenshoku-jobs-scraper",
       "title": "Mynavi Tenshoku Jobs Scraper (Japan Jobs, Salaries)",
@@ -2081,6 +2080,28 @@
       "storeUrl": "https://apify.com/webdatatools/carsensor-used-cars-scraper",
       "toolUrl": "https://data.chimeramind.com/tools/carsensor-used-cars-scraper/",
       "preferredUrl": "https://data.chimeramind.com/tools/carsensor-used-cars-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--doda-jobs-scraper",
+      "actor": "doda-jobs-scraper",
+      "title": "doda Jobs Scraper (Japan Jobs, Salaries)",
+      "storeUrl": "https://apify.com/webdatatools/doda-jobs-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/doda-jobs-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/doda-jobs-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--hellowork-jobs-scraper",
+      "actor": "hellowork-jobs-scraper",
+      "title": "HelloWork Jobs Scraper (France Jobs, Salaries, Agencies)",
+      "storeUrl": "https://apify.com/webdatatools/hellowork-jobs-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/hellowork-jobs-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/hellowork-jobs-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -2114,17 +2135,6 @@
       "storeUrl": "https://apify.com/webdatatools/infostud-jobs-scraper",
       "toolUrl": "https://data.chimeramind.com/tools/infostud-jobs-scraper/",
       "preferredUrl": "https://data.chimeramind.com/tools/infostud-jobs-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--hellowork-jobs-scraper",
-      "actor": "hellowork-jobs-scraper",
-      "title": "HelloWork Jobs Scraper (France Jobs, Salaries, Agencies)",
-      "storeUrl": "https://apify.com/webdatatools/hellowork-jobs-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/hellowork-jobs-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/hellowork-jobs-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []

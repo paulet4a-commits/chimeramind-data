@@ -9,7 +9,7 @@
 <url><loc>https://data.chimeramind.com/guides/google-flights-scraper/</loc><lastmod>2026-11-07</lastmod></url>
 <url><loc>https://data.chimeramind.com/guides/google-maps-email-extractor/</loc><lastmod>2026-10-11</lastmod></url>
 <url><loc>https://data.chimeramind.com/guides/google-maps-scraper/</loc><lastmod>2026-10-03</lastmod></url>
-<url><loc>https://data.chimeramind.com/guides/google-news-scraper-api/</loc><lastmod>2026-11-07</lastmod></url>
+<url><loc>https://data.chimeramind.com/guides/google-news-scraper-api/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://data.chimeramind.com/guides/google-search-results-api/</loc><lastmod>2026-10-03</lastmod></url>
 <url><loc>https://data.chimeramind.com/guides/google-trends-scraper/</loc><lastmod>2026-11-07</lastmod></url>
 <url><loc>https://data.chimeramind.com/guides/greenhouse-lever-job-board-scraper/</loc><lastmod>2026-10-03</lastmod></url>
@@ -18,7 +18,7 @@
 <url><loc>https://data.chimeramind.com/guides/linkedin-jobs-scraper/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://data.chimeramind.com/guides/llms-txt-generator/</loc><lastmod>2026-10-03</lastmod></url>
 <url><loc>https://data.chimeramind.com/guides/on-page-seo-audit/</loc><lastmod>2026-10-03</lastmod></url>
-<url><loc>https://data.chimeramind.com/guides/pr-newswire-api-press-release-monitor/</loc><lastmod>2026-11-07</lastmod></url>
+<url><loc>https://data.chimeramind.com/guides/pr-newswire-api-press-release-monitor/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://data.chimeramind.com/guides/shopify-product-catalog/</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://data.chimeramind.com/guides/stock-crypto-fx-quotes-api/</loc><lastmod>2026-10-03</lastmod></url>
 <url><loc>https://data.chimeramind.com/guides/taiwan-591-rentals/</loc><lastmod>2026-12-16</lastmod></url>
@@ -58,8 +58,8 @@
 <url><loc>https://data.chimeramind.com/tools/youtube-shorts-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/overpass-poi-extractor/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/subdomain-finder/</loc></url>
-<url><loc>https://data.chimeramind.com/tools/yandex-maps-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/lazada-scraper/</loc></url>
+<url><loc>https://data.chimeramind.com/tools/yandex-maps-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/domain-whois-rdap/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/linkedin-jobs-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/amazon-product-scraper/</loc></url>
@@ -70,9 +70,9 @@
 <url><loc>https://data.chimeramind.com/tools/website-screenshot/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/booking-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/google-play-reviews-scraper/</loc></url>
+<url><loc>https://data.chimeramind.com/tools/youtube-transcript-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/taiwan-591-property-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/indeed-jobs-scraper/</loc></url>
-<url><loc>https://data.chimeramind.com/tools/youtube-transcript-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/contact-extractor/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/dns-email-security-checker/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/zillow-scraper/</loc></url>
@@ -90,8 +90,8 @@
 <url><loc>https://data.chimeramind.com/tools/seo-page-audit/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/amazon-bestsellers-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/company-360/</loc></url>
-<url><loc>https://data.chimeramind.com/tools/hiring-signals/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/chrome-web-store-extensions/</loc></url>
+<url><loc>https://data.chimeramind.com/tools/hiring-signals/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/structured-data-extractor/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/zillow-detail-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/wellfound-jobs-scraper/</loc></url>
@@ -137,8 +137,9 @@
 <url><loc>https://data.chimeramind.com/tools/market-quotes/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/totaljobs-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/google-play-scraper/</loc></url>
-<url><loc>https://data.chimeramind.com/tools/rightmove-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/dice-jobs-scraper/</loc></url>
+<url><loc>https://data.chimeramind.com/tools/rightmove-scraper/</loc></url>
+<url><loc>https://data.chimeramind.com/tools/pinterest-pins-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/meetup-events-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/md999-classifieds-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/stackexchange-scraper/</loc></url>
@@ -146,9 +147,8 @@
 <url><loc>https://data.chimeramind.com/tools/airbnb-reviews-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/google-scholar-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/lever-jobs-scraper/</loc></url>
-<url><loc>https://data.chimeramind.com/tools/pinterest-pins-scraper/</loc></url>
-<url><loc>https://data.chimeramind.com/tools/google-flights-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/pdf-to-markdown/</loc></url>
+<url><loc>https://data.chimeramind.com/tools/google-flights-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/keyword-suggestions-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/sslv-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/kufar-scraper/</loc></url>
@@ -159,8 +159,8 @@
 <url><loc>https://data.chimeramind.com/tools/youtube-playlist-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/jobstreet-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/hacker-news-scraper/</loc></url>
-<url><loc>https://data.chimeramind.com/tools/kleinanzeigen-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/autoscout24-scraper/</loc></url>
+<url><loc>https://data.chimeramind.com/tools/kleinanzeigen-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/eventbrite-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/email-validator/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/app-store-reviews-scraper/</loc></url>
@@ -180,8 +180,8 @@
 <url><loc>https://data.chimeramind.com/tools/google-ai-overviews-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/twitch-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/foundit-jobs-scraper/</loc></url>
-<url><loc>https://data.chimeramind.com/tools/himalayas-jobs-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/google-jobs-scraper/</loc></url>
+<url><loc>https://data.chimeramind.com/tools/himalayas-jobs-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/economic-calendar-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/coles-au-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/producthunt-scraper/</loc></url>
@@ -194,8 +194,8 @@
 <url><loc>https://data.chimeramind.com/tools/pakwheels-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/reed-jobs-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/spotify-playlist-scraper/</loc></url>
-<url><loc>https://data.chimeramind.com/tools/google-patents-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/rss-feed-reader/</loc></url>
+<url><loc>https://data.chimeramind.com/tools/google-patents-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/polovniautomobili-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/doda-jobs-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/infostud-jobs-scraper/</loc></url>
@@ -210,6 +210,7 @@
 <url><loc>https://data.chimeramind.com/tools/taiwan-8891-cars-scraper/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/crossref-doi-lookup/</loc></url>
 <url><loc>https://data.chimeramind.com/tools/reddit-scraper/</loc></url>
+<url><loc>https://data.chimeramind.com/workflows/news-monitor/</loc></url>
 <url><loc>https://data.chimeramind.com/workflows/lead/</loc></url>
 <url><loc>https://data.chimeramind.com/workflows/rag/</loc></url>
 <url><loc>https://data.chimeramind.com/workflows/seo/</loc></url>

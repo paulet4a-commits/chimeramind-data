@@ -1,0 +1,12 @@
+{
+  "queries": [
+    "acquisition"
+  ],
+  "topics": [],
+  "timeRange": "1d",
+  "maxItems": 20,
+  "maxItemsPerQuery": 20,
+  "splitByDate": false,
+  "resolvePublisherUrls": true,
+  "monitorStoreName": "acquisition-watch-news"
+}

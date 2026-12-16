@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "prnewswire",
+    "globenewswire"
+  ],
+  "keywords": [
+    "acquisition"
+  ],
+  "sinceHours": 24,
+  "maxItemsPerSource": 10,
+  "includeBody": false,
+  "monitorStoreName": "acquisition-watch-releases"
+}

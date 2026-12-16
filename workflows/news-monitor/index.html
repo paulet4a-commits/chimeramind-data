@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google News and press release monitor — data tools &amp; steps | ChimeraMiND Data</title>
+<meta name="description" content="Track a company or topic across Google News, PR Newswire and GlobeNewswire. Build two 24-hour searches and combine their results into one CSV.">
+
+<link rel="canonical" href="https://data.chimeramind.com/workflows/news-monitor/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Google News and press release monitor — data tools &amp; steps | ChimeraMiND Data">
+<meta property="og:description" content="Track a company or topic across Google News, PR Newswire and GlobeNewswire. Build two 24-hour searches and combine their results into one CSV.">
+<meta property="og:url" content="https://data.chimeramind.com/workflows/news-monitor/">
+<meta property="og:site_name" content="ChimeraMiND Data">
+<meta property="og:image" content="https://data.chimeramind.com/assets/social/workflows.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Google News and press release monitor — data tools &amp; steps | ChimeraMiND Data — ChimeraMiND Data">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b8f6a">
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="module" src="/assets/sample-status.js"></script>
+<script type="module" src="/assets/attribution.mjs"></script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"fadbc13040624319a834f09c5b167e36"}'></script>
+</head>
+<body>
+<header class="masthead"><div class="wrap">
+<a class="brand" href="/"><span class="dot"></span>ChimeraMiND <b>Data</b></a>
+<nav class="top"><a href="/#market-data">Market data</a><a href="/guides/">Guides</a><a href="/tools/">All tools</a><a href="/workflows/" aria-current="page">Workflows</a><a class="hide-sm" href="https://chimeramind.com">ChimeraMiND ↗</a></nav>
+</div></header>
+<div class="ticker" aria-hidden="true"><div class="track"><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span></div></div>
+<div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/workflows/">Workflows</a></div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">Workflow</div><h1>Google News and press release monitor</h1><p class="lede">Track a company or topic across Google News, PR Newswire and GlobeNewswire. Build two 24-hour searches and combine their results into one CSV.</p></div></section><article class="prose monitor">
+    <h2>1. Choose a topic</h2>
+    <p>Use a plain keyword or company name. Each Actor gets a separate named store in your Apify account to remember what it has delivered. Use a fresh name for each new topic.</p>
+    <div class="grid">
+        <label>Keyword or phrase<input id="topic" value="acquisition" maxlength="100" autocomplete="off"></label>
+        <label>Watchlist name<input id="watch-name" value="acquisition-watch" maxlength="50" autocomplete="off"></label>
+    </div>
+    <p id="input-status" role="status"></p>
+    <noscript>Enable JavaScript to customize the two acquisition examples and combine the exports.</noscript>
+    <h2>2. Start with one run each</h2>
+    <p>Download each input, open its Actor and replace the contents of the JSON input editor with the file contents. Check current prices and set a maximum charge for each run before starting. Downloads are free. Each Actor bills separately.</p>
+    <div class="grid"><section class="card">
+            <h3>Google News</h3><p>Up to 20 articles from the past day. Google handles the search. Publisher links are best effort.</p>
+            <p>Free plan · $0.50 per 1,000 articles + start fees</p>
+            <a id="news" href="/templates/monitor-news.json" download="monitor-news.json">Download Google News input JSON</a>
+            <a class="btn" href="https://apify.com/webdatatools/google-news-scraper?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Fworkflows%2Fnews-monitor%2F%3Amonitor_news&amp;utm_term=google-news-scraper&amp;source_page=%2Fworkflows%2Fnews-monitor%2F&amp;source_actor=google-news-scraper" target="_blank" rel="noopener">Open Google News on Apify ↗</a>
+            <a href="/tools/google-news-scraper/">View fields and pricing</a>
+        </section><section class="card">
+            <h3>Press releases</h3><p>Up to 10 releases per wire from PR Newswire and GlobeNewswire. Matches the phrase in the title or summary.</p>
+            <p>Free plan · $0.40 per 1,000 releases + start fees</p>
+            <a id="releases" href="/templates/monitor-releases.json" download="monitor-releases.json">Download Press releases input JSON</a>
+            <a class="btn" href="https://apify.com/webdatatools/press-release-monitor?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Fworkflows%2Fnews-monitor%2F%3Amonitor_releases&amp;utm_term=press-release-monitor&amp;source_page=%2Fworkflows%2Fnews-monitor%2F&amp;source_actor=press-release-monitor" target="_blank" rel="noopener">Open Press releases on Apify ↗</a>
+            <a href="/tools/press-release-monitor/">View fields and pricing</a>
+        </section></div>
+    <h2>3. Combine the two exports</h2>
+    <p>Export all fields from each dataset as a JSON array, up to 5 MiB per file. The files stay in this browser. The CSV lists the newest entries first and keeps the wire entry when both feeds link to the same URL.</p>
+    <div class="grid">
+        <label>Google News JSON<input type="file" id="articles" accept=".json,application/json"></label>
+        <label>Press releases JSON<input type="file" id="wires" accept=".json,application/json"></label>
+    </div>
+    <p id="merge-status" role="status">Choose both JSON files.</p>
+    <a id="briefing" hidden download="news-briefing.csv">Download briefing CSV</a>
+    <p class="fine">Matching uses the URL or a feed ID within the same Actor. Different URLs can describe the same story. Review the links before counting distinct events.</p>
+    <h2>4. Keep only new results on later runs</h2>
+    <p>Save each tested input as a separate task in Apify. Keep its <code>monitorStoreName</code> unchanged. For the same watchlist, each Actor skips entries it still remembers. Download and combine each pair of exports manually.</p>
+    <p>Check each run’s <code>OUTPUT</code> and <code>ERRORS</code> records for feed failures. The 24-hour filter only covers available feed entries. Busy feeds can rotate faster, and the starter caps can omit matches. Review coverage and recurring costs before enabling a schedule.</p>
+    </article><script type="module" src="/assets/news-monitor.mjs"></script><section class="block"><h2>More workflows</h2><ul><li><a href="/workflows/lead/">Lead research</a></li><li><a href="/workflows/rag/">RAG knowledge pipeline</a></li><li><a href="/workflows/seo/">SEO audit workflow</a></li><li><a href="/workflows/youtube/">YouTube channel &amp; video research</a></li><li><a href="/workflows/hiring/">Hiring research</a></li></ul></section></div>
+<footer class="site"><div class="wrap">
+<div>© 2026 ChimeraMiND · Tools run on the <a href="https://apify.com/webdatatools?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Fworkflows%2Fnews-monitor%2F%3Afooter&amp;utm_term=catalog&amp;source_page=%2Fworkflows%2Fnews-monitor%2F&amp;source_actor=catalog">Apify platform</a> under the webdatatools account.</div>
+<div><a href="/guides/">Guides</a> · <a href="/tools/">All tools</a> · <a href="/sitemap.xml">Sitemap</a></div>
+<div>Monitoring tools by ChimeraMiND: <a href="https://watch.chimeramind.com/?utm_source=data-site&amp;utm_medium=footer&amp;utm_campaign=crosslink">Domain Watch</a> · <a href="https://pagewatch.chimeramind.com/?utm_source=data-site&amp;utm_medium=footer&amp;utm_campaign=crosslink">Page &amp; Price Watch</a> · <a href="https://watch.chimeramind.com/domain-health-check?utm_source=data-site&amp;utm_medium=footer&amp;utm_campaign=crosslink">Free domain health check</a></div>
+</div></footer>
+</body>
+</html>
