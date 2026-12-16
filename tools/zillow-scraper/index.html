@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zillow Scraper (Homes for Sale, Rent &amp; Sold, Zestimates) — API, output &amp; pricing | ChimeraMiND Data</title>
-<meta name="description" content="Scrape Zillow search results for any city, ZIP or map search: price, address, coordinates, beds, baths, square feet, lot size, home type, days on Zillow, Zestimate and rent Zestimate, tax value, broker, photos, rental building units, sold dates.">
+<title>Zillow Scraper with Price Drop Monitor: For Sale, Rent, Sold — API, output &amp; pricing | ChimeraMiND Data</title>
+<meta name="description" content="Zillow Scraper returns homes for sale, rent or sold by city, ZIP or search URL: price, address, beds, baths, sqft, Zestimate, rent Zestimate, tax value, broker, photos, sold dates. Monitor mode returns only new homes, price drops and status changes. From $0.19 per 1,000 homes.">
 
 <link rel="canonical" href="https://data.chimeramind.com/tools/zillow-scraper/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Zillow Scraper (Homes for Sale, Rent &amp; Sold, Zestimates) — API, output &amp; pricing | ChimeraMiND Data">
-<meta property="og:description" content="Scrape Zillow search results for any city, ZIP or map search: price, address, coordinates, beds, baths, square feet, lot size, home type, days on Zillow, Zestimate and rent Zestimate, tax value, broker, photos, rental building units, sold dates.">
+<meta property="og:title" content="Zillow Scraper with Price Drop Monitor: For Sale, Rent, Sold — API, output &amp; pricing | ChimeraMiND Data">
+<meta property="og:description" content="Zillow Scraper returns homes for sale, rent or sold by city, ZIP or search URL: price, address, beds, baths, sqft, Zestimate, rent Zestimate, tax value, broker, photos, sold dates. Monitor mode returns only new homes, price drops and status changes. From $0.19 per 1,000 homes.">
 <meta property="og:url" content="https://data.chimeramind.com/tools/zillow-scraper/">
 <meta property="og:site_name" content="ChimeraMiND Data">
 <meta property="og:image" content="https://data.chimeramind.com/assets/social/catalog.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Zillow Scraper (Homes for Sale, Rent &amp; Sold, Zestimates) — API, output &amp; pricing | ChimeraMiND Data — ChimeraMiND Data">
+<meta property="og:image:alt" content="Zillow Scraper with Price Drop Monitor: For Sale, Rent, Sold — API, output &amp; pricing | ChimeraMiND Data — ChimeraMiND Data">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b8f6a">
 
@@ -26,8 +26,8 @@
 <link rel="stylesheet" href="/assets/site.css">
 <script type="module" src="/assets/sample-status.js"></script>
 <script type="module" src="/assets/attribution.mjs"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Zillow Scraper (Homes for Sale, Rent & Sold, Zestimates)","description":"Scrape Zillow search results for any city, ZIP or map search: price, address, coordinates, beds, baths, square feet, lot size, home type, days on Zillow, Zestimate and rent Zestimate, tax value, broker, photos, rental building units, sold dates.","applicationCategory":"DeveloperApplication","operatingSystem":"Web, API","url":"https://data.chimeramind.com/tools/zillow-scraper/","offers":{"@type":"Offer","price":0.001,"priceCurrency":"USD","description":"Catalog price per home"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://data.chimeramind.com/tools/"},{"@type":"ListItem","position":2,"name":"Zillow Scraper (Homes for Sale, Rent & Sold, Zestimates)","item":"https://data.chimeramind.com/tools/zillow-scraper/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Zillow Scraper with Price Drop Monitor: For Sale, Rent, Sold","description":"Zillow Scraper returns homes for sale, rent or sold by city, ZIP or search URL: price, address, beds, baths, sqft, Zestimate, rent Zestimate, tax value, broker, photos, sold dates. Monitor mode returns only new homes, price drops and status changes. From $0.19 per 1,000 homes.","applicationCategory":"DeveloperApplication","operatingSystem":"Web, API","url":"https://data.chimeramind.com/tools/zillow-scraper/","offers":{"@type":"Offer","price":0.00044,"priceCurrency":"USD","description":"Catalog price per home"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tools","item":"https://data.chimeramind.com/tools/"},{"@type":"ListItem","position":2,"name":"Zillow Scraper with Price Drop Monitor: For Sale, Rent, Sold","item":"https://data.chimeramind.com/tools/zillow-scraper/"}]}</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"fadbc13040624319a834f09c5b167e36"}'></script>
 </head>
 <body>
@@ -35,54 +35,54 @@
 <a class="brand" href="/"><span class="dot"></span>ChimeraMiND <b>Data</b></a>
 <nav class="top"><a href="/#market-data">Market data</a><a href="/guides/">Guides</a><a href="/tools/" aria-current="page">All tools</a><a href="/workflows/">Workflows</a><a class="hide-sm" href="https://chimeramind.com">ChimeraMiND ↗</a></nav>
 </div></header>
-<div class="ticker" aria-hidden="true"><div class="track"><span>YOUTUBE CHANNEL SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$5</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$1</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$1</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$1</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$5</b>/1k <span class="up">● catalog</span></span><span>SUBDOMAIN FINDER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$2</b>/1k <span class="up">● catalog</span></span><span>DOMAIN WHOIS RDAP <b>$3</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>DNS EMAIL SECURITY CHECKER <b>$5</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE CHANNEL SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$5</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$1</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$1</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$1</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$5</b>/1k <span class="up">● catalog</span></span><span>SUBDOMAIN FINDER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$2</b>/1k <span class="up">● catalog</span></span><span>DOMAIN WHOIS RDAP <b>$3</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>DNS EMAIL SECURITY CHECKER <b>$5</b>/1k <span class="up">● catalog</span></span></div></div>
-<div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Zillow Scraper (Homes for Sale, Rent &amp; Sold, Zestimates)</div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">Real estate</div><h1>Zillow Scraper (Homes for Sale, Rent &amp; Sold, Zestimates)</h1><p class="lede">Scrape Zillow search results for any city, ZIP or map search: price, address, coordinates, beds, baths, square feet, lot size, home type, days on Zillow, Zestimate and rent Zestimate, tax value, broker, photos, rental building units, sold dates.</p><p class="cta-row"><a class="btn" href="https://apify.com/webdatatools/zillow-scraper?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Ftools%2Fzillow-scraper%2F%3Atool_primary&amp;utm_term=zillow-scraper&amp;source_page=%2Ftools%2Fzillow-scraper%2F&amp;source_actor=zillow-scraper">Run Zillow Scraper (Homes for Sale, Rent &amp; Sold, Zestimates) on Apify →</a></p><p><a href="/guides/zillow-scraper/">Read the step-by-step guide</a></p></div></section><article class="prose"><h2>Pricing</h2><div class="table-wrap"><table class="pricing"><thead><tr><th>Apify plan</th><th>Per home</th><th>Per 1,000</th></tr></thead><tbody><tr><td>Free plan</td><td class="num">$0.001</td><td class="num">$1</td></tr><tr><td>Starter</td><td class="num">$0.0008</td><td class="num">$0.80</td></tr><tr><td>Scale</td><td class="num">$0.0007</td><td class="num">$0.70</td></tr><tr><td>Business</td><td class="num">$0.0006</td><td class="num">$0.60</td></tr><tr><td>Enterprise</td><td class="num">$0.0006</td><td class="num">$0.60</td></tr><tr><td>Enterprise+</td><td class="num">$0.0006</td><td class="num">$0.60</td></tr></tbody></table></div>
-<p class="fine">Primary event rates from a catalog snapshot; this is not the total price of a run. Additional charge events and Actor Start fees may apply; start fees can scale with memory. Check the Actor's Pricing tab on Apify for all events, conditions and current plan-specific rates, and set a maximum run budget before starting.</p><h2>Sample output</h2><figure class="sample" data-sample-status="archived" data-sample-finished="2026-10-28T15:12:42.885Z" data-sample-run="hJoauvDriy5mi68Hb"><figcaption><span data-sample-label>Archived example · 14 days old. This is a snapshot, not current data.</span><span class="mono">run hJoauvDriy5mi68Hb · 2026-10-28</span></figcaption><pre><code class="language-json">{
-  &quot;position&quot;: 15,
-  &quot;zpid&quot;: &quot;29412761&quot;,
-  &quot;url&quot;: &quot;https://www.zillow.com/homedetails/1704-Shelbourne-Dr-Austin-TX-78752/29412761_zpid/&quot;,
-  &quot;status&quot;: &quot;FOR_SALE&quot;,
-  &quot;statusText&quot;: &quot;Active&quot;,
-  &quot;price&quot;: 400000,
-  &quot;priceText&quot;: &quot;$400,000&quot;,
-  &quot;soldPrice&quot;: null,
-  &quot;dateSold&quot;: null,
-  &quot;address&quot;: &quot;1704 Shelbourne Dr, Austin, TX 78752&quot;,
-  &quot;street&quot;: &quot;1704 Shelbourne Dr&quot;,
-  &quot;city&quot;: &quot;Austin&quot;,
-  &quot;state&quot;: &quot;TX&quot;,
-  &quot;zipcode&quot;: &quot;78752&quot;,
-  &quot;latitude&quot;: 30.327824,
-  &quot;longitude&quot;: -97.683815,
-  &quot;beds&quot;: 3,
-  &quot;baths&quot;: 2,
-  &quot;livingArea&quot;: 1556,
-  &quot;lotArea&quot;: 9561.42,
+<div class="ticker" aria-hidden="true"><div class="track"><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span></div></div>
+<div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Zillow Scraper with Price Drop Monitor: For Sale, Rent, Sold</div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">Data tool</div><h1>Zillow Scraper with Price Drop Monitor: For Sale, Rent, Sold</h1><p class="lede">Zillow Scraper returns homes for sale, rent or sold by city, ZIP or search URL: price, address, beds, baths, sqft, Zestimate, rent Zestimate, tax value, broker, photos, sold dates. Monitor mode returns only new homes, price drops and status changes. From $0.19 per 1,000 homes.</p><p class="cta-row"><a class="btn" href="https://apify.com/webdatatools/zillow-scraper?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Ftools%2Fzillow-scraper%2F%3Atool_primary&amp;utm_term=zillow-scraper&amp;source_page=%2Ftools%2Fzillow-scraper%2F&amp;source_actor=zillow-scraper">Run Zillow Scraper with Price Drop Monitor: For Sale, Rent, Sold on Apify →</a></p><p><a href="/guides/zillow-scraper/">Read the step-by-step guide</a></p></div></section><article class="prose"><h2>Pricing</h2><div class="table-wrap"><table class="pricing"><thead><tr><th>Apify plan</th><th>Per home</th><th>Per 1,000</th></tr></thead><tbody><tr><td>Free plan</td><td class="num">$0.00044</td><td class="num">$0.44</td></tr><tr><td>Starter</td><td class="num">$0.0004</td><td class="num">$0.40</td></tr><tr><td>Scale</td><td class="num">$0.00035</td><td class="num">$0.35</td></tr><tr><td>Business</td><td class="num">$0.00019</td><td class="num">$0.19</td></tr></tbody></table></div>
+<p class="fine">Primary event rates from a catalog snapshot; this is not the total price of a run. Additional charge events and Actor Start fees may apply; start fees can scale with memory. Check the Actor's Pricing tab on Apify for all events, conditions and current plan-specific rates, and set a maximum run budget before starting.</p><h2>Sample output</h2><figure class="sample" data-sample-status="archived" data-sample-finished="2026-09-29T12:04:15.959Z" data-sample-run="ddClyjEm1t7D2e1vT"><figcaption><span data-sample-label>Archived example · 77 days old. This is a snapshot, not current data.</span><span class="mono">run ddClyjEm1t7D2e1vT · 2026-09-29</span></figcaption><pre><code class="language-json">{
+  &quot;position&quot;: 24,
+  &quot;zpid&quot;: &quot;48848917&quot;,
+  &quot;url&quot;: &quot;https://www.zillow.com/homedetails/6008-Oberlin-Ave-NE-Seattle-WA-98115/48848917_zpid/&quot;,
+  &quot;status&quot;: &quot;SOLD&quot;,
+  &quot;statusText&quot;: &quot;Sold&quot;,
+  &quot;price&quot;: 2660000,
+  &quot;priceText&quot;: null,
+  &quot;soldPrice&quot;: 2660000,
+  &quot;dateSold&quot;: &quot;2026-09-25&quot;,
+  &quot;address&quot;: &quot;6008 Oberlin Avenue NE, Seattle, WA 98115&quot;,
+  &quot;street&quot;: &quot;6008 Oberlin Avenue NE&quot;,
+  &quot;city&quot;: &quot;Seattle&quot;,
+  &quot;state&quot;: &quot;WA&quot;,
+  &quot;zipcode&quot;: &quot;98115&quot;,
+  &quot;latitude&quot;: 47.672535,
+  &quot;longitude&quot;: -122.27842,
+  &quot;beds&quot;: 5,
+  &quot;baths&quot;: 4,
+  &quot;livingArea&quot;: 3580,
+  &quot;lotArea&quot;: 6033.06,
   &quot;lotAreaUnit&quot;: &quot;sqft&quot;,
   &quot;homeType&quot;: &quot;SINGLE_FAMILY&quot;,
-  &quot;daysOnZillow&quot;: 249,
-  &quot;zestimate&quot;: 406500,
-  &quot;rentZestimate&quot;: 2958,
-  &quot;taxAssessedValue&quot;: 598179,
-  &quot;brokerName&quot;: &quot;eXp Realty, LLC&quot;,
+  &quot;daysOnZillow&quot;: null,
+  &quot;zestimate&quot;: 2387400,
+  &quot;rentZestimate&quot;: 6636,
+  &quot;taxAssessedValue&quot;: 2035000,
+  &quot;brokerName&quot;: null,
   &quot;isBuilding&quot;: false,
   &quot;buildingName&quot;: null,
   &quot;units&quot;: [],
-  &quot;imageUrl&quot;: &quot;https://photos.zillowstatic.com/fp/43506e4f21a47fe72d72e57c9f9c5b5a-p_e.jpg&quot;,
+  &quot;imageUrl&quot;: &quot;https://photos.zillowstatic.com/fp/1be43f35367174578cfdc5d224aa18ef-p_e.jpg&quot;,
   &quot;photos&quot;: [
-    &quot;https://photos.zillowstatic.com/fp/43506e4f21a47fe72d72e57c9f9c5b5a-p_e.jpg&quot;,
-    &quot;https://photos.zillowstatic.com/fp/318bd6a5d58790cdc6d3449a99c7466c-p_e.jpg&quot;,
-    &quot;https://photos.zillowstatic.com/fp/a64c49975b6a35cd0e1f8f9bc73861cb-p_e.jpg&quot;
+    &quot;https://photos.zillowstatic.com/fp/1be43f35367174578cfdc5d224aa18ef-p_e.jpg&quot;,
+    &quot;https://photos.zillowstatic.com/fp/cb23425a3f5c2b733dd7a0f07119d34f-p_e.jpg&quot;,
+    &quot;https://photos.zillowstatic.com/fp/0d4baa407e66c88336aaf19f0af3c410-p_e.jpg&quot;
   ],
   &quot;has3DModel&quot;: false,
   &quot;hasVideo&quot;: false,
   &quot;isFeatured&quot;: false,
-  &quot;listingLabel&quot;: &quot;For Sale by Agent&quot;,
-  &quot;searchLocation&quot;: &quot;Austin, TX&quot;,
+  &quot;listingLabel&quot;: &quot;RecentChange&quot;,
+  &quot;searchLocation&quot;: &quot;Seattle, WA&quot;,
   &quot;searchUrl&quot;: null,
-  &quot;listingType&quot;: &quot;sale&quot;,
-  &quot;region&quot;: &quot;Austin&quot;,
-  &quot;totalResults&quot;: 5566
+  &quot;listingType&quot;: &quot;sold&quot;,
+  &quot;region&quot;: &quot;Seattle&quot;,
+  &quot;totalResults&quot;: 28793
 }</code></pre></figure><h2>Call from code</h2><p>Use the existing catalog input below as a starting point. Review the tool's input form on Apify before running it.</p><div class="tabs"><input type="radio" name="t-zillow-scraper" id="t-zillow-scraper-python" checked><label for="t-zillow-scraper-python">Python</label><pre class="tab-python"><code class="language-python">import json&#10;import os&#10;from apify_client import ApifyClient&#10;&#10;client = ApifyClient(os.environ[&quot;APIFY_TOKEN&quot;])&#10;run = client.actor(&quot;webdatatools/zillow-scraper&quot;).call(run_input=json.loads(&quot;{\n    \&quot;locations\&quot;: \&quot;Austin, TX\&quot;,\n    \&quot;listingType\&quot;: \&quot;sale\&quot;,\n    \&quot;sortBy\&quot;: \&quot;relevance\&quot;\n}&quot;))&#10;&#10;for item in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():&#10;    print(item)</code></pre><input type="radio" name="t-zillow-scraper" id="t-zillow-scraper-js"><label for="t-zillow-scraper-js">JavaScript</label><pre class="tab-js"><code class="language-js">import { ApifyClient } from &#39;apify-client&#39;;&#10;&#10;const client = new ApifyClient({ token: process.env.APIFY_TOKEN });&#10;const run = await client.actor(&#39;webdatatools/zillow-scraper&#39;).call({&#10;    &quot;locations&quot;: &quot;Austin, TX&quot;,&#10;    &quot;listingType&quot;: &quot;sale&quot;,&#10;    &quot;sortBy&quot;: &quot;relevance&quot;&#10;});&#10;const { items } = await client.dataset(run.defaultDatasetId).listItems();&#10;console.log(items);</code></pre><input type="radio" name="t-zillow-scraper" id="t-zillow-scraper-bash"><label for="t-zillow-scraper-bash">cURL</label><pre class="tab-bash"><code class="language-bash">curl -X POST &quot;https://api.apify.com/v2/acts/webdatatools~zillow-scraper/run-sync-get-dataset-items&quot; \&#10;  -H &quot;Authorization: Bearer $APIFY_TOKEN&quot; \&#10;  -H &quot;Content-Type: application/json&quot; \&#10;  -d &#39;{&quot;locations&quot;:&quot;Austin, TX&quot;,&quot;listingType&quot;:&quot;sale&quot;,&quot;sortBy&quot;:&quot;relevance&quot;}&#39;</code></pre></div><h2>Use with an AI agent or CLI</h2>
 <p>Connect a remote-capable MCP client to this Actor through Apify. Use the <a href="https://mcp.apify.com/">official MCP configurator</a> for your client, then sign in with your own Apify account. Calls are charged to your account at the Actor's current rates.</p>
 <pre><code>https://mcp.apify.com?tools=webdatatools/zillow-scraper</code></pre>
@@ -91,7 +91,7 @@
 <pre><code>apify actors info webdatatools/zillow-scraper --input
 apify actors call webdatatools/zillow-scraper --input-file input.json</code></pre>
 <p>The CLI call above does not set a spending ceiling. For an explicit per-run cost cap, use the MCP run option described above or set Maximum cost per run in Apify Console.</p>
-<p>Never paste credentials into a prompt or input file. A timeout does not prove the cloud run stopped: inspect it before retrying. <a href="https://docs.apify.com/mcp">Connection and authentication reference</a>.</p></article><section class="block"><h2>Related tools</h2><ul><li><a href="/tools/craigslist-scraper/">Craigslist Scraper (Listings, Prices, Locations)</a></li><li><a href="/tools/kleinanzeigen-scraper/">Kleinanzeigen Scraper (Ads, Prices, Locations)</a></li><li><a href="/tools/redfin-scraper/">Redfin Scraper (Homes for Sale, Prices, Details)</a></li><li><a href="/tools/zillow-detail-scraper/">Zillow Home Details Scraper (Description, Photos, History)</a></li></ul><h2>Workflows</h2><ul><li><a href="/workflows/">Explore Lead, RAG, SEO and Hiring workflows</a></li></ul></section></div>
+<p>Never paste credentials into a prompt or input file. A timeout does not prove the cloud run stopped: inspect it before retrying. <a href="https://docs.apify.com/mcp">Connection and authentication reference</a>.</p></article><section class="block"><h2>Related tools</h2><ul><li><a href="/tools/zillow-detail-scraper/">Zillow Property Details Scraper: Home Photos, Price History</a></li><li><a href="/tools/chotot-scraper/">Chotot Scraper | Chợ Tốt: Vietnam Classifieds and Prices</a></li><li><a href="/tools/kufar-scraper/">Kufar Scraper | Парсер Куфар: Belarus Classifieds and Prices</a></li><li><a href="/tools/md999-classifieds-scraper/">999.md Scraper | Парсер 999.md: Moldova Classifieds, Prices</a></li></ul><h2>Workflows</h2><ul><li><a href="/workflows/">Explore Lead, RAG, SEO and Hiring workflows</a></li></ul></section></div>
 <footer class="site"><div class="wrap">
 <div>© 2026 ChimeraMiND · Tools run on the <a href="https://apify.com/webdatatools?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Ftools%2Fzillow-scraper%2F%3Afooter&amp;utm_term=catalog&amp;source_page=%2Ftools%2Fzillow-scraper%2F&amp;source_actor=catalog">Apify platform</a> under the webdatatools account.</div>
 <div><a href="/guides/">Guides</a> · <a href="/tools/">All tools</a> · <a href="/sitemap.xml">Sitemap</a></div>

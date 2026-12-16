@@ -1,0 +1,10 @@
+{
+  "queries": [
+    "python developer"
+  ],
+  "location": "Remote",
+  "maxItems": 50,
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  }
+}

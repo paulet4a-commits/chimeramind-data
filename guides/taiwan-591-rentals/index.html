@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>591 Taiwan Rental Listings to a Spreadsheet with n8n | ChimeraMiND Data</title>
+<meta name="description" content="Start with five rental listings in Taipei. Compare monthly rent in TWD and group listings by district before expanding the search.">
+
+<link rel="canonical" href="https://data.chimeramind.com/guides/taiwan-591-rentals/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="591 Taiwan Rental Listings to a Spreadsheet with n8n | ChimeraMiND Data">
+<meta property="og:description" content="Start with five rental listings in Taipei. Compare monthly rent in TWD and group listings by district before expanding the search.">
+<meta property="og:url" content="https://data.chimeramind.com/guides/taiwan-591-rentals/">
+<meta property="og:site_name" content="ChimeraMiND Data">
+<meta property="og:image" content="https://data.chimeramind.com/assets/social/catalog.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="591 Taiwan Rental Listings to a Spreadsheet with n8n | ChimeraMiND Data — ChimeraMiND Data">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b8f6a">
+
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="module" src="/assets/sample-status.js"></script>
+<script type="module" src="/assets/attribution.mjs"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"591 Taiwan Rental Listings to a Spreadsheet with n8n","description":"Start with five rental listings in Taipei. Compare monthly rent in TWD and group listings by district before expanding the search.","dateModified":"2026-12-16","author":{"@type":"Organization","name":"ChimeraMiND Data","url":"https://data.chimeramind.com"},"mainEntityOfPage":"https://data.chimeramind.com/guides/taiwan-591-rentals/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"591.com.tw Scraper: Taiwan Rent and Sale with Market Counts","applicationCategory":"DeveloperApplication","operatingSystem":"Web, API","url":"https://apify.com/webdatatools/taiwan-591-property-scraper","offers":{"@type":"Offer","price":"0.87","priceCurrency":"USD","description":"per 1,000 Property listings"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guides","item":"https://data.chimeramind.com/guides/"},{"@type":"ListItem","position":2,"name":"591 Taiwan Rental Listings to a Spreadsheet with n8n","item":"https://data.chimeramind.com/guides/taiwan-591-rentals/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are five results enough to estimate a district’s rent?","acceptedAnswer":{"@type":"Answer","text":"No. The first rows reflect search order. Use comparable housing types and a larger reviewed sample for any summary."}},{"@type":"Question","name":"Can I check New Taipei City separately?","acceptedAnswer":{"@type":"Answer","text":"Yes. Replace 台北市 with 新北市 and store the results under a different search name."}}]}</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"fadbc13040624319a834f09c5b167e36"}'></script>
+</head>
+<body>
+<header class="masthead"><div class="wrap">
+<a class="brand" href="/"><span class="dot"></span>ChimeraMiND <b>Data</b></a>
+<nav class="top"><a href="/#market-data">Market data</a><a href="/guides/" aria-current="page">Guides</a><a href="/tools/">All tools</a><a href="/workflows/">Workflows</a><a class="hide-sm" href="https://chimeramind.com">ChimeraMiND ↗</a></nav>
+</div></header>
+<div class="ticker" aria-hidden="true"><div class="track"><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span></div></div>
+<div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Taipei rentals on 591</div>
+<div class="guide"><div><header><div class="kicker">Real estate</div><h1>Export Taipei rentals from 591.com.tw</h1><p class="lede">Start with five rental listings in Taipei. Compare monthly rent in TWD and group listings by district before expanding the search.</p>
+<div class="byline"><span>Updated 2026-12-16</span><span>Catalog prices and dated sample snapshots from Apify</span></div></header>
+<article class="prose"><p>Use one Taipei search to check that a rental spreadsheet keeps monthly rent separate from total sale prices. <a href="/start/taiwan-591-rentals/">Get the manual starter, n8n file and Make steps</a>.</p>
+<h2 id="start-with-five-taipei-rentals">Start with five Taipei rentals</h2>
+<p>The search uses 台北市 for Taipei City. Review the budget in Apify before starting. Detail fetching stays off for the first sample.</p>
+<pre><code class="language-json">{
+  &quot;listingType&quot;: &quot;rent&quot;,
+  &quot;regions&quot;: [
+    &quot;台北市&quot;
+  ],
+  &quot;maxResults&quot;: 5,
+  &quot;includeDetails&quot;: false,
+  &quot;onlyNew&quot;: false
+}
+</code></pre>
+<h2 id="read-the-local-units">Read the local units</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Check before comparing</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>listingId</code> and <code>url</code></td>
+<td>Keep the ID as text and open the original listing.</td>
+</tr>
+<tr>
+<td><code>type</code> and <code>priceTwd</code></td>
+<td>For rent, the amount is monthly TWD. For sale, it is the total price.</td>
+</tr>
+<tr>
+<td><code>district</code> and <code>kind</code></td>
+<td>Group similar locations and housing types.</td>
+</tr>
+<tr>
+<td><code>areaPing</code></td>
+<td>One ping (坪) is about 3.3 square metres. Leave missing sizes blank.</td>
+</tr>
+</tbody></table>
+</div><p>If monthly rent is in B2 and area in ping is in C2, use <code>=IF(AND(ISNUMBER(B2),ISNUMBER(C2),C2&gt;0),B2/C2,&quot;&quot;)</code> to get monthly rent per ping. Check a few rows against the original listings before aggregating.</p>
+<p class="cta-row"><a class="btn" href="https://apify.com/webdatatools/taiwan-591-property-scraper?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Fguides%2Ftaiwan-591-rentals%2F%3Aguide_cta&amp;utm_term=taiwan-591-property-scraper&amp;source_page=%2Fguides%2Ftaiwan-591-rentals%2F&amp;source_actor=taiwan-591-property-scraper">Run 591.com.tw Scraper: Taiwan Rent and Sale with Market Counts on Apify →</a></p><h2 id="track-new-listings">Track new listings</h2>
+<p>For a new-listings feed, keep the same city and filters, set a distinct <code>monitorName</code> and enable <code>onlyNew</code>. Save the first successful result as a baseline. To compare asking rents on existing listings instead, keep only-new mode off and match observations by ID.</p>
+<div class="table-wrap"><table class="pricing"><thead><tr><th>Apify plan</th><th>Per Property listing</th><th>Per 1,000</th></tr></thead><tbody><tr><td>Free plan</td><td class="num">$0.00087</td><td class="num">$0.87</td></tr><tr><td>Starter</td><td class="num">$0.00069</td><td class="num">$0.69</td></tr><tr><td>Scale</td><td class="num">$0.00064</td><td class="num">$0.64</td></tr><tr><td>Business</td><td class="num">$0.00061</td><td class="num">$0.61</td></tr></tbody></table></div>
+<p class="fine">Primary event rates from a catalog snapshot; this is not the total price of a run. Additional charge events and Actor Start fees may apply; start fees can scale with memory. Check the Actor's Pricing tab on Apify for all events, conditions and current plan-specific rates, and set a maximum run budget before starting.</p><h2 id="faq">FAQ</h2>
+<h3 id="are-five-results-enough-to-estimate-a-district-s-rent">Are five results enough to estimate a district’s rent?</h3>
+<p>No. The first rows reflect search order. Use comparable housing types and a larger reviewed sample for any summary.</p>
+<h3 id="can-i-check-new-taipei-city-separately">Can I check New Taipei City separately?</h3>
+<p>Yes. Replace 台北市 with 新北市 and store the results under a different search name.</p>
+</article><section class="block"><h2>Related tools</h2><ul><li><a href="/tools/chotot-scraper/">Chotot Scraper | Chợ Tốt: Vietnam Classifieds and Prices</a></li><li><a href="/tools/kufar-scraper/">Kufar Scraper | Парсер Куфар: Belarus Classifieds and Prices</a></li><li><a href="/tools/md999-classifieds-scraper/">999.md Scraper | Парсер 999.md: Moldova Classifieds, Prices</a></li><li><a href="/tools/rightmove-scraper/">Rightmove Scraper</a></li></ul><h2>Workflows</h2><ul><li><a href="/workflows/">Explore Lead, RAG, SEO and Hiring workflows</a></li></ul></section></div><aside class="spec"><div class="spec-card">
+<div class="row"><h4>591.com.tw Scraper: Taiwan Rent and Sale with Market Counts</h4></div>
+<dl><dt>Primary event rate</dt><dd>$0.87 / 1k Property listings</dd><dt>Billing</dt><dd>Event rates; additional fees may apply</dd><dt>Output</dt><dd>JSON · CSV · Excel</dd><dt>Access</dt><dd>API · MCP · no-code</dd></dl>
+<a class="btn" href="https://apify.com/webdatatools/taiwan-591-property-scraper?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Fguides%2Ftaiwan-591-rentals%2F%3Aspec&amp;utm_term=taiwan-591-property-scraper&amp;source_page=%2Fguides%2Ftaiwan-591-rentals%2F&amp;source_actor=taiwan-591-property-scraper">Try it free on Apify</a><p><a href="/tools/taiwan-591-property-scraper/">Tool details</a></p></div>
+<nav class="toc"><b>On this page</b><ol><li><a href="#start-with-five-taipei-rentals">Start with five Taipei rentals</a></li><li><a href="#read-the-local-units">Read the local units</a></li><li><a href="#track-new-listings">Track new listings</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
+</aside></div></div>
+<footer class="site"><div class="wrap">
+<div>© 2026 ChimeraMiND · Tools run on the <a href="https://apify.com/webdatatools?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Fguides%2Ftaiwan-591-rentals%2F%3Afooter&amp;utm_term=catalog&amp;source_page=%2Fguides%2Ftaiwan-591-rentals%2F&amp;source_actor=catalog">Apify platform</a> under the webdatatools account.</div>
+<div><a href="/guides/">Guides</a> · <a href="/tools/">All tools</a> · <a href="/sitemap.xml">Sitemap</a></div>
+<div>Monitoring tools by ChimeraMiND: <a href="https://watch.chimeramind.com/?utm_source=data-site&amp;utm_medium=footer&amp;utm_campaign=crosslink">Domain Watch</a> · <a href="https://pagewatch.chimeramind.com/?utm_source=data-site&amp;utm_medium=footer&amp;utm_campaign=crosslink">Page &amp; Price Watch</a> · <a href="https://watch.chimeramind.com/domain-health-check?utm_source=data-site&amp;utm_medium=footer&amp;utm_campaign=crosslink">Free domain health check</a></div>
+</div></footer>
+</body>
+</html>

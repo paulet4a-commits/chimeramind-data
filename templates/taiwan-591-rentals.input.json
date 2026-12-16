@@ -1,0 +1,9 @@
+{
+  "listingType": "rent",
+  "regions": [
+    "台北市"
+  ],
+  "maxResults": 5,
+  "includeDetails": false,
+  "onlyNew": false
+}

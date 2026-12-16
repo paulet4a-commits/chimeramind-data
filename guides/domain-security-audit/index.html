@@ -27,7 +27,7 @@
 <script type="module" src="/assets/sample-status.js"></script>
 <script type="module" src="/assets/attribution.mjs"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Bulk Domain Security Check — SSL Expiry, Security Headers, HTTPS Redirects","description":"Audit TLS certificates, HTTP→HTTPS redirects, HSTS, CSP and other security headers, cookie flags and robots.txt / llms.txt AI-crawler rules for any list of domains — one scored, graded row per domain.","dateModified":"2026-10-03","author":{"@type":"Organization","name":"ChimeraMiND Data","url":"https://data.chimeramind.com"},"mainEntityOfPage":"https://data.chimeramind.com/guides/domain-security-audit/"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Domain Security Audit (TLS, HTTP headers, redirects, robots)","applicationCategory":"DeveloperApplication","operatingSystem":"Web, API","url":"https://apify.com/webdatatools/domain-security-audit","offers":{"@type":"Offer","price":"5.00","priceCurrency":"USD","description":"per 1,000 results"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Domain Security Audit (TLS, HTTP headers, redirects, robots)","applicationCategory":"DeveloperApplication","operatingSystem":"Web, API","url":"https://apify.com/webdatatools/domain-security-audit","offers":{"@type":"Offer","price":"2.00","priceCurrency":"USD","description":"per 1,000 results"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guides","item":"https://data.chimeramind.com/guides/"},{"@type":"ListItem","position":2,"name":"Bulk Domain Security Check — SSL Expiry, Security Headers, HTTPS Redirects","item":"https://data.chimeramind.com/guides/domain-security-audit/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this a penetration test?","acceptedAnswer":{"@type":"Answer","text":"No. It reads public, passive signals — the certificate, response headers, redirects and robots.txt — that any visitor receives. It doesn't probe for vulnerabilities, so it's safe to run against prospects and third parties."}},{"@type":"Question","name":"What happens if a domain doesn't resolve?","acceptedAnswer":{"@type":"Answer","text":"You still get a row, with `error` explaining the failure and the other fields `null`. One dead domain never fails the whole run."}},{"@type":"Question","name":"Why does a site with a valid certificate still score low?","acceptedAnswer":{"@type":"Answer","text":"The certificate is only a quarter of the score. Missing HSTS, no Content-Security-Policy or a leaking `X-Powered-By` header each cost points; `issues` lists exactly which."}},{"@type":"Question","name":"Which headers matter most?","acceptedAnswer":{"@type":"Answer","text":"HSTS carries the biggest weight after HTTPS itself, followed by Content-Security-Policy. The smaller headers (X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) are quick wins worth 5 points each."}},{"@type":"Question","name":"Is it legal to check other people's domains?","acceptedAnswer":{"@type":"Answer","text":"Yes. Certificates, headers and robots.txt are public information servers send to anyone who connects, and no personal data is collected."}}]}</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"fadbc13040624319a834f09c5b167e36"}'></script>
@@ -37,11 +37,11 @@
 <a class="brand" href="/"><span class="dot"></span>ChimeraMiND <b>Data</b></a>
 <nav class="top"><a href="/#market-data">Market data</a><a href="/guides/" aria-current="page">Guides</a><a href="/tools/">All tools</a><a href="/workflows/">Workflows</a><a class="hide-sm" href="https://chimeramind.com">ChimeraMiND ↗</a></nav>
 </div></header>
-<div class="ticker" aria-hidden="true"><div class="track"><span>YOUTUBE CHANNEL SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$5</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$1</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$1</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$1</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$5</b>/1k <span class="up">● catalog</span></span><span>SUBDOMAIN FINDER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$2</b>/1k <span class="up">● catalog</span></span><span>DOMAIN WHOIS RDAP <b>$3</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>DNS EMAIL SECURITY CHECKER <b>$5</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE CHANNEL SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$5</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$1</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$1</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$1</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$5</b>/1k <span class="up">● catalog</span></span><span>SUBDOMAIN FINDER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$2</b>/1k <span class="up">● catalog</span></span><span>DOMAIN WHOIS RDAP <b>$3</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>DNS EMAIL SECURITY CHECKER <b>$5</b>/1k <span class="up">● catalog</span></span></div></div>
+<div class="ticker" aria-hidden="true"><div class="track"><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.11</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span></div></div>
 <div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Domain Security Audit</div>
 <div class="guide"><div><header><div class="kicker">Security &amp; compliance</div><h1>Check SSL certificates, security headers and redirects for a whole domain list</h1><p class="lede">Audit TLS certificates, HTTP→HTTPS redirects, HSTS, CSP and other security headers, cookie flags and robots.txt / llms.txt AI-crawler rules for any list of domains — one scored, graded row per domain.</p>
 <div class="byline"><span>Updated 2026-10-03</span><span>Catalog prices and dated sample snapshots from Apify</span></div></header>
-<article class="prose"><p>Checking a single domain&#39;s security basics means three tools: <code>openssl s_client</code> for the certificate, <code>curl -I</code> for headers, and a manual read of <code>robots.txt</code>. Doing it for 40 client domains, 300 sales prospects or your own portfolio of brand sites is a day of copy-paste. This guide shows how to run all of those checks over <strong>a list of domains in one go</strong> and get one row per domain with a 0–100 <code>securityScore</code>, an A–F <code>securityGrade</code> and plain-English <code>issues</code> — for $5 per 1,000 results.</p>
+<article class="prose"><p>Checking a single domain&#39;s security basics means three tools: <code>openssl s_client</code> for the certificate, <code>curl -I</code> for headers, and a manual read of <code>robots.txt</code>. Doing it for 40 client domains, 300 sales prospects or your own portfolio of brand sites is a day of copy-paste. This guide shows how to run all of those checks over <strong>a list of domains in one go</strong> and get one row per domain with a 0–100 <code>securityScore</code>, an A–F <code>securityGrade</code> and plain-English <code>issues</code> — for $2 per 1,000 results.</p>
 <h2 id="what-you-get">What you get</h2>
 <p>Each domain returns 40+ fields across four areas:</p>
 <div class="table-wrap"><table>
@@ -69,41 +69,46 @@
 </tr>
 </tbody></table>
 </div><p>A real row from a recorded run:</p>
-<figure class="sample" data-sample-status="recorded" data-sample-finished="2026-11-11T04:00:58.616Z" data-sample-run="pG8HpNrYEux4qFwXe"><figcaption><span data-sample-label>Recorded example · 0 days old. This is a snapshot, not current data.</span><span class="mono">run pG8HpNrYEux4qFwXe · 2026-11-11</span></figcaption><pre><code class="language-json">{
-  &quot;domain&quot;: &quot;nginx.org&quot;,
-  &quot;certValidFrom&quot;: &quot;2026-10-15T12:15:39.000Z&quot;,
-  &quot;certValidTo&quot;: &quot;2027-01-13T12:15:38.000Z&quot;,
-  &quot;certDaysUntilExpiry&quot;: 63,
-  &quot;certIssuerOrg&quot;: &quot;Let&#39;s Encrypt&quot;,
-  &quot;certIssuerCN&quot;: &quot;YE1&quot;,
-  &quot;certSubjectCN&quot;: &quot;nginx.org&quot;,
-  &quot;certSanCount&quot;: 16,
+<figure class="sample" data-sample-status="archived" data-sample-finished="2026-10-03T15:21:08.674Z" data-sample-run="Z8gmO4h2vl5rGAFJX"><figcaption><span data-sample-label>Archived example · 73 days old. This is a snapshot, not current data.</span><span class="mono">run Z8gmO4h2vl5rGAFJX · 2026-10-03</span></figcaption><pre><code class="language-json">{
+  &quot;domain&quot;: &quot;apify.com&quot;,
+  &quot;certValidFrom&quot;: &quot;2026-07-03T00:00:00.000Z&quot;,
+  &quot;certValidTo&quot;: &quot;2027-01-16T23:59:59.000Z&quot;,
+  &quot;certDaysUntilExpiry&quot;: 105,
+  &quot;certIssuerOrg&quot;: &quot;Amazon&quot;,
+  &quot;certIssuerCN&quot;: &quot;Amazon RSA 2048 M04&quot;,
+  &quot;certSubjectCN&quot;: &quot;*.apify.com&quot;,
+  &quot;certSanCount&quot;: 4,
   &quot;certAuthorized&quot;: true,
-  &quot;tlsProtocol&quot;: &quot;TLSv1.2&quot;,
-  &quot;finalUrl&quot;: &quot;http://nginx.org/&quot;,
-  &quot;redirectHops&quot;: 0,
+  &quot;tlsProtocol&quot;: &quot;TLSv1.3&quot;,
+  &quot;finalUrl&quot;: &quot;https://apify.com/&quot;,
+  &quot;redirectHops&quot;: 1,
   &quot;redirectChain&quot;: [
     {
-      &quot;url&quot;: &quot;http://nginx.org/&quot;,
+      &quot;url&quot;: &quot;http://apify.com/&quot;,
+      &quot;status&quot;: 301,
+      &quot;location&quot;: &quot;https://apify.com/&quot;
+    },
+    {
+      &quot;url&quot;: &quot;https://apify.com/&quot;,
       &quot;status&quot;: 200,
       &quot;location&quot;: null
     }
   ],
-  &quot;httpsRedirect&quot;: false,
+  &quot;httpsRedirect&quot;: true,
   &quot;wwwRedirect&quot;: false,
   &quot;hasHsts&quot;: true,
-  &quot;hstsMaxAge&quot;: 31536000,
+  &quot;hstsMaxAge&quot;: 15768000,
   &quot;hstsIncludeSubdomains&quot;: false,
   &quot;hstsPreload&quot;: false,
-  &quot;hasCsp&quot;: false,
-  &quot;cspHasUnsafeInline&quot;: false,
-  &quot;xFrameOptions&quot;: null,
-  &quot;xContentTypeOptions&quot;: null,
+  &quot;hasCsp&quot;: true,
+  &quot;cspHasUnsafeInline&quot;: true,
+  &quot;xFrameOptions&quot;: &quot;SAMEORIGIN&quot;,
+  &quot;xContentTypeOptions&quot;: &quot;nosniff&quot;,
   &quot;referrerPolicy&quot;: null,
   &quot;permissionsPolicy&quot;: null,
-  &quot;server&quot;: &quot;nginx/1.31.3&quot;,
+  &quot;server&quot;: null,
   &quot;xPoweredBy&quot;: null,
-  &quot;cacheControl&quot;: null,
+  &quot;cacheControl&quot;: &quot;private, no-cache, no-store, max-age=0, must-revalidate&quot;,
   &quot;cookieCount&quot;: 0,
   &quot;secureCookieCount&quot;: 0,
   &quot;httpOnlyCookieCount&quot;: 0,
@@ -112,18 +117,18 @@
   &quot;robotsDisallowAll&quot;: false,
   &quot;robotsSitemapCount&quot;: 1,
   &quot;aiBotsDisallowed&quot;: [],
-  &quot;llmsTxtExists&quot;: false,
-  &quot;llmsTxtTitle&quot;: null,
-  &quot;llmsTxtSize&quot;: null,
-  &quot;securityScore&quot;: 50,
-  &quot;securityGrade&quot;: &quot;C&quot;,
+  &quot;llmsTxtExists&quot;: true,
+  &quot;llmsTxtTitle&quot;: &quot;Apify&quot;,
+  &quot;llmsTxtSize&quot;: 16837,
+  &quot;securityScore&quot;: 90,
+  &quot;securityGrade&quot;: &quot;A&quot;,
   &quot;issues&quot;: [
-    &quot;HTTP does not redirect to HTTPS&quot;,
-    &quot;No Content-Security-Policy header&quot;,
-    &quot;No X-Frame-Options header&quot;
+    &quot;CSP allows &#39;unsafe-inline&#39;&quot;,
+    &quot;No Referrer-Policy header&quot;,
+    &quot;No Permissions-Policy header&quot;
   ],
   &quot;error&quot;: null,
-  &quot;scrapedAt&quot;: &quot;2026-11-11T04:00:57.973Z&quot;
+  &quot;scrapedAt&quot;: &quot;2026-10-03T15:21:07.940Z&quot;
 }</code></pre></figure><p>The certificate data comes from a direct TLS handshake on port 443; the rest is ordinary HTTP requests — the same public information any browser receives when it connects.</p>
 <h2 id="how-the-score-works">How the score works</h2>
 <p>Points are earned for: HTTPS redirect (+20), a valid, trusted certificate (+20) with more than 14 days left (+5), HSTS (+15), Content-Security-Policy (+10), X-Frame-Options, X-Content-Type-Options, Referrer-Policy and Permissions-Policy (+5 each), no <code>X-Powered-By</code> leak (+5) and all cookies carrying the <code>Secure</code> flag (+5). Grades: A ≥ 85, B ≥ 70, C ≥ 50, D ≥ 30, otherwise F. Every missed point is spelled out in <code>issues</code>, e.g. &quot;No HSTS header&quot; or &quot;TLS certificate expires in 9 day(s)&quot;.</p>
@@ -143,7 +148,7 @@
 <h3 id="ai-crawler-policy-survey">AI-crawler policy survey</h3>
 <p><code>aiBotsDisallowed</code> lists which AI crawlers (GPTBot, ClaudeBot, Google-Extended, PerplexityBot and others) a site blocks in robots.txt, and <code>llmsTxtExists</code> shows whether it publishes an <code>llms.txt</code>. Run it over a competitor set to see who is opting in or out of AI search.</p>
 <h2 id="how-much-does-it-cost">How much does it cost?</h2>
-<div class="table-wrap"><table class="pricing"><thead><tr><th>Apify plan</th><th>Per result</th><th>Per 1,000</th></tr></thead><tbody><tr><td>Free plan</td><td class="num">$0.005</td><td class="num">$5</td></tr><tr><td>Starter</td><td class="num">$0.004</td><td class="num">$4</td></tr><tr><td>Scale</td><td class="num">$0.0035</td><td class="num">$3.50</td></tr><tr><td>Business</td><td class="num">$0.003</td><td class="num">$3</td></tr><tr><td>Enterprise</td><td class="num">$0.003</td><td class="num">$3</td></tr><tr><td>Enterprise+</td><td class="num">$0.003</td><td class="num">$3</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="pricing"><thead><tr><th>Apify plan</th><th>Per result</th><th>Per 1,000</th></tr></thead><tbody><tr><td>Free plan</td><td class="num">$0.002</td><td class="num">$2</td></tr><tr><td>Starter</td><td class="num">$0.0016</td><td class="num">$1.60</td></tr><tr><td>Scale</td><td class="num">$0.0014</td><td class="num">$1.40</td></tr><tr><td>Business</td><td class="num">$0.0012</td><td class="num">$1.20</td></tr></tbody></table></div>
 <p class="fine">Primary event rates from a catalog snapshot; this is not the total price of a run. Additional charge events and Actor Start fees may apply; start fees can scale with memory. Check the Actor's Pricing tab on Apify for all events, conditions and current plan-specific rates, and set a maximum run budget before starting.</p><p>Each domain is one TLS handshake, up to 10 redirect hops, one headers fetch and two small text fetches, so platform usage stays negligible. Set <strong>Maximum cost per run</strong> in Apify and the tool trims the list to fit the budget.</p>
 <h2 id="how-it-compares">How it compares</h2>
 <div class="table-wrap"><table>
@@ -188,9 +193,9 @@
 <p>HSTS carries the biggest weight after HTTPS itself, followed by Content-Security-Policy. The smaller headers (X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) are quick wins worth 5 points each.</p>
 <h3 id="is-it-legal-to-check-other-people-39-s-domains">Is it legal to check other people&#39;s domains?</h3>
 <p>Yes. Certificates, headers and robots.txt are public information servers send to anyone who connects, and no personal data is collected.</p>
-</article><section class="block"><h2>Related tools</h2><ul><li><a href="/tools/career-site-jobs-api/">Career Site Jobs API (Greenhouse, Lever, Ashby, Workday +1)</a></li><li><a href="/tools/chrome-web-store-extensions/">Chrome Web Store Extension Scraper (installs, ratings)</a></li><li><a href="/tools/core-web-vitals-audit/">Bulk Core Web Vitals &amp; PageSpeed Audit</a></li><li><a href="/tools/dice-jobs-scraper/">Dice Jobs Scraper</a></li></ul><h2>Workflows</h2><ul><li><a href="/workflows/">Explore Lead, RAG, SEO and Hiring workflows</a></li></ul></section></div><aside class="spec"><div class="spec-card">
-<div class="row"><img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/1o1Aj5GdADHQnlL35-actor-SELey4npMakiVA1vf-miaSpY31Iu-domain-security-audit.png" alt="" width="44" height="44"><h4>Domain Security Audit (TLS, HTTP headers, redirects, robots)</h4></div>
-<dl><dt>Primary event rate</dt><dd>$5 / 1k results</dd><dt>Billing</dt><dd>Event rates; additional fees may apply</dd><dt>Output</dt><dd>JSON · CSV · Excel</dd><dt>Access</dt><dd>API · MCP · no-code</dd></dl>
+</article><section class="block"><h2>Related tools</h2><ul><li><a href="/tools/sitemap-extractor/">Sitemap URL Extractor &amp; Change Monitor</a></li><li><a href="/tools/core-web-vitals-audit/">Bulk Core Web Vitals &amp; PageSpeed Audit</a></li><li><a href="/tools/seo-page-audit/">On-Page SEO Audit</a></li><li><a href="/tools/structured-data-extractor/">Structured Data &amp; JSON-LD Extractor (Schema.org, Open Graph)</a></li></ul><h2>Workflows</h2><ul><li><a href="/workflows/">Explore Lead, RAG, SEO and Hiring workflows</a></li></ul></section></div><aside class="spec"><div class="spec-card">
+<div class="row"><img src="https://images.apifyusercontent.com/Xbjeh3n5cHW_FVd9Ww8hlhcbRnnOoHxa3aGy927X9xM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vMW8xQWo1R2RBREhRbmxMMzUtYWN0b3ItU0VMZXk0bnBNYWtpVkExdmYtbWlhU3BZMzFJdS1kb21haW4tc2VjdXJpdHktYXVkaXQucG5n.webp" alt="" width="44" height="44"><h4>Domain Security Audit (TLS, HTTP headers, redirects, robots)</h4></div>
+<dl><dt>Primary event rate</dt><dd>$2 / 1k results</dd><dt>Billing</dt><dd>Event rates; additional fees may apply</dd><dt>Output</dt><dd>JSON · CSV · Excel</dd><dt>Access</dt><dd>API · MCP · no-code</dd></dl>
 <a class="btn" href="https://apify.com/webdatatools/domain-security-audit?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=growth_v2&amp;utm_content=%2Fguides%2Fdomain-security-audit%2F%3Aspec&amp;utm_term=domain-security-audit&amp;source_page=%2Fguides%2Fdomain-security-audit%2F&amp;source_actor=domain-security-audit">Try it free on Apify</a><p><a href="/tools/domain-security-audit/">Tool details</a></p></div>
 <nav class="toc"><b>On this page</b><ol><li><a href="#what-you-get">What you get</a></li><li><a href="#how-the-score-works">How the score works</a></li><li><a href="#step-by-step">Step-by-step</a></li><li><a href="#call-it-from-code">Call it from code</a></li><li><a href="#recipes">Recipes</a></li><li><a href="#how-much-does-it-cost">How much does it cost?</a></li><li><a href="#how-it-compares">How it compares</a></li><li><a href="#monitor-it-every-day">Monitor it every day</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
 </aside></div></div>

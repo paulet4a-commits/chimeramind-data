@@ -1,0 +1,9 @@
+{
+  "url": "https://docs.apify.com/platform",
+  "outputFormat": "markdown",
+  "renderJs": "never",
+  "maxConcurrency": 1,
+  "respectRobots": true,
+  "changeDetection": true,
+  "skipUnchangedContent": false
+}
