@@ -4,8 +4,8 @@ h1: Trendyol scraper API: product search results, prices and ratings as JSON
 short: Trendyol Scraper API
 kicker: E-commerce data
 actor: trendyol-scraper
-description: Trendyol scraper API: product names, prices, basket discounts, ratings and seller flags from keyword or search-URL results. $1 per 1,000 products.
-updated: 2026-11-07
+description: Collect Trendyol product names, prices, basket discounts, ratings and seller flags by keyword or search URL. Check result limits and billing examples.
+updated: 2026-12-17
 ---
 
 Trendyol is Turkey's biggest online marketplace, and most of the useful data about it sits on search pages: which products rank, what they cost, how they are rated. Copying that by hand does not scale. This guide shows how to use **Trendyol Scraper**, an Apify Actor that reads public Trendyol search results and returns one structured row per product. It is a practical trendyol scraper API for price monitoring, competitor catalogues and seller research, and it has no login step.
@@ -56,7 +56,7 @@ Filter rows where `hasOfficialSellerBadge` is `true` to see which official selle
 
 ## How much does it cost?
 
-Trendyol Scraper is pay per product: **$0.001 per product, or $1 per 1,000**, with volume discounts on paid Apify plans. Searches that fail are listed in the `ERRORS` record and cost nothing. Set **Maximum cost per run** in Apify to cap spend. Use **Max products per search** to bound each keyword before you run it.
+On the Free plan, the rate is **{{price}}**. Failed searches add no product charge. Actor Start fees can still apply. Check `ERRORS` for failed searches, set **Max products per search** for each keyword and choose a maximum run budget.
 
 {{pricing}}
 

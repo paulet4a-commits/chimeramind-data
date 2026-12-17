@@ -5,7 +5,7 @@ short: YouTube Shorts Scraper
 kicker: Social & video
 actor: youtube-shorts-scraper
 description: Collect YouTube Shorts from a channel's Shorts tab, a hashtag feed or search results — titles, views, hashtags and thumbnails, plus exact publish dates and descriptions on request. No YouTube API key and no quota.
-updated: 2026-10-11
+updated: 2026-12-17
 ---
 
 Shorts are where many channels now test ideas, so tracking them tells you what is working: which hashtags are growing, which creators post every day, which search terms bring short videos up. YouTube's official Data API has no Shorts-only feed or hashtag endpoint, and a single search call costs 100 of the 10,000 daily quota units. This guide shows how to collect Shorts from three sources — a channel, a hashtag or a search — as one clean JSON row per Short, for {{price}}.
@@ -78,7 +78,7 @@ Put several channels in one run and group the rows by `source`. Compare the numb
 
 {{pricing}}
 
-You pay per Short that lands in your dataset. A channel, hashtag or query that fails is recorded in the run log and costs nothing. Shorts removed by **Published after** are not charged. Set **Maximum cost per run** to cap a run.
+You pay per Short that lands in your dataset. A channel, hashtag or query that fails is recorded in the run log and adds no result fee. Actor Start fees can still apply. Shorts removed by **Published after** are not charged. Set **Maximum cost per run** to cap a run.
 
 ## Limits
 

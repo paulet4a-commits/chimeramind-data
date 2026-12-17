@@ -5,7 +5,7 @@ short: YouTube Transcript Scraper
 kicker: Video & AI data
 actor: youtube-transcript-scraper
 description: A YouTube transcript API without an API key. Pull the full transcript and timestamped caption segments of any public video or a channel's latest uploads, with language fallback and a completeness check, ready for search, summaries and RAG.
-updated: 2026-10-11
+updated: 2026-12-17
 ---
 
 Transcripts are the most useful part of a YouTube video for anything that isn't watching it: summarising a talk, searching a course library, quoting a podcast, or feeding an AI model that answers questions about a channel. YouTube shows them one video at a time behind a menu, and the official Data API does not let third-party apps download caption text without the channel owner's authorisation. This guide shows how to get **the full transcript of many videos at once** — plain text plus timestamped segments — through a simple JSON API, for {{price}}.
@@ -27,7 +27,8 @@ One row per video: the video and channel identifiers, title, duration, the capti
 | `segments`, `segmentCount` | Timestamped pieces with start time and duration in seconds |
 | `transcriptComplete`, `transcriptCoverage` | Whether the captions reach the end of the video, and how much of it they cover |
 | `viewCount`, `scrapedAt` | View count at extraction time and the extraction timestamp |
-| `error` | Why a video had no transcript, for example `no captions` |
+
+Check `OUTPUT.errorList` and the `ERRORS` record for videos without a usable transcript.
 
 ## Which caption track you get
 
@@ -85,7 +86,7 @@ Send `text` to the language model of your choice for summaries, show notes or so
 
 {{pricing}}
 
-Videos with no captions return an error row with `error: "no captions"`, and they are **not charged**. You pay only for transcripts you actually receive. Residential-proxy fallback adds a small per-video cost only when YouTube blocks the direct request.
+A video with no captions adds no transcript fee. Actor Start fees can still apply, even when every video lacks captions. Check the run summary before retrying.
 
 ## Limits
 
@@ -99,7 +100,7 @@ Videos with no captions return an error row with `error: "no captions"`, and the
 No. The tool reads the captions YouTube serves for public videos. You only need an Apify account.
 
 ### What happens if a video has no captions?
-You get a row with `error: "no captions"` and no charge. Videos whose uploader turned captions off, and some age-restricted videos, fall into this group.
+Check `OUTPUT.errorList` and the `ERRORS` record for `NO_CAPTIONS`. This can mean captions are unavailable or none of the tracks match your settings. Check whether auto-generated tracks are allowed.
 
 ### Can I get transcripts in another language?
 Set `language` to the code you want, such as `de` or `es`. If that track does not exist, the fallback order above applies, and `availableLanguages` shows every language the video offers.

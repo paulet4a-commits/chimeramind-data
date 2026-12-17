@@ -5,7 +5,7 @@ short: TikTok Profile Scraper
 kicker: Social media data
 actor: tiktok-profile-scraper
 description: Get exact follower, following, like and video counts, bio, verified and business flags for any list of public TikTok accounts — and views, likes, comments, shares and saves for specific videos. No login, no cookies.
-updated: 2026-10-03
+updated: 2026-12-17
 ---
 
 TikTok shows follower counts rounded ("1.8M") and one profile at a time. If you're vetting fifty creators for a campaign, tracking how fast a competitor is growing, or reporting on the videos a brand paid for, you need **exact numbers for many accounts in one table**. This guide shows how to get them from public profile and video pages — no TikTok account, no cookies — for {{price}}.
@@ -62,7 +62,7 @@ After a campaign goes live, put the campaign's video URLs into **Videos** and ru
 
 {{pricing}}
 
-Accounts or videos that don't exist, are private or are banned go to the run's `ERRORS` record and cost nothing.
+Accounts or videos that don't exist, are private or are banned go to the run's `ERRORS` record and add no result fee. The Actor Start charge can still apply.
 
 ## How it compares
 

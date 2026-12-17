@@ -5,7 +5,7 @@ short: llms.txt Generator
 kicker: AI & LLM data
 actor: llms-txt-generator
 description: Crawl a website or documentation site and get a ready-to-publish llms.txt (sectioned page index in the llmstxt.org format) plus llms-full.txt (every page as clean Markdown in one file), with token counts per page.
-updated: 2026-10-03
+updated: 2026-12-17
 ---
 
 AI assistants and AI search engines increasingly look for a file called `/llms.txt`: a short Markdown index that tells a language model what a site is about and where its important pages are — the way `robots.txt` and `sitemap.xml` do for search crawlers. Writing one by hand for a site with hundreds of pages is tedious, and keeping it current is worse. This guide shows how to **generate `llms.txt` and `llms-full.txt` automatically** from any site, for {{price}}.
@@ -57,7 +57,7 @@ Pass the run's dataset to [RAG Text Chunker](https://apify.com/webdatatools/rag-
 
 {{pricing}}
 
-The `llms.txt` and `llms-full.txt` files themselves are free; you pay per page read. Pages that fail to load are listed in the `ERRORS` record and cost nothing.
+The `llms.txt` and `llms-full.txt` files themselves are free; you pay per page read. Pages that fail to load are listed in the `ERRORS` record and add no result fee. The Actor Start charge can still apply.
 
 ## How it compares
 

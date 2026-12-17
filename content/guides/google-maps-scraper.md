@@ -5,7 +5,7 @@ short: Google Maps Scraper
 kicker: Leads & local data
 actor: google-maps-scraper
 description: Search Google Maps for any business type in any city or country and get one row per place — name, category, address, phone, website, rating, review count, coordinates and today's opening hours — as JSON, CSV or Excel.
-updated: 2026-10-03
+updated: 2026-12-17
 ---
 
 Google Maps is the most complete directory of local businesses there is, but it's built for finding one coffee shop, not for exporting five hundred of them. Sales teams building lead lists, agencies auditing local SEO, analysts mapping competitors and founders sizing a market all need the same thing: **every result of a Maps search as a row in a spreadsheet**. This guide shows how to get exactly that in seconds, for {{price}}.
@@ -62,7 +62,7 @@ Schedule the same searches weekly. `permanentlyClosed` and `temporarilyClosed` f
 
 {{pricing}}
 
-Searches that fail are recorded in the run's `ERRORS` record and cost nothing. Set **Maximum cost per run** in Apify to cap what any single run can spend.
+Searches that fail are recorded in the run's `ERRORS` record and add no result fee. The Actor Start charge can still apply. Set **Maximum cost per run** in Apify to cap what any single run can spend.
 
 ## How it compares
 

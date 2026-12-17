@@ -5,7 +5,7 @@ short: Google Maps Email Extractor
 kicker: Leads
 actor: google-maps-email-extractor
 description: Search Google Maps by business type and city, then read each business's own website for e-mail addresses, phones and social profiles. Filter by category, reviews or rating and export one row per place.
-updated: 2026-10-11
+updated: 2026-12-17
 ---
 
 Google Maps is the easiest place to find local businesses, but it shows a phone number and a website, not the e-mail address you need for outreach. The address usually sits on the business's own website, on a contact or imprint page. This guide shows how to run both steps in one job: search Google Maps for a business type in a city, then read each website for e-mail addresses — and export the result as CSV, Excel or JSON. It needs no Google account, no API key and no browser extension. Pricing is {{price}}, and the cost section below explains how places without an e-mail are handled.
@@ -47,7 +47,7 @@ Already have a list of Google Maps links? Put them in **Google Maps links**. A s
 A single search stops at about 120 places. You have three ways to cover more ground:
 
 - **Several locations.** Fill **Locations** with postal codes or districts (`["78701", "78704", "78745"]`). Every search term runs in every location, and each place is returned once.
-- **Split the map area.** Turn on **Split the map area** and set **Max places per query** (up to 1,000). The area of each search is divided into smaller cells, up to three levels deep, and duplicates are removed. Searches take longer, but you pay only for places returned.
+- **Split the map area.** Turn on **Split the map area** and set **Max places per query** (up to 1,000). Smaller search cells can improve coverage. Duplicates are removed before results are billed.
 - **One run per city.** For a national list, one run per city is easier to check and to schedule.
 
 ```json
@@ -101,7 +101,7 @@ Use **Locations** with postal codes, one search term and `maxPlacesPerSearch` se
 
 {{pricing}}
 
-Two events are charged, as the Actor's listing describes: one for each place returned (table above), and one for each returned place where an e-mail was found: **$0.003 on the free plan** ($0.0024 Starter, $0.0021 Scale, $0.0018 Business and above). On the free plan a place with an e-mail therefore costs $0.005 and a place without one $0.002. With **Only places with an e-mail** on, a place without an e-mail is not returned and not charged. Places removed by the category, review or rating filters are not charged either. Set **Maximum cost per run** to cap a run; the Actor stops once the next place would exceed the cap.
+Each returned place incurs the place fee. A place with at least one email address also incurs one **E-mail found** fee, even when the website lists several addresses. Add both rates for your plan and account for Actor Start separately. With **Only places with an e-mail** enabled, places without an address add neither result fee. Set **Maximum cost per run** before starting.
 
 In the Actor's own test on 2026-10-09 ("dentist" in "Austin, TX"), an e-mail was found on 12 of 19 unique websites (63 %). A site that offers only a contact form will usually have no address to read.
 

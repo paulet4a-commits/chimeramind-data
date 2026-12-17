@@ -2802,7 +2802,7 @@
   "prefill": {
    "from": "JFK",
    "to": "LHR; CDG",
-   "departureDates": "2026-11-12"
+   "departureDates": "+30 days"
   }
  },
  "google-hotels-scraper": {
@@ -2832,8 +2832,8 @@
   },
   "prefill": {
    "locations": "Paris; London",
-   "checkIn": "2026-11-12",
-   "checkOut": "2026-11-15"
+   "checkIn": "+30 days",
+   "checkOut": "+33 days"
   }
  },
  "2gis-places-scraper": {

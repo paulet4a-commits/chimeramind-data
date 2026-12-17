@@ -33,9 +33,28 @@ export function createApi(token, request = fetch, sleep = pause) {
     };
 }
 
+const primaryEvent = ev => Object.values(ev).find(x => x.isPrimaryEvent) ?? Object.values(ev).find(x => x.eventTieredPricingUsd || (x.eventPriceUsd && !x.isOneTimeEvent));
+
+// Extract paid events from the same snapshot as the primary price.
+// A flat event rate applies to every plan. Never fill gaps in a tiered tariff.
+export function extraRates(d, now = Date.now()) {
+    const events = (d.pricingInfos ?? []).filter(p => !p.startedAt || Date.parse(p.startedAt) <= now).at(-1)?.pricingPerEvent?.actorChargeEvents ?? {};
+    const primary = primaryEvent(events);
+    return Object.entries(events).filter(([, event]) => event !== primary).map(([id, event]) => {
+        const label = id === 'apify-actor-start' ? 'Actor Start' : event.eventTitle || id;
+        const rates = event.eventTieredPricingUsd
+            ? Object.fromEntries(Object.entries(event.eventTieredPricingUsd).map(([k, v]) => [k, v.tieredEventPriceUsd]))
+            : { flat: event.eventPriceUsd };
+        if (!Object.keys(rates).length || Object.values(rates).some(n => !Number.isFinite(n) || n < 0)) {
+            throw new Error('Invalid event price for ' + id);
+        }
+        return { id, label, rates };
+    });
+}
+
 export function primaryPrice(d, now = Date.now()) {
     const ev = (d.pricingInfos ?? []).filter(p => !p.startedAt || Date.parse(p.startedAt) <= now).at(-1)?.pricingPerEvent?.actorChargeEvents ?? {};
-    const e = Object.values(ev).find(x => x.isPrimaryEvent) ?? Object.values(ev).find(x => x.eventTieredPricingUsd || (x.eventPriceUsd && !x.isOneTimeEvent));
+    const e = primaryEvent(ev);
     if (!e) return null;
     const tiers = e.eventTieredPricingUsd ? Object.fromEntries(Object.entries(e.eventTieredPricingUsd).map(([k, v]) => [k, v.tieredEventPriceUsd])) : { FREE: e.eventPriceUsd };
     return { unit: e.eventTitle ?? 'result', usd: tiers.FREE, tiers };

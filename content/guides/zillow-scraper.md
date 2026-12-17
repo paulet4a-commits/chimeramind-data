@@ -5,7 +5,7 @@ short: Zillow Scraper
 kicker: Real estate data
 actor: zillow-scraper
 description: Collect Zillow search results for any city, ZIP code, neighborhood or filtered search URL — price, address, coordinates, beds, baths, square feet, Zestimate, rent Zestimate, tax-assessed value, broker, photos and sale date — as JSON, CSV or Excel.
-updated: 2026-10-03
+updated: 2026-12-17
 ---
 
 Zillow is where most US home searches start, and its search results already hold what an investor or analyst needs for a first pass: price, size, Zestimate, rent estimate, tax-assessed value and, for sold homes, the sale date and price. What Zillow doesn't offer is an export button. This guide shows how to turn any Zillow search into **one row per home**, for {{price}}.
@@ -61,7 +61,7 @@ Zillow shows at most 20 pages — about 820 homes — per search. For a large ci
 
 {{pricing}}
 
-The residential proxy Zillow requires from cloud servers is included in the price. Searches that fail or find nothing are listed in the `ERRORS` record and cost nothing.
+The residential proxy Zillow requires from cloud servers is included in the price. Searches that fail or find nothing are listed in the `ERRORS` record and add no result fee. The Actor Start charge can still apply.
 
 ## How it compares
 

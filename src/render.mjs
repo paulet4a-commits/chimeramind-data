@@ -18,8 +18,8 @@ export function parseFrontmatter(src) {
 
 export const money = (usd) => {
     if (usd == null) return '—';
-    const v = Math.round(usd * 100000) / 100;
-    return `$${Number.isInteger(v) ? v : v.toFixed(2)}`;
+    const v = Number((usd * 1000).toFixed(9));
+    return `$${Number.isInteger(v) ? v : v.toLocaleString('en-US', {useGrouping: false, minimumFractionDigits: 2, maximumFractionDigits: 9})}`;
 };
 
 const TIER_NAMES = { FREE: 'Free plan', BRONZE: 'Starter', SILVER: 'Scale', GOLD: 'Business', PLATINUM: 'Enterprise', DIAMOND: 'Enterprise+' };
@@ -27,12 +27,22 @@ const TIER_NAMES = { FREE: 'Free plan', BRONZE: 'Starter', SILVER: 'Scale', GOLD
 export function pricingTable(actor) {
     const p = actor?.price;
     if (!p) return '';
+    const extras = actor.extraRates ?? [];
+    const headers = extras.map(event => `<th>Per ${esc(event.label)} event</th>`).join('');
     const rows = Object.entries(p.tiers)
         .filter(([key]) => !actor.publishedTiers || actor.publishedTiers.includes(key))
-        .map(([k, v]) => `<tr><td>${esc(TIER_NAMES[k] ?? k)}</td><td class="num">$${v}</td><td class="num">${money(v)}</td></tr>`)
-        .join('');
-    return `<div class="table-wrap"><table class="pricing"><thead><tr><th>Apify plan</th><th>Per ${esc(p.unit)}</th><th>Per 1,000</th></tr></thead><tbody>${rows}</tbody></table></div>
-<p class="fine">Primary event rates from a catalog snapshot; this is not the total price of a run. Additional charge events and Actor Start fees may apply; start fees can scale with memory. Check the Actor's Pricing tab on Apify for all events, conditions and current plan-specific rates, and set a maximum run budget before starting.</p>`;
+        .map(([k, v]) => {
+            const fees = extras.map(({rates}) => {
+                const rate = rates.flat ?? rates[k];
+                return `<td class="num">${rate == null ? '—' : '$' + rate}</td>`;
+            }).join('');
+            return `<tr><td>${esc(TIER_NAMES[k] ?? k)}</td><td class="num">$${v}</td><td class="num">${money(v)}</td>${fees}</tr>`;
+        }).join('');
+    const note = extras.some(e => e.id === 'apify-actor-start')
+        ? 'Actor Start charges can apply even when a run returns no results. The number of start events depends on memory, with a minimum of one.'
+        : 'Additional charge events and Actor Start fees may apply.';
+    return `<div class="table-wrap"><table class="pricing"><thead><tr><th>Apify plan</th><th>Per ${esc(p.unit)}</th><th>Per 1,000</th>${headers}</tr></thead><tbody>${rows}</tbody></table></div>
+<p class="fine">The per-1,000 column covers the primary event only. ${note} Check the Actor’s Pricing tab for current terms and set a maximum run budget before starting.</p>`;
 }
 
 export function sampleBlock(sample, now = Date.now()) {

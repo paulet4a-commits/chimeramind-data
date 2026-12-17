@@ -4,11 +4,11 @@ h1: Google Flights Scraper: scrape flight prices for any route and date
 short: Google Flights Scraper
 kicker: Travel & flight prices
 actor: google-flights-scraper
-description: Google Flights scraper API for flight prices by route and date, with airlines, flight numbers, times, stops, layovers and CO2. $2 per 1,000 flights, no login.
-updated: 2026-11-07
+description: Compare flight prices, airlines, stops and layovers by route and date. Check output fields, search limits and Apify fees before your first run.
+updated: 2026-12-17
 ---
 
-A flight price scraper turns Google Flights search results into rows you can sort, filter and track. The Google Flights website is built around one search at a time. If you need the same route checked across many dates, or a record of prices over time, you need to scrape Google Flights in bulk. **Google Flights Scraper** does that. Give it origins, destinations and dates, and it returns every flight Google shows for each search, one row per flight, for $2 per 1,000 flights.
+Use **Google Flights Scraper** to compare several departure dates or track fares over time. It returns one row per flight it can retrieve. Check the run summary for routes with missing results before comparing prices.
 
 It works as a Google Flights scraper API: call it from code, or run it by hand in Apify. Use it for fare tracking, travel market research, comparing airlines on a route, or feeding a travel tool. No login and no browser are needed.
 
@@ -30,7 +30,7 @@ Most fields are nullable in the schema, so a field can be empty when Google does
 ## Step-by-step
 
 1. Enter **From** and **To** as airport codes or city names. Separate several with `;`. Every origin is searched to every destination.
-2. Enter **Departure dates** as `YYYY-MM-DD`, separated by `;`. If you leave this empty, the Actor searches dates 30 days from today.
+2. Enter **Departure dates** as `YYYY-MM-DD` or relative dates such as `+30 days; +37 days`. Relative dates move with each run. For a fixed trip, enter future calendar dates.
 3. For a round trip, set a **Return date**, or a **Trip length (days)** from 1 to 60.
 4. Optional: pick the cabin (economy, premium economy, business or first), set adults from 1 to 9, turn on **Nonstop only**, or change the currency (any ISO code, default USD).
 5. Set **Max flights per search** from 1 to 100 (default 30) and run. Download the flights as JSON, CSV, Excel or HTML, or read them through the API.
@@ -43,7 +43,7 @@ This input stays bounded: 2 dates on 1 route make 2 searches, with at most 20 fl
 {
     "from": "JFK",
     "to": "LHR",
-    "departureDates": "2026-11-12; 2026-11-19",
+    "departureDates": "+30 days; +37 days",
     "cabinClass": "economy",
     "adults": 1,
     "nonstopOnly": true,
@@ -73,7 +73,7 @@ Run the Actor on a daily schedule, read the dataset through the API, and compare
 
 {{pricing}}
 
-You pay per result: $0.002 per flight, which is $2 per 1,000 flights, with volume discounts on paid Apify plans. Searches that fail or find no flights are listed in the `ERRORS` record and cost nothing. Set **Maximum cost per run** to cap spending. The example input above costs at most 40 flights, or $0.08.
+On the Free plan, the flight rate is **{{price}}**. The example limits output to 40 flights. A failed or empty search adds no flight fee, but the run can still incur an Actor Start charge. Check `OUTPUT` and `ERRORS` for incomplete routes. Set **Maximum cost per run** before starting.
 
 ## How it compares
 

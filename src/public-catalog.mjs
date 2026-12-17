@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { primaryPrice } from './apify.mjs';
+import { primaryPrice, extraRates } from './apify.mjs';
 
 // The public Store lists active Actors only. Keep the reviewed retirement explicit.
 export async function publicCatalog(baseline, read) {
@@ -21,7 +21,8 @@ export async function publicCatalog(baseline, read) {
         assert.ok(Number.isInteger(a.stats?.totalUsers30Days) && Number.isInteger(a.stats.totalRuns), 'Missing usage for ' + a.name);
         out[a.name] = {...b, title:a.title, description:a.description?.trim() || b.description,
             icon:a.pictureUrl ?? null, users30:a.stats.totalUsers30Days, runs:a.stats.totalRuns,
-            categories:a.categories, publishedTiers:Object.keys(p.tiers)};
+            categories:a.categories, extraRates:extraRates({pricingInfos:[a.currentPricingInfo]}), publishedTiers:Object.keys(p.tiers)};
+        if (!out[a.name].extraRates.length) delete out[a.name].extraRates;
     }
     for (const name of Object.keys(baseline)) {
         if (Object.hasOwn(out,name)) continue;

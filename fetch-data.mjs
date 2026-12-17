@@ -3,7 +3,7 @@ import { publicCatalog, readPublic } from './src/public-catalog.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { getApifyToken } from './src/credentials.mjs';
-import { createApi, primaryPrice } from './src/apify.mjs';
+import { createApi, primaryPrice, extraRates } from './src/apify.mjs';
 import { validateActors, hash } from './src/quality.mjs';
 
 const storeOnly = process.argv.length === 3 && process.argv[2] === '--public-catalog';
@@ -33,7 +33,8 @@ for (const a of listing.items) {
     // and input schema remain available. Keep only the existing reviewed text;
     // unknown Actors, changed prices and missing catalog entries still fail.
     const description = typeof d.description === 'string' && d.description.trim() ? d.description : baseline[d.name].description;
-    out[d.name] = { ...baseline[d.name], name: d.name, title: d.title, description, url: baseline[d.name].url, icon: d.pictureUrl ?? null, users30: d.stats?.totalUsers30Days ?? 0, runs: d.stats?.totalRuns ?? 0, categories: d.categories ?? [], price: primaryPrice(d), prefill: baseline[d.name].prefill };
+    out[d.name] = { ...baseline[d.name], name: d.name, title: d.title, description, url: baseline[d.name].url, icon: d.pictureUrl ?? null, users30: d.stats?.totalUsers30Days ?? 0, runs: d.stats?.totalRuns ?? 0, categories: d.categories ?? [], price: primaryPrice(d), extraRates: extraRates(d), prefill: baseline[d.name].prefill };
+    if (!out[d.name].extraRates.length) delete out[d.name].extraRates;
     if (!wanted.has(d.name)) continue;
     const runs = (await api(`acts/${d.id}/runs?desc=1&limit=20&status=SUCCEEDED`)).data?.items;
     if (!Array.isArray(runs)) throw new Error(`Invalid run listing: ${d.name}`);
