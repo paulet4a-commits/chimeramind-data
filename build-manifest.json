@@ -1,1091 +1,1091 @@
 {
-  "builtAt": "2026-12-16T17:40:55.271Z",
-  "sourceCommit": "4cb5f3be104a41f4b07655258be013fdccc28ee5",
+  "builtAt": "2026-12-17T04:17:00.415Z",
+  "sourceCommit": "807eac6f0a615ae4bee38dc127b893aada0efd68",
   "pages": [
     {
       "file": "guides/bulk-core-web-vitals-check/index.html",
       "url": "https://data.chimeramind.com/guides/bulk-core-web-vitals-check/",
-      "sha256": "dae96cdede12456043fe4c4f4a939310fd426082ef233575548a741f0218987f"
+      "sha256": "2560b6ec80d6cc3521e2a4ebeeb48d858b186467553e437e361727f8d478d57d"
     },
     {
       "file": "guides/bulk-email-validator/index.html",
       "url": "https://data.chimeramind.com/guides/bulk-email-validator/",
-      "sha256": "cfc20d1bcecddf6fb1ba755a04f26f666b2797e3609a3d6d67ea7ec473629535"
+      "sha256": "ff106c762bee8b1dc4a71a45b69ce4b9af4069de2dddbac045048625921997f9"
     },
     {
       "file": "guides/company-data-from-domain/index.html",
       "url": "https://data.chimeramind.com/guides/company-data-from-domain/",
-      "sha256": "b8fad953b4b8557104e11d89131cd98723c486d25739fa85c05b009408987185"
+      "sha256": "2c41f80f43fbeae3f0bb28717b16ccbb4093fb91904946dc755485b6bd72d5b6"
     },
     {
       "file": "guides/css-selector-extractor/index.html",
       "url": "https://data.chimeramind.com/guides/css-selector-extractor/",
-      "sha256": "d52bffc72e79bd13e65fd80c87cd9be01fda97e4390262f2924538da79e28fa6"
+      "sha256": "fc820effebdd55532664974e42463a5fd7d7d374326117bc45b47dfbc672f598"
     },
     {
       "file": "guides/domain-security-audit/index.html",
       "url": "https://data.chimeramind.com/guides/domain-security-audit/",
-      "sha256": "8f48de9454682491bf9f85a2d0bbf2174d477fbdab4f6b5f712327d57406ced5"
+      "sha256": "425cd7dce9c53570eff8d6d91693e246a77e089a6589b4eca805bdc26758526a"
     },
     {
       "file": "guides/email-extractor-from-websites/index.html",
       "url": "https://data.chimeramind.com/guides/email-extractor-from-websites/",
-      "sha256": "3c63e265a4922da49708fd2b94518b6db32661025d12f8126bc9382c5c805c12"
+      "sha256": "fd44b17e29bfd2d00d201cf6a53ecbf8389506df515274886088c1bb46657948"
     },
     {
       "file": "guides/google-flights-scraper/index.html",
       "url": "https://data.chimeramind.com/guides/google-flights-scraper/",
-      "sha256": "ef74f2633a1580e4d319c321a0cd272a766f35ab962a9ca36c63e74e20c6e814"
+      "sha256": "35f6dd41c863a6aa06529353dad7951c433aee3a1bbaa383143e1f987075ca6c"
     },
     {
       "file": "guides/google-maps-email-extractor/index.html",
       "url": "https://data.chimeramind.com/guides/google-maps-email-extractor/",
-      "sha256": "1003fef2df763ea068ebd0e90cca71d25258beed22d137fe0af7197f45da44ea"
+      "sha256": "14fd40ed94f55f6a36415e1f5660f4d41c539052a89a2ba9bc3710fb7664ad3f"
     },
     {
       "file": "guides/google-maps-scraper/index.html",
       "url": "https://data.chimeramind.com/guides/google-maps-scraper/",
-      "sha256": "b4c17c6bdcc6f9060bddad2e6093c4ed1c139ebd16b3bd9080101acf4ffcc1dd"
+      "sha256": "e1cb8fd39366042cb6e4b8917f5eb79d5b7444739ef32249abd1203f5b995339"
     },
     {
       "file": "guides/google-news-scraper-api/index.html",
       "url": "https://data.chimeramind.com/guides/google-news-scraper-api/",
-      "sha256": "268bdf27a2b791b12156a2965672d52be80da663b98481aadc59a7f2a7405e59"
+      "sha256": "f961909cbd8883d139248c2b9e2eaace3861fd696d3f0eb212227e14f2f2dfda"
     },
     {
       "file": "guides/google-search-results-api/index.html",
       "url": "https://data.chimeramind.com/guides/google-search-results-api/",
-      "sha256": "65aa06fb064e26c4869d541a6db2202e3a184af6de97876bec69f2a53dc1bc21"
+      "sha256": "1f1334754cb87919debf296e3807ff1dc9435c6d9f48378b9d1f49078ef79ad1"
     },
     {
       "file": "guides/google-trends-scraper/index.html",
       "url": "https://data.chimeramind.com/guides/google-trends-scraper/",
-      "sha256": "cbd0f7cc5bc00f8f6babb183a4d900eae586fab1f0848c1f66cbda74056801e2"
+      "sha256": "6f1c15911f0ca94a90784e28bb3d105b523e5fe1614662706954c8473a93b860"
     },
     {
       "file": "guides/greenhouse-lever-job-board-scraper/index.html",
       "url": "https://data.chimeramind.com/guides/greenhouse-lever-job-board-scraper/",
-      "sha256": "d0dd0226d76816f39952889998793b3cfc73a745d007da4e3ab688c015aa045f"
+      "sha256": "39d5154df07c615a11a3e7e62ac8c01d8911cea2bc6cbac092912625eb9e90d0"
     },
     {
       "file": "guides/lazada-price-tracker/index.html",
       "url": "https://data.chimeramind.com/guides/lazada-price-tracker/",
-      "sha256": "52c893ea5db25fd94f1ce5bc121749d111ff1b11da8eaa9461cb7eb59523a27f"
+      "sha256": "1dfe81dab1868dfe24f2e87e61d285a10263766300ac083f1588aa6f7bf7b01b"
     },
     {
       "file": "guides/linkedin-company-posts/index.html",
       "url": "https://data.chimeramind.com/guides/linkedin-company-posts/",
-      "sha256": "5f23ed5ceb72d37c8c3fc2fd76f58fa4b889b4acecc9f00bffad0644ab9a5a3d"
+      "sha256": "f576b944456c4d101bbfbebcb131ca36083a341178494ef81dfc0c6c3cbee2cf"
     },
     {
       "file": "guides/linkedin-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/guides/linkedin-jobs-scraper/",
-      "sha256": "becf66447a5beb1a193fdd9dc36e87e5e78b24a9766096ec8263269bc78c6f12"
+      "sha256": "6f1ebe4b2ea3076c8700bb1e9c27ff69d874101e5c71ee74daef7be4d691dace"
     },
     {
       "file": "guides/llms-txt-generator/index.html",
       "url": "https://data.chimeramind.com/guides/llms-txt-generator/",
-      "sha256": "a358a5a7dbd3130a77cb388afc874f3483accf0f79cac0d9c30257d73cfb427c"
+      "sha256": "9e5148ee29d03162075c89fcb2698cc4c15b4a0bc7112959acc64dada8610939"
     },
     {
       "file": "guides/on-page-seo-audit/index.html",
       "url": "https://data.chimeramind.com/guides/on-page-seo-audit/",
-      "sha256": "ebbe0ecb2bc7a0d54f34ebf4b01f4654816e52649b08f19fa32fd4505ccb46bf"
+      "sha256": "611b360b108739817d84b658285ff9a31ae427a452b2f29138a30ae3a8bc07bc"
     },
     {
       "file": "guides/pr-newswire-api-press-release-monitor/index.html",
       "url": "https://data.chimeramind.com/guides/pr-newswire-api-press-release-monitor/",
-      "sha256": "b2166dba8ea5e522cf77e90c8e52f69d1f68890912d423c7a01af68f21c47b55"
+      "sha256": "133e5d2017f47a7bd659eb392f69a97e1e18edc9e4659d01d67d5df17152a7fc"
     },
     {
       "file": "guides/shopify-product-catalog/index.html",
       "url": "https://data.chimeramind.com/guides/shopify-product-catalog/",
-      "sha256": "4f61fd1ff66fb8e28562ae0968354d65de0bc41c2659a003dbe11b640a33f79a"
+      "sha256": "a21c67ff11a78c49d9badc78948dbf2725b4656ba35e810075e3482f79d889a3"
     },
     {
       "file": "guides/stock-crypto-fx-quotes-api/index.html",
       "url": "https://data.chimeramind.com/guides/stock-crypto-fx-quotes-api/",
-      "sha256": "68c73feaea2fc96536935300c1f0e07c4392f47d412a36c031baae70dc63664b"
+      "sha256": "dc784cd80e8bedfb4c1adabd6e38ea196d275608c16330dc942210b262724fe4"
     },
     {
       "file": "guides/taiwan-591-rentals/index.html",
       "url": "https://data.chimeramind.com/guides/taiwan-591-rentals/",
-      "sha256": "95c5f8929813ebe6aadb3b27734c8e26382e5681157f6b49984aaa60332acd00"
+      "sha256": "fb041bf7dd9a9a99edc789867911ef7b0b61173b6dc1b1ddce9cd6bc8ff8de32"
     },
     {
       "file": "guides/tiktok-profile-scraper/index.html",
       "url": "https://data.chimeramind.com/guides/tiktok-profile-scraper/",
-      "sha256": "fe659484fedffb5de01be13d00764f43be978123e70649949cafef4c0933f3ba"
+      "sha256": "4571416a9e64c3e57c1a89006c3218bf467df3ef99275e695edf2ce5a988dc34"
     },
     {
       "file": "guides/trendyol-scraper-api/index.html",
       "url": "https://data.chimeramind.com/guides/trendyol-scraper-api/",
-      "sha256": "761598ddd1b9e52e717f8905f893301d3e634bc396fefadd40c06e5fda880ae8"
+      "sha256": "83d6613ce229793ce383d61de1b975d7a95667176de6f6b1d7df76b4ae1adcee"
     },
     {
       "file": "guides/website-tech-stack-lookup/index.html",
       "url": "https://data.chimeramind.com/guides/website-tech-stack-lookup/",
-      "sha256": "e3efadbc8bed91e4b972e06dc20f3a3d8673b0f2b1ee209a329bbbd04936a403"
+      "sha256": "dffba411216c75b2bc43e1ec1d21646a81bc64d8d37416411817dbe3fde0aca0"
     },
     {
       "file": "guides/website-to-markdown/index.html",
       "url": "https://data.chimeramind.com/guides/website-to-markdown/",
-      "sha256": "e69e04cacf108193a9fb81e9c2fb45830d7cc27ec0565f0959bb6af012e4c2c6"
+      "sha256": "5a5e9e25d5a028b6986e35811bb511a9949d85cc67d01847dec0c5e6fa4ac09e"
     },
     {
       "file": "guides/youtube-channel-inventory/index.html",
       "url": "https://data.chimeramind.com/guides/youtube-channel-inventory/",
-      "sha256": "6dfc2d044490ce377eecbda6b2d2b99e4e39891144efcbacf68e44a1c97881df"
+      "sha256": "5a8b7ac90f307869b4e685b7a2f324f2933130e36100ed90afdc8299ee03827f"
     },
     {
       "file": "guides/youtube-shorts-scraper/index.html",
       "url": "https://data.chimeramind.com/guides/youtube-shorts-scraper/",
-      "sha256": "f7f0ca3b98804bd9271939a3988adc36596f2c88ca5757e617b456eca6bdaa87"
+      "sha256": "a8b80e92fc013d02442d1150321922df460203cfa324cd1cdb85aa8a4e771653"
     },
     {
       "file": "guides/youtube-transcript-api/index.html",
       "url": "https://data.chimeramind.com/guides/youtube-transcript-api/",
-      "sha256": "071cfc8b8c39f373d346509cef89d62ff52e8a403d8dd2579de4ff9648c1e620"
+      "sha256": "6beb5a6c76a4b6ddeb8b16deb1ecb3b39befdb3f8fc6b7ebf29086001b995e33"
     },
     {
       "file": "guides/youtube-video-details/index.html",
       "url": "https://data.chimeramind.com/guides/youtube-video-details/",
-      "sha256": "abc2fb7c145e5ada2c095701d86a3d375ae94ef5778707a9aa50de9d083b073a"
+      "sha256": "6cd7988fc21fea9188b99f5f28b340ead0e448800bb7623750737c742bb67201"
     },
     {
       "file": "guides/zillow-scraper/index.html",
       "url": "https://data.chimeramind.com/guides/zillow-scraper/",
-      "sha256": "e0daa9a71eb1433c78c77582e76ec22b1724f711f8a44dbfe0f43c21d80722ca"
+      "sha256": "668601763558714df8823c44fb9ba98a3c80fa855b22c5929a4a06f53ba6c78d"
     },
     {
       "file": "index.html",
       "url": "https://data.chimeramind.com/",
-      "sha256": "d15946be8c0cf8e06dd305d2adb8de42565409d458e9d5fc06425ab3a554d663"
+      "sha256": "5502711d7a1642ca132e4a6e86c11a61e92a5799e84d7aa3105b13f0f2eb0549"
     },
     {
       "file": "start/linkedin-company-posts/index.html",
       "url": "https://data.chimeramind.com/start/linkedin-company-posts/",
-      "sha256": "93f7d0c9c81773cb33a58290d5141dfd30cb4d1468881a2d358131ab98099aeb"
+      "sha256": "15799026fa03dabfc1b1a6abbc6a5fe1fb5d474a4da0179cc8e2c45c23575e23"
     },
     {
       "file": "start/website-to-markdown/index.html",
       "url": "https://data.chimeramind.com/start/website-to-markdown/",
-      "sha256": "90025d3403cf6a6a527e8f393a3d423c5418196c04d6ccfa4ef2423c8db08780"
+      "sha256": "ba5ab86a5712a0207f600a450383e31c13bc9d418bf74a7c56d6ffa92b61af57"
     },
     {
       "file": "start/lazada-price-tracker/index.html",
       "url": "https://data.chimeramind.com/start/lazada-price-tracker/",
-      "sha256": "245c39edf29165b0ee25d13a787643b94d565c6ace7f32a2f06a1a89f35fd734"
+      "sha256": "0bddf28b83b62c35dd93475b3bebbe58c4a2cbf8321399ef4946e6fa148f3c9e"
     },
     {
       "file": "start/taiwan-591-rentals/index.html",
       "url": "https://data.chimeramind.com/start/taiwan-591-rentals/",
-      "sha256": "e422ae5920a41e0720cb2b4fd37103b34dce6559a21c7db3cea924f5762a64cc"
+      "sha256": "89b117528a1d8cab08c9f22e11f0f09f61512b430006c8ef0c548bbfaf01dd8e"
     },
     {
       "file": "start/website-fields/index.html",
       "url": "https://data.chimeramind.com/start/website-fields/",
-      "sha256": "dc632ee55fa0c4babf1964263e6174a6a57a78197b3cd2902325c30c3bcbbf02"
+      "sha256": "85496a1bb39b3e553d9ea0f73312b59d4db57c2acf925ee857e05babfbbae67d"
     },
     {
       "file": "start/youtube-channel-inventory/index.html",
       "url": "https://data.chimeramind.com/start/youtube-channel-inventory/",
-      "sha256": "5c70393efe63f08f0b7bb92eea7fd1301397800d9818e2a095b159b41ab23903"
+      "sha256": "9f047a1916bc5b31795a94ebbc8ce7a22d221373c495f6f944adc3b6029d8707"
     },
     {
       "file": "start/youtube-upload-monitor/index.html",
       "url": "https://data.chimeramind.com/start/youtube-upload-monitor/",
-      "sha256": "4f3c9758ae96b25384b106b6d71097c4826179eaabc891606769f6ac1785b0cd"
+      "sha256": "91dfc3b5af568e4e37b29d84fbfa89a34733e1bd42501e45a87ee28ea0660ae8"
     },
     {
       "file": "guides/index.html",
       "url": "https://data.chimeramind.com/guides/",
-      "sha256": "78213c1badd9eb0c726a372aea24a75550698cf800881662389b3622bcca5b64"
+      "sha256": "c273ed7950dfc15f69873012f9770a2b9e5f306b2772402ecb25cc2948481939"
     },
     {
       "file": "tools/index.html",
       "url": "https://data.chimeramind.com/tools/",
-      "sha256": "f1c0e2d9e411be8480b1748281c888e5cbb09eacdfca69b3bd534c37ba53a3b6"
+      "sha256": "8388ad5015dbfc6dc1612a60692535075e57d6ed90c9ff5533fe0308d0e16f8e"
     },
     {
       "file": "tools/youtube-channel-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/youtube-channel-scraper/",
-      "sha256": "ffe2983a72b13c92521d6d5dcd8307fc4cda23de0100d48a0c842203f63543f3"
+      "sha256": "ecfd41a665b7ada62a22c1ff7149b04cceb1e371406a7ff2072cf0e6c273da65"
     },
     {
       "file": "tools/bulk-image-downloader/index.html",
       "url": "https://data.chimeramind.com/tools/bulk-image-downloader/",
-      "sha256": "0fcc08b4c57e4eab4e873b5037530662cac194c5db3d914c7f97d27fbbbc43a7"
+      "sha256": "689e6bc35b0ac92d3757762148673153031c54e0a2790332ae05791e5cfb5a18"
     },
     {
       "file": "tools/stocktwits-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/stocktwits-scraper/",
-      "sha256": "273f55b87b34713e5e2521cda41a9e8a2b98f67cec092e3856f555c7fa178caa"
+      "sha256": "b2d860c6fffed9caebd6b55a0241ab5e633a2625b2cdb6042041237d2618577c"
     },
     {
       "file": "tools/x-tweet-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/x-tweet-scraper/",
-      "sha256": "e55e7ac02dc32ebedaf26312fded8f20a2c62caff657fa9cff5a4cdaeab4ab1b"
+      "sha256": "71e1872a469b0bbdbf23d4b156ff39e77dc08d5a4fb4dfb7a96625cebb1037a0"
     },
     {
       "file": "tools/google-search-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/google-search-scraper/",
-      "sha256": "f044911ce666d79aa07699c8c0f28ccc7188b410172f4932788191acb86b2e98"
+      "sha256": "97c5ed4c7ed2f40d63f238bcb2d0cf0d56fc6b8e679783e7a89b467bdd5de48c"
     },
     {
       "file": "tools/website-to-markdown/index.html",
       "url": "https://data.chimeramind.com/tools/website-to-markdown/",
-      "sha256": "7195c95548e8f596f67f5dc3c2fa7c3bc6605d25ecc9ceb97392874fedcae61f"
+      "sha256": "0913ce6d8a37e66ca04817d2d1ea94408039e2a3628553d7eb6fcb9531c1f30e"
     },
     {
       "file": "tools/css-selector-extractor/index.html",
       "url": "https://data.chimeramind.com/tools/css-selector-extractor/",
-      "sha256": "bb8e94dfff550ee64a896cf9bc897899f3b032c03805fc13998209ba5a017d0f"
+      "sha256": "a19afb73b3d9c43b641059676ca874e2872e2096f57675533755843c96100798"
     },
     {
       "file": "tools/shopify-products-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/shopify-products-scraper/",
-      "sha256": "a6133efbdad37794f27705cc2e48b3c5da4d7c1676befd7de03fe5bf7a4a4000"
+      "sha256": "705598f3e29f1d0480d83342a6d11beff28ece124f5a5f295f63141a07e7aab2"
     },
     {
       "file": "tools/tiktok-profile-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/tiktok-profile-scraper/",
-      "sha256": "8a2bb47de972dd1f0fbba973d238f3ddf58e02804887c9086f8e9fc44fcba958"
-    },
-    {
-      "file": "tools/press-release-monitor/index.html",
-      "url": "https://data.chimeramind.com/tools/press-release-monitor/",
-      "sha256": "72f670304934cfca10ac5045b8ee839e72617ec25d83087e37c14bd633374281"
+      "sha256": "e56d602843e71067dd6b5a49cfdfc71c80d49acd2de80f724b7088e9fdd1c5e1"
     },
     {
       "file": "tools/google-news-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/google-news-scraper/",
-      "sha256": "00e2f916dc9b3a0f46f57791e886355ebe56e792aee8002861c6fd747bc61a22"
+      "sha256": "94f915a3f67a464e99c0ad05968c910bb78532dbf146fe93e63f03ec5ba6bc7f"
+    },
+    {
+      "file": "tools/press-release-monitor/index.html",
+      "url": "https://data.chimeramind.com/tools/press-release-monitor/",
+      "sha256": "d0ffe837b26f02f916c9195ff4fdccc387a08164c5905d67405d87677877d440"
     },
     {
       "file": "tools/youtube-video-details/index.html",
       "url": "https://data.chimeramind.com/tools/youtube-video-details/",
-      "sha256": "027a2fda1700784debb27eb74f3aa6db2d6eab2e9a7c2e6bc70291f492c3b303"
+      "sha256": "76f0dc5d7740f8e0bcf9f65f3145b12abb95990140c6ce3d9182ba38d838089e"
     },
     {
       "file": "tools/aliexpress-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/aliexpress-scraper/",
-      "sha256": "772d7caf77e23a564f0f4b68e197043516673f5a8553f540a650ce88f4beedd0"
+      "sha256": "c7e2ef3af5ac87e93bd2d8fe478925709958ab5b3069c0d46348d32219d94c7f"
     },
     {
       "file": "tools/domain-security-audit/index.html",
       "url": "https://data.chimeramind.com/tools/domain-security-audit/",
-      "sha256": "5c623161172c07162b924ea10b2a4e3d0eba08f98674c9aeb3608b1dd9a02bf6"
+      "sha256": "8e053b5a1419f6f56d0b20d4ee5f0c521166b87af216f19ed7505cfd80012822"
     },
     {
       "file": "tools/youtube-shorts-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/youtube-shorts-scraper/",
-      "sha256": "e57f27f98bc6390863f1a0d2e3504fda3d68d3dd16a9f24a3c3f250699c244f6"
+      "sha256": "ba1c8c2961e3bf8189459b07d6e5b4123e1a7608d54277ec627b1f8f25a8d582"
     },
     {
       "file": "tools/overpass-poi-extractor/index.html",
       "url": "https://data.chimeramind.com/tools/overpass-poi-extractor/",
-      "sha256": "d43b9e046ad60f02e7cbf9fc32f2c74e4344a11ed0eddad68692844e6cd83356"
-    },
-    {
-      "file": "tools/subdomain-finder/index.html",
-      "url": "https://data.chimeramind.com/tools/subdomain-finder/",
-      "sha256": "693ac19b87da65a5401b6bb9e3221d6b03bf9cbfad2f1bc46699baa71653781b"
-    },
-    {
-      "file": "tools/lazada-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/lazada-scraper/",
-      "sha256": "2961e7ca7de7f29763d3a95df35236377069c1122b5968456bee5f5bedbd4c89"
+      "sha256": "dc01d6d8059ea4cc024480e6b369e1726611d8a22f8f18a19bbae021aa5fb165"
     },
     {
       "file": "tools/yandex-maps-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/yandex-maps-scraper/",
-      "sha256": "e4159f4bf24729ce39ca777569ba1f475e26ffe59dcce130c842ce51ef2bd1b4"
+      "sha256": "1cbd913d738971a53301cc20c13d81f88c32c36c2eaeb9edf2c779afae6d7bef"
+    },
+    {
+      "file": "tools/lazada-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/lazada-scraper/",
+      "sha256": "bd6bf5cdd77dc9860ad7a8536c5f4da65ab9ecb93b51df55d3e3007723148c06"
+    },
+    {
+      "file": "tools/subdomain-finder/index.html",
+      "url": "https://data.chimeramind.com/tools/subdomain-finder/",
+      "sha256": "5df42d27f3ad28ddda1d102aab40ba38c604c0e3b6c80b16d684c9fd29c545f0"
     },
     {
       "file": "tools/domain-whois-rdap/index.html",
       "url": "https://data.chimeramind.com/tools/domain-whois-rdap/",
-      "sha256": "af6a1eb9bfe742706a2469083733858964a5939d457f3df394ee294d4f54595d"
+      "sha256": "2260e22048f086fe8d2eb59c033dff9608b388fefed8c0f8f19ff9d81f67c603"
     },
     {
       "file": "tools/linkedin-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/linkedin-jobs-scraper/",
-      "sha256": "e33a83e6b84c58a0fa28ec1c81124b3618426cb1ffca2d874785197e64bf2ae0"
-    },
-    {
-      "file": "tools/amazon-product-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/amazon-product-scraper/",
-      "sha256": "6d23f17d6d7e61c0876f939f90ecc545a3ded15533ddc448781f358074e8bc25"
-    },
-    {
-      "file": "tools/youtube-channel-videos/index.html",
-      "url": "https://data.chimeramind.com/tools/youtube-channel-videos/",
-      "sha256": "ae9eaa94f640f5bf2bdc81db1a466876673391405b6deb1dd0116df35a788c87"
+      "sha256": "2d60609279580a66c4d2d24bf2612e7dbe11808a40ec5593cb81331bf4618370"
     },
     {
       "file": "tools/2gis-places-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/2gis-places-scraper/",
-      "sha256": "80dcf4970b5ee713ec399374f139817743c1218538ace6bb21f082a81d5cf6c2"
+      "sha256": "375a3644dffc783d6dc07e1677de4214c40998d34c836c59bdc55b53cf823f34"
+    },
+    {
+      "file": "tools/youtube-channel-videos/index.html",
+      "url": "https://data.chimeramind.com/tools/youtube-channel-videos/",
+      "sha256": "75c632ca94e118dd4e0ff87593c3b3f60a33659df2d17be3862019e174a339df"
+    },
+    {
+      "file": "tools/amazon-product-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/amazon-product-scraper/",
+      "sha256": "5e28c5c1f45f92bf4b03fdd4346db8ad6405bf9c6d7fcdec6460b660f65cc2ae"
     },
     {
       "file": "tools/article-extractor/index.html",
       "url": "https://data.chimeramind.com/tools/article-extractor/",
-      "sha256": "309e89461a84eb5768a3ce00a0771bfbe9e198510ada7477de9e1f1fe5dbe0f4"
-    },
-    {
-      "file": "tools/tiktok-video-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/tiktok-video-scraper/",
-      "sha256": "6f768393553d8224da642d092b223e1828a9698e0893e45ebf56aa1c43b46a36"
-    },
-    {
-      "file": "tools/website-screenshot/index.html",
-      "url": "https://data.chimeramind.com/tools/website-screenshot/",
-      "sha256": "eca566cc25d8e0e68af71a768d52dd6c71957bca4860590a76cc3e769e84cebd"
+      "sha256": "52ee7d141c737e79d1c755eaa0b582bacd6ea386adf9ee526cddf2bf66144164"
     },
     {
       "file": "tools/booking-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/booking-scraper/",
-      "sha256": "5b974482afb8becb511aafdfaee5db5553eb1a2af07989579f81bf00b3826dff"
+      "sha256": "c4e9cb346443b666e3d7059a55e712dbec927b783278e7dde648cb911c2ced4a"
     },
     {
-      "file": "tools/google-play-reviews-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/google-play-reviews-scraper/",
-      "sha256": "e9938545b95e604630bcbc943f513094fb7cff3fa47a7ffe9d7f824aefe825f0"
-    },
-    {
-      "file": "tools/youtube-transcript-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/youtube-transcript-scraper/",
-      "sha256": "670ca62deeb1d4aab6a4f9880f861f7146d82cc39a1409564640e12fa499fcbd"
-    },
-    {
-      "file": "tools/taiwan-591-property-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/taiwan-591-property-scraper/",
-      "sha256": "98b1df8d6642823e59f26c4e865d3dbc209230fd8579bd0a84960734b5ac443f"
-    },
-    {
-      "file": "tools/indeed-jobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/indeed-jobs-scraper/",
-      "sha256": "dcec265cd990b85601596f94991508c6e43f96ff02c4178d59bf3843a8c192bd"
-    },
-    {
-      "file": "tools/contact-extractor/index.html",
-      "url": "https://data.chimeramind.com/tools/contact-extractor/",
-      "sha256": "b6f1abb47fd6eba4be57577f2d595fa445d1f3423fd7d422ad3c1f3aaf6ca852"
-    },
-    {
-      "file": "tools/dns-email-security-checker/index.html",
-      "url": "https://data.chimeramind.com/tools/dns-email-security-checker/",
-      "sha256": "14ae71cf7ff8c7a68d55eba6ecaf0c496b93869c62184bf6f0b6677476c1c7a1"
+      "file": "tools/tiktok-video-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/tiktok-video-scraper/",
+      "sha256": "c49db52eb622699954b35134c0dddf112d94bdee977d96c5d5bc1a87ac8c26f9"
     },
     {
       "file": "tools/zillow-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/zillow-scraper/",
-      "sha256": "6a01d3404a3d453bcd240301282a99d6fb49fd73529b57e7a51da810eea4eaef"
+      "sha256": "382a05ca28279d75386f7153a7a4d59b94f46ff49fba665eeee935bc89e37b4b"
+    },
+    {
+      "file": "tools/website-screenshot/index.html",
+      "url": "https://data.chimeramind.com/tools/website-screenshot/",
+      "sha256": "137eabe8d1c6a0eda5beb4d4a3dc969d3b446ef491a594caaefe7b2a4c88c257"
+    },
+    {
+      "file": "tools/google-play-reviews-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/google-play-reviews-scraper/",
+      "sha256": "b6a519cd0388116c81e9e0ff533bca55e70b783287632f248547bb5ac7c6dfb0"
+    },
+    {
+      "file": "tools/youtube-transcript-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/youtube-transcript-scraper/",
+      "sha256": "0ba8a77cfe76063d4c47b92d20d18ab1d909578e2b40075d9ed1470f2254499d"
+    },
+    {
+      "file": "tools/taiwan-591-property-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/taiwan-591-property-scraper/",
+      "sha256": "6432f39164bce9f8e01067b138be8f357c19a2a060830d9dfdf81365e7412890"
+    },
+    {
+      "file": "tools/indeed-jobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/indeed-jobs-scraper/",
+      "sha256": "c42bb95b87ced3e9b8e78d8f0af2bf4a5c6da35d7d3e161c0b2da8a7c0cc7bb6"
+    },
+    {
+      "file": "tools/contact-extractor/index.html",
+      "url": "https://data.chimeramind.com/tools/contact-extractor/",
+      "sha256": "fc62bd266d12840f454b9fe9414181fb16377f6104a415d6a6b28eba7a237d8c"
+    },
+    {
+      "file": "tools/dns-email-security-checker/index.html",
+      "url": "https://data.chimeramind.com/tools/dns-email-security-checker/",
+      "sha256": "4e3d1974ef6c64e4c92022b61f7b25e2f025678c77325f2924fa3eb8f05fe95e"
     },
     {
       "file": "tools/tech-stack-detector/index.html",
       "url": "https://data.chimeramind.com/tools/tech-stack-detector/",
-      "sha256": "54c3b472ae32f0391edb79f312dd1d358062d4239c2eaa7331756578774ad907"
+      "sha256": "db6b08e6785257c20a5f93742959be532644c4ca7151b2fa9283de2c467b16eb"
     },
     {
       "file": "tools/css-selector-extractor-js/index.html",
       "url": "https://data.chimeramind.com/tools/css-selector-extractor-js/",
-      "sha256": "8a3c25b0277b287ab920dce32bb955cfcdd53ebca74a7a9a799501987d6c6da6"
+      "sha256": "88d1fdf9004b80aaf6c287771603fd0fbd6e5b8857737fd50c44d0b0d5d1abe0"
     },
     {
       "file": "tools/trendyol-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/trendyol-scraper/",
-      "sha256": "8d8c71fff956f67e9daaa29f2287821540cbbcbc35bcacc9ef9726e6083d7446"
+      "sha256": "a843ba66f2a0c975adf8a53e1cf0c87a977a360967052f1e61af9020a29913e1"
     },
     {
       "file": "tools/trustpilot-reviews-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/trustpilot-reviews-scraper/",
-      "sha256": "d7709f9d79596226ef189bf076767461ed42f2a8aa34044781540b44e1c1425e"
+      "sha256": "61482e1e1d962765690c52d8fd25844e91fccac9c5bc4f67f61bf1a14f04bd46"
     },
     {
       "file": "tools/youtube-comments-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/youtube-comments-scraper/",
-      "sha256": "db3aefb6718c3fae9cc2165f21af492534023e4a52f3e566031088a74ac421d8"
+      "sha256": "4f3c03e4b878f71b995e3bd4a699b8d50a7d7763922596bd2e6e61886ed05c12"
     },
     {
       "file": "tools/google-trends-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/google-trends-scraper/",
-      "sha256": "9e500f960b523480bfabe8b73e4259202c7a6f857a5a49e6429c5d562bb8b058"
+      "sha256": "00f6602072286b8648fb157712d87ac42fb5448e381e2d8ebdbf58d63e1f4a77"
     },
     {
       "file": "tools/telegram-channel-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/telegram-channel-scraper/",
-      "sha256": "3ca82b36b5fa239863ed6344f7308704cbe87dbaf58955d4ce988817c4ca065b"
-    },
-    {
-      "file": "tools/app-store-lookup/index.html",
-      "url": "https://data.chimeramind.com/tools/app-store-lookup/",
-      "sha256": "726766868e960dfea0191247f0ccf2ad4f81168ac997c07e9a1ab1e4b5ed4ebd"
-    },
-    {
-      "file": "tools/google-ads-transparency-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/google-ads-transparency-scraper/",
-      "sha256": "c7e6e2821df878b66f5c2ddaaaa9217a499f9814e1548b83f77d8b5b9958f2f8"
-    },
-    {
-      "file": "tools/github-repo-health/index.html",
-      "url": "https://data.chimeramind.com/tools/github-repo-health/",
-      "sha256": "0c7628e72912c5dbde9434f6ee25b9c1018b4a3c2d64a8a123af01a856b810a5"
-    },
-    {
-      "file": "tools/tiktok-comments-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/tiktok-comments-scraper/",
-      "sha256": "05171a27e7272bbd01c17ce691c488090aa49299788d87f301bf1503bc958659"
-    },
-    {
-      "file": "tools/seo-page-audit/index.html",
-      "url": "https://data.chimeramind.com/tools/seo-page-audit/",
-      "sha256": "b66e1eba3ac8a338eb0b5a86f6137bf0f7454e25b1a47938765be40753a9596c"
-    },
-    {
-      "file": "tools/amazon-bestsellers-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/amazon-bestsellers-scraper/",
-      "sha256": "65c9426b40698b3c5620d68ac476bb067fe859443b79fc8db3943edc65eb6355"
-    },
-    {
-      "file": "tools/company-360/index.html",
-      "url": "https://data.chimeramind.com/tools/company-360/",
-      "sha256": "57205e57e453b91a9401a9b3c2c1b99e139dfe74bade74ae1336468190cf87ec"
-    },
-    {
-      "file": "tools/chrome-web-store-extensions/index.html",
-      "url": "https://data.chimeramind.com/tools/chrome-web-store-extensions/",
-      "sha256": "5bc54ac22e364db765de4a08ec8d78e9f21716977be3cd54de413f997c960e49"
-    },
-    {
-      "file": "tools/hiring-signals/index.html",
-      "url": "https://data.chimeramind.com/tools/hiring-signals/",
-      "sha256": "5926c6117470040091adbe46267f9777251a3c985e6a0c88fbb5802faa7f115d"
-    },
-    {
-      "file": "tools/structured-data-extractor/index.html",
-      "url": "https://data.chimeramind.com/tools/structured-data-extractor/",
-      "sha256": "0d9c077a49e1b53bc175cd72d0edaf080a74bca8246fdd63ebdf060db6721354"
-    },
-    {
-      "file": "tools/zillow-detail-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/zillow-detail-scraper/",
-      "sha256": "bf41253cb9428f195d47087aac2d162d06e1e91e63ba6804a93b3b408ae022a4"
-    },
-    {
-      "file": "tools/wellfound-jobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/wellfound-jobs-scraper/",
-      "sha256": "df38ffafdf90d2d2113b1ce363a74a7872e59c7535eb410a1ad4690c6fa6a897"
-    },
-    {
-      "file": "tools/google-maps-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/google-maps-scraper/",
-      "sha256": "58c29f9d1701591148213bd4bffc97e1874a4271187905246671cbc687603f0d"
-    },
-    {
-      "file": "tools/twitter-trends-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/twitter-trends-scraper/",
-      "sha256": "dea8e19e00ef40cee49dc3134bf7a231253307ca11eab3b8d989b86942593dd1"
-    },
-    {
-      "file": "tools/remote-jobs-aggregator/index.html",
-      "url": "https://data.chimeramind.com/tools/remote-jobs-aggregator/",
-      "sha256": "07da3c782a789a59072e916231f647ac279c245c0cb4ecb0520bf14bd874c1f7"
-    },
-    {
-      "file": "tools/workday-jobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/workday-jobs-scraper/",
-      "sha256": "d5c64b5c9dc7ef9f8df005bfab1f2c248c407e7a1a00538c03437325f61868ee"
-    },
-    {
-      "file": "tools/google-maps-email-extractor/index.html",
-      "url": "https://data.chimeramind.com/tools/google-maps-email-extractor/",
-      "sha256": "2d94ebd50ac75cc7549548165ae12194b6325eceddc861637bf0f612eeaa2e4e"
-    },
-    {
-      "file": "tools/seek-jobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/seek-jobs-scraper/",
-      "sha256": "d39f1757bcc9fecf22d616d2a66ce035544175154068d5a5083dc9922490e8d9"
+      "sha256": "55df955576b669798a255559a2b10da83a8bc4d08d267e28aefe2bd984a7380f"
     },
     {
       "file": "tools/linkedin-company-posts-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/linkedin-company-posts-scraper/",
-      "sha256": "3c618d1d1f1636ab1766e27fc6a185aff49cac3574acb23f4c4f520dd58a262d"
+      "sha256": "b047e2de6d49ed7781e7e33f202e66b769377b1430ae66990f805fbcce807980"
+    },
+    {
+      "file": "tools/app-store-lookup/index.html",
+      "url": "https://data.chimeramind.com/tools/app-store-lookup/",
+      "sha256": "9318b852f198a92269268d715f80f0c8683623fc9ce45a80ecde673307a88bf9"
+    },
+    {
+      "file": "tools/google-ads-transparency-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/google-ads-transparency-scraper/",
+      "sha256": "9179f18535e3de849b260acb2ecbf1c886260cddcda89b3f30226ead0c337be5"
+    },
+    {
+      "file": "tools/github-repo-health/index.html",
+      "url": "https://data.chimeramind.com/tools/github-repo-health/",
+      "sha256": "f125ae9723e4096737fcd5be5235b7460b770dd2a68aef57f34c1d06e6fb0cfc"
+    },
+    {
+      "file": "tools/tiktok-comments-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/tiktok-comments-scraper/",
+      "sha256": "5f118651c9f39fd86830ab0d1e17f10306c22e16c620e454eebbd72aac406297"
+    },
+    {
+      "file": "tools/seo-page-audit/index.html",
+      "url": "https://data.chimeramind.com/tools/seo-page-audit/",
+      "sha256": "34196e57541dd71088207a98e2fac6d6a22dc77241b977ecf380fe3076482bd3"
+    },
+    {
+      "file": "tools/amazon-bestsellers-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/amazon-bestsellers-scraper/",
+      "sha256": "a31c390231780a92412569c6bddf742c612efaacd61faf4c75e8dc82edc06f54"
+    },
+    {
+      "file": "tools/company-360/index.html",
+      "url": "https://data.chimeramind.com/tools/company-360/",
+      "sha256": "66d4693ff1ff3d19ff1efb82b4e6f4aed281b24f23f264d20f5d52fbde90bfd6"
+    },
+    {
+      "file": "tools/hiring-signals/index.html",
+      "url": "https://data.chimeramind.com/tools/hiring-signals/",
+      "sha256": "6dbbb3059592b7543d126dc50d370c80ff443f81afd0c7ba1f9f99e1b7093538"
+    },
+    {
+      "file": "tools/chrome-web-store-extensions/index.html",
+      "url": "https://data.chimeramind.com/tools/chrome-web-store-extensions/",
+      "sha256": "7017e0d068678b5256284176adf144ac52ce63dbb17fd80475446d5ed156264f"
+    },
+    {
+      "file": "tools/zillow-detail-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/zillow-detail-scraper/",
+      "sha256": "307f1dd639f0f4f3c6c6fbdf1ea7bee45d5da33e55d6dc2bd9bd771abe52b996"
+    },
+    {
+      "file": "tools/wellfound-jobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/wellfound-jobs-scraper/",
+      "sha256": "7c3d7f2ebb37bf52c60f5ab4c84bd1d969743b726e5a42ac3012889c2804930f"
+    },
+    {
+      "file": "tools/structured-data-extractor/index.html",
+      "url": "https://data.chimeramind.com/tools/structured-data-extractor/",
+      "sha256": "2e2a27f661fd3bd4acf55a07b3cf2873d4bdd40ee47d740e4a1c488f6a8de465"
+    },
+    {
+      "file": "tools/google-maps-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/google-maps-scraper/",
+      "sha256": "e5147056d3d584da6c7ef2015cf4248b1f17d5ddb2a19cd1c10cf80835991619"
+    },
+    {
+      "file": "tools/twitter-trends-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/twitter-trends-scraper/",
+      "sha256": "d0148164b957403bb9299a4013cb2a1340d524accfc7b240587e77bfa0b7de94"
+    },
+    {
+      "file": "tools/google-maps-email-extractor/index.html",
+      "url": "https://data.chimeramind.com/tools/google-maps-email-extractor/",
+      "sha256": "4d782c4abaaff070d32eded068e497fe50f434dc3c84adfcdf1e499ae2f62a5d"
+    },
+    {
+      "file": "tools/workday-jobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/workday-jobs-scraper/",
+      "sha256": "33a03a8aa25fe1bd047e0a12af5665551ed9694b8f1c92d52eb0290700fe3585"
+    },
+    {
+      "file": "tools/remote-jobs-aggregator/index.html",
+      "url": "https://data.chimeramind.com/tools/remote-jobs-aggregator/",
+      "sha256": "14feaf15ce4f111ec8eb97f784fbdb335c87e64cd17b594eec43b2ed620b985a"
+    },
+    {
+      "file": "tools/seek-jobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/seek-jobs-scraper/",
+      "sha256": "256d31dcc7440c52ba4f8758a0028ee260ebd2fa0e11e52fb4e5668a42ec54af"
     },
     {
       "file": "tools/airbnb-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/airbnb-scraper/",
-      "sha256": "7059442ff4c199d7e64c14bd50107c75c8479ebc0b7f2c41f4cdb55f570a419a"
+      "sha256": "e7d6a8013eb437b9d23014057c00657ace7706aa0f6973f573d513b8624a99cc"
     },
     {
       "file": "tools/llms-txt-generator/index.html",
       "url": "https://data.chimeramind.com/tools/llms-txt-generator/",
-      "sha256": "751c1ba260c7d6ca68249840d9ff141c12ac168f456347ee5d03fc2068c8c048"
+      "sha256": "cac611e30cba808ce31551c0431174c8e0f058e74bcbf3d2c7074706c3b85277"
     },
     {
       "file": "tools/bluesky-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/bluesky-scraper/",
-      "sha256": "3bc52c9a053a79659d8a5fed66d9ccc3ae40b68877a1c35d3b5b858297034440"
+      "sha256": "8c93448ea6859d803b00f8625c3c3e4e0365edf38c98932e6e9ad9f8a86d86b7"
     },
     {
       "file": "tools/naukri-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/naukri-jobs-scraper/",
-      "sha256": "312d584226e2a0fd01a4fc6b9f2c06b34437502496db320467ba5b5b8d6463d0"
+      "sha256": "bce8cf583b2758a69a5bde25b6078021c2ba2fc37f3bceeb6d0fcb3f5f0e24af"
     },
     {
       "file": "tools/ai-web-search/index.html",
       "url": "https://data.chimeramind.com/tools/ai-web-search/",
-      "sha256": "4cfbda74f4f6f4d05e7dbef983974366736d20296dc3cd647401895af2767244"
+      "sha256": "08debd73e8a5b7e5eb604e45fc1bb74c12bb50f1570218eb04505edf26bf5b4a"
     },
     {
       "file": "tools/sitemap-extractor/index.html",
       "url": "https://data.chimeramind.com/tools/sitemap-extractor/",
-      "sha256": "3270e644edb6770bc3ea3f705a51c3fd19268bc280fbdc9c63ae5ce4e99a1d6e"
+      "sha256": "6da5160ea306e7890861f8a93bacb7ee2313bf962d10fdec72d3602966e35fcb"
     },
     {
       "file": "tools/substack-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/substack-scraper/",
-      "sha256": "7f47fe19ab157991e015e1e61b04863c266b82bfbdd9c1e29963d5cfde691764"
+      "sha256": "696cfdd844881d6a217bc7ed4643091ed88b5f10b68d076a832f4abe3217c63d"
     },
     {
       "file": "tools/yahoo-finance-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/yahoo-finance-scraper/",
-      "sha256": "2f6481b46a4bea241f439287cc906793b82082629e70b5d757ba1ef0b2eee2f6"
+      "sha256": "a3c1f707e7f02c824fd58be198a82a42791638ec681d1128b5ad82ac470228be"
     },
     {
       "file": "tools/youtube-search-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/youtube-search-scraper/",
-      "sha256": "7b5e7ab71dbe5354cee2aa7da5a405a4dcf39fb5f78e08fb156eedfd45038ec7"
-    },
-    {
-      "file": "tools/trendyol-reviews-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/trendyol-reviews-scraper/",
-      "sha256": "814d238561f4a9f83d03d4a07fa4058298a40877758da01345f376416967fb70"
+      "sha256": "9078a668bac7b679459bad76b8932bf36f9fe9d6615eed1cb2bc49873ae4eb7c"
     },
     {
       "file": "tools/google-images-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/google-images-scraper/",
-      "sha256": "cd8045c3410f193f42b55b132fc2249ef5c58cdfdf132f2e76ef79a7da1929e2"
+      "sha256": "5c1d876e39847b9323147c7dd38413f0a84496453818e1e1919efd812f05d154"
+    },
+    {
+      "file": "tools/trendyol-reviews-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/trendyol-reviews-scraper/",
+      "sha256": "071fbcb207fcc015a3387a693ad0911f69b20f99b235fb585ce45b1437add5e9"
     },
     {
       "file": "tools/career-site-jobs-api/index.html",
       "url": "https://data.chimeramind.com/tools/career-site-jobs-api/",
-      "sha256": "12037bbb0bd3340aca731dbc22494b0ea8a29c5f8a5edd5f95d8a1d32e4f24d8"
+      "sha256": "dea871c2214e33f991fde072b1252577319f69d1dfc482a65795e55b1ee86747"
     },
     {
       "file": "tools/rag-text-chunker/index.html",
       "url": "https://data.chimeramind.com/tools/rag-text-chunker/",
-      "sha256": "0cc2009e36f82b24dae435ed8fd2487f757b9af3443781e103dd53733ce42172"
+      "sha256": "c99c174b872caab395d850b85f55aa558fa27fd1d600156706d7d6239faefef5"
     },
     {
       "file": "tools/core-web-vitals-audit/index.html",
       "url": "https://data.chimeramind.com/tools/core-web-vitals-audit/",
-      "sha256": "21920897b2cdfbfcd145c23b922a7f681905ddf8d89c7a062015a5f4f58751eb"
+      "sha256": "854c8cc26a292a077e0f2173ff5af5f76bd4b2ab222e67f0783123a4ea6ebcf1"
     },
     {
       "file": "tools/stepstone-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/stepstone-scraper/",
-      "sha256": "695cf2be61c16f66fc17b6ea38bc24d856bf46b1b3d55444c8df9f2de7691215"
+      "sha256": "6e63db5bc901e2d1be10d54e4e49c7cd6fcb60733923884e952cedc257dc82af"
     },
     {
       "file": "tools/linkedin-company-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/linkedin-company-scraper/",
-      "sha256": "81ff1a25d9453ad37f6501450556dee219dcd7d1269a478ce0eaec43b70c8463"
-    },
-    {
-      "file": "tools/ical-calendar-extractor/index.html",
-      "url": "https://data.chimeramind.com/tools/ical-calendar-extractor/",
-      "sha256": "24f264edaba6e5b3411a1ba27f4986660092053b74ae3cf8f0147f4fc3199d94"
+      "sha256": "e8cce92df2ad6a2c47f3615001c81ce321538d55ce428ff881aa0f7e772d3be0"
     },
     {
       "file": "tools/google-hotels-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/google-hotels-scraper/",
-      "sha256": "4ab1aa6fb4dccafd5ee1f45379bfd5acf3dc1987f0003404396d3e74c0327e05"
+      "sha256": "40ee1b775f529d65c969358f9beb1bb1094cb0ae1c67ef4c132b9e9f31e93701"
+    },
+    {
+      "file": "tools/ical-calendar-extractor/index.html",
+      "url": "https://data.chimeramind.com/tools/ical-calendar-extractor/",
+      "sha256": "014b07beba6b453cec5d3224ff4fe8474715765a0a606a44d9c7a8b4e650cc0d"
     },
     {
       "file": "tools/greenhouse-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/greenhouse-jobs-scraper/",
-      "sha256": "669b99e5f1a15bdf376469d0f18415a94faa88b7ebd126241e6829f052815e27"
+      "sha256": "832ea0b73e7806910c5ab23ee154718800a9324b5146e4ab1033f899003ad693"
     },
     {
       "file": "tools/openfda-recall-monitor/index.html",
       "url": "https://data.chimeramind.com/tools/openfda-recall-monitor/",
-      "sha256": "4e3d783f7d7db2a176c65b0d3a71b1936df0570b8d587c3a2a3eddc1db1687d2"
-    },
-    {
-      "file": "tools/vscode-marketplace-extensions/index.html",
-      "url": "https://data.chimeramind.com/tools/vscode-marketplace-extensions/",
-      "sha256": "b5c106c1133be99cd9654ef98babf0887c3ba96cf4a1449429b91e00fc2d20ad"
-    },
-    {
-      "file": "tools/polymarket-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/polymarket-scraper/",
-      "sha256": "3e679a2d69162532c1c0219fce8fed778de6c4789eacc2ba45b179641cb02ec4"
-    },
-    {
-      "file": "tools/craigslist-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/craigslist-scraper/",
-      "sha256": "ceee904baf2cd1c4728ee579304d24d0e550d43418830957e794f894e81462d7"
-    },
-    {
-      "file": "tools/dexscreener-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/dexscreener-scraper/",
-      "sha256": "3e0dd9e76cf1747840b8b87f7fb3d57b92914780bc8af42e48a9e769caf4d14a"
-    },
-    {
-      "file": "tools/yc-companies-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/yc-companies-scraper/",
-      "sha256": "3240fb4e2c0004e2c5a8b346e92efff94f5f2d36a5d0bfd963de32cef6791e1c"
-    },
-    {
-      "file": "tools/wayback-page-diff/index.html",
-      "url": "https://data.chimeramind.com/tools/wayback-page-diff/",
-      "sha256": "f1bb83077abf92ee117ef35c97906776141084e2056de3ff03f1dfabe8ec37ff"
-    },
-    {
-      "file": "tools/yellowpages-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/yellowpages-scraper/",
-      "sha256": "c1d3be7c9df457c05efc6338bb9632eee9ae89e1265016b2a7c2281a7beb622c"
-    },
-    {
-      "file": "tools/woolworths-au-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/woolworths-au-scraper/",
-      "sha256": "30426593972008b7da44c63dcda7c15ecf834129019a5c83c810049fc1df6f5f"
-    },
-    {
-      "file": "tools/wikidata-entity-enrichment/index.html",
-      "url": "https://data.chimeramind.com/tools/wikidata-entity-enrichment/",
-      "sha256": "190c7d896e19e8e473393b14a28a83f1a5c70b9d8d457c7083ae32f0acdc2766"
-    },
-    {
-      "file": "tools/podcast-lookup/index.html",
-      "url": "https://data.chimeramind.com/tools/podcast-lookup/",
-      "sha256": "9e9fef7c093f749a7150cf0d6f0f0e90064a47747dc3c6ffc89cbd9409dd475e"
-    },
-    {
-      "file": "tools/ashby-jobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/ashby-jobs-scraper/",
-      "sha256": "659c903551b18375ba4f79babe476e84c27806f3e54c47afd165bd988254b070"
-    },
-    {
-      "file": "tools/infojobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/infojobs-scraper/",
-      "sha256": "0748ebcd3e4c550dbecfd6f458a6e5902e85a730819212a21f63ce039b19d1f4"
-    },
-    {
-      "file": "tools/market-quotes/index.html",
-      "url": "https://data.chimeramind.com/tools/market-quotes/",
-      "sha256": "ead26fc29b346b6f16df402ddee2c9f05b67c54ed1a751410e006b49aa88b53a"
-    },
-    {
-      "file": "tools/totaljobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/totaljobs-scraper/",
-      "sha256": "1572485375d5aa9746698e095de698fe2a26ac6d6feb315250ee2b07dbaf2081"
-    },
-    {
-      "file": "tools/google-play-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/google-play-scraper/",
-      "sha256": "b29a6a403ad6e42dbdbc414d9fb5e768f469cd77a5e9698ea670d59287a01873"
-    },
-    {
-      "file": "tools/dice-jobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/dice-jobs-scraper/",
-      "sha256": "faefa313a31e2900ef5152b9bcdf8c48426f21b882eb79be001c0e22c5993e1a"
-    },
-    {
-      "file": "tools/rightmove-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/rightmove-scraper/",
-      "sha256": "fff121ddd3f5578a71c98cad4c0ca238667800e929509947b0a9abe32c7306da"
-    },
-    {
-      "file": "tools/pinterest-pins-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/pinterest-pins-scraper/",
-      "sha256": "2fc140398e74a6aaa7b3d97d62f892ee70154f4eaac35609232634f3306e5b92"
-    },
-    {
-      "file": "tools/meetup-events-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/meetup-events-scraper/",
-      "sha256": "dc4abf15e9e3086511640fe543a1553c98caadf679df3af109c75990f9673c09"
-    },
-    {
-      "file": "tools/md999-classifieds-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/md999-classifieds-scraper/",
-      "sha256": "56eb4841e25af336bf3a42177ec04f3ab1d76fd33baee2c69275d737d99162cd"
-    },
-    {
-      "file": "tools/stackexchange-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/stackexchange-scraper/",
-      "sha256": "05efddc7ca7b4e9c9cfafe84c9c8cf472411ffdf99e7a2ec1513de04c1298ee9"
-    },
-    {
-      "file": "tools/github-trending-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/github-trending-scraper/",
-      "sha256": "f93982c6237b0f8d9b13daecf0fd808242ebe32609dbce60618b159c496c3942"
-    },
-    {
-      "file": "tools/airbnb-reviews-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/airbnb-reviews-scraper/",
-      "sha256": "9b98b9ad66a3d7d0f581d9635a7aa0c604e2e86f889b66268863255707721b9a"
-    },
-    {
-      "file": "tools/google-scholar-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/google-scholar-scraper/",
-      "sha256": "a2e50a5ceb9f472efc03720a8afdaa3acf4a456727606dcfb4746b9ca331c90e"
-    },
-    {
-      "file": "tools/lever-jobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/lever-jobs-scraper/",
-      "sha256": "07428de93953b12ca98d73d32e73f3904f89068acedd0a796c418d6c7001467b"
-    },
-    {
-      "file": "tools/pdf-to-markdown/index.html",
-      "url": "https://data.chimeramind.com/tools/pdf-to-markdown/",
-      "sha256": "0c87075dbde385f63b8fb357a2f87b9fdfff2f9371069b62d1025c55f6c7e05a"
+      "sha256": "7b85d498f26a232f661762bbb6d2042131c925428dfb7bae3541df44ed9f9ea8"
     },
     {
       "file": "tools/google-flights-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/google-flights-scraper/",
-      "sha256": "429c1b76956e6ebddf4528e6cecac60662ac5afad8c41d26fe7512a8ebb91ff1"
+      "sha256": "2e8901dc3e02258adc80838e6686dc34cdd009d512d900955dfdf01fa231dd08"
+    },
+    {
+      "file": "tools/craigslist-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/craigslist-scraper/",
+      "sha256": "3716c11b6f2266dca4c4100f6a634baee987bc0ea14c65e2156fe1604dcc430b"
+    },
+    {
+      "file": "tools/vscode-marketplace-extensions/index.html",
+      "url": "https://data.chimeramind.com/tools/vscode-marketplace-extensions/",
+      "sha256": "237988baa3191b56697687423fb8012662d7eb09eafe35f0b766d586bc98b18e"
+    },
+    {
+      "file": "tools/polymarket-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/polymarket-scraper/",
+      "sha256": "f6f7e3c8fc0ae7328c0a24a77734689e7862a75ad9e2b29c874df0962cf9389d"
+    },
+    {
+      "file": "tools/dexscreener-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/dexscreener-scraper/",
+      "sha256": "574f0119abd88cf789e14b6ad2963c8c0bbfe7f0539f55467dda6edb56a421ab"
+    },
+    {
+      "file": "tools/yc-companies-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/yc-companies-scraper/",
+      "sha256": "bdd4610feff2a94744801646345b97ec75c446f5fb03d5c1d93295addf427140"
+    },
+    {
+      "file": "tools/wayback-page-diff/index.html",
+      "url": "https://data.chimeramind.com/tools/wayback-page-diff/",
+      "sha256": "981627e0148b6f93ca64fc3ab3a812060c8abe31e7f15a8d56479abed5261aac"
+    },
+    {
+      "file": "tools/yellowpages-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/yellowpages-scraper/",
+      "sha256": "da3c479d21c62cc222e3e0d480974da7b461b35696780ff23bca8c39fa3a9d8c"
+    },
+    {
+      "file": "tools/woolworths-au-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/woolworths-au-scraper/",
+      "sha256": "61b41eb6ce785e4839ea42dfcc60d60e06b3b95e64be2bbf6df56327f2fdf862"
+    },
+    {
+      "file": "tools/wikidata-entity-enrichment/index.html",
+      "url": "https://data.chimeramind.com/tools/wikidata-entity-enrichment/",
+      "sha256": "af30c9dd522f4efd870dffc2e5cedb104f2fd2c5c3dd7e6e8f49b8478f300b7e"
+    },
+    {
+      "file": "tools/ashby-jobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/ashby-jobs-scraper/",
+      "sha256": "a52418f5bc9fb4ec30d3e3ceda28352d04aa905aaccd3cd3c3584eb8ca04a1ef"
+    },
+    {
+      "file": "tools/podcast-lookup/index.html",
+      "url": "https://data.chimeramind.com/tools/podcast-lookup/",
+      "sha256": "8b81810e2a2912569f8dc0a0154f86fd302297ab779cdba99e17608bbf55431d"
+    },
+    {
+      "file": "tools/infojobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/infojobs-scraper/",
+      "sha256": "374563f9137b4666c150a78a7099bf197f119d81079305c83d6eb0b0d35775f2"
+    },
+    {
+      "file": "tools/market-quotes/index.html",
+      "url": "https://data.chimeramind.com/tools/market-quotes/",
+      "sha256": "f82c03076fbf7c77d06bdec7a0f42669208b323e168669534ae50be838d885e3"
+    },
+    {
+      "file": "tools/totaljobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/totaljobs-scraper/",
+      "sha256": "010784272557a8a76257a0ec198e4f3d9500dad401449b56b78cc5ba36fa8ab6"
+    },
+    {
+      "file": "tools/google-play-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/google-play-scraper/",
+      "sha256": "e622280f687ccf64fcaa7293e0a6e97326df9d32795500aa81beaa8529827065"
+    },
+    {
+      "file": "tools/dice-jobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/dice-jobs-scraper/",
+      "sha256": "1ca50130318dcfadfee28f7f78907cb7483883fe497e0a013ae6b5cea61f5341"
+    },
+    {
+      "file": "tools/rightmove-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/rightmove-scraper/",
+      "sha256": "3cfe57687f178e4393194665f36a308f4b7ecb6ba4a6d4b0fe3264e259e1df88"
+    },
+    {
+      "file": "tools/pinterest-pins-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/pinterest-pins-scraper/",
+      "sha256": "612f8f6e6dc8ec2393a45e7c51c88baa676895d6f76490f0a11af42e05c5d213"
+    },
+    {
+      "file": "tools/meetup-events-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/meetup-events-scraper/",
+      "sha256": "b3698e404e4a6a15a12f3bac3eedb0096f2e69b672be58445a5d8dd2f405e7cd"
+    },
+    {
+      "file": "tools/md999-classifieds-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/md999-classifieds-scraper/",
+      "sha256": "ecbff68e98898ac5fd3f255343ee61fb5f38aec86709cdb66d4696e35b6e0848"
+    },
+    {
+      "file": "tools/stackexchange-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/stackexchange-scraper/",
+      "sha256": "6acbc65d9a2f939607ef4b7b6c168e3c9ffcf4f2697f96169243e525b96bd273"
+    },
+    {
+      "file": "tools/github-trending-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/github-trending-scraper/",
+      "sha256": "2a888dc3c8abc74b46ba6aa63ab12bb5b5bb3d42d30ef93c701ebd6813320c5d"
+    },
+    {
+      "file": "tools/airbnb-reviews-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/airbnb-reviews-scraper/",
+      "sha256": "b042e3771065cee86a083f41cc6e76c35acd7dbf929653315740efbe0e27824c"
+    },
+    {
+      "file": "tools/google-scholar-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/google-scholar-scraper/",
+      "sha256": "15fe7aae2a5953e4d6c521f1a776d230701eaebd00f697c47b52738e1cbe0f14"
+    },
+    {
+      "file": "tools/lever-jobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/lever-jobs-scraper/",
+      "sha256": "edaa8c37fafa5031f34146c717388308279d00167abb6ed1c0629d183856f9f7"
+    },
+    {
+      "file": "tools/pdf-to-markdown/index.html",
+      "url": "https://data.chimeramind.com/tools/pdf-to-markdown/",
+      "sha256": "1e4d8347e0a3fab6f6d71a57b111223737f674c06d09f86a5829b71212ecdb83"
     },
     {
       "file": "tools/keyword-suggestions-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/keyword-suggestions-scraper/",
-      "sha256": "b551d1d46be20b8f2dcd6617df66286f5742b563ed91d2f4a378f830ff37123f"
+      "sha256": "045d14ceb80eb2c1cf70ec63f86becda809136ff7bc79c02472d738b150828bc"
     },
     {
       "file": "tools/sslv-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/sslv-scraper/",
-      "sha256": "89ba49981d615b834291ab0ba4371e93627c8760304abb4629b6bf7372e2fda0"
-    },
-    {
-      "file": "tools/kufar-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/kufar-scraper/",
-      "sha256": "e795631da56000fcc1fd5ce1a692f72d433f5852040f99de5d93b27629074966"
-    },
-    {
-      "file": "tools/bilibili-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/bilibili-scraper/",
-      "sha256": "6b03fe48ee74dc6e01ad69534f73f65f00dd22ea71475ab3fa66e7c0df103999"
+      "sha256": "615e1997186c8d00cc705b855deaba287a630cb4bf98583fecc80b2d3cd2bb15"
     },
     {
       "file": "tools/amazon-search-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/amazon-search-scraper/",
-      "sha256": "c5df1e8ffd413a1e775ffe8c3af38121999aa482ac73616ee45be94dbcd9284a"
+      "sha256": "84a5d7cd4ad9639bc3e9e3440d95d1a3413f79b92fcf2f1c0bf2e127f0474773"
     },
     {
-      "file": "tools/google-shopping-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/google-shopping-scraper/",
-      "sha256": "1f7f1618d0852fdb9ec8b1e06d374b964e4da020c5943d2c16a545d606bf7b75"
+      "file": "tools/kufar-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/kufar-scraper/",
+      "sha256": "d9530999f7a4c57f65616527d9cefe46c8c407493abc6df68bc8119ff698024a"
     },
     {
-      "file": "tools/propertyfinder-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/propertyfinder-scraper/",
-      "sha256": "807d037035c13f410c5efb57540fc04f4a9032febacc0984e3bf0c6fc017a240"
+      "file": "tools/bilibili-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/bilibili-scraper/",
+      "sha256": "3bf5a24bbdf60d41488b5fde15776fda20894b68476b53f996c58424f061c9f3"
     },
     {
       "file": "tools/youtube-playlist-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/youtube-playlist-scraper/",
-      "sha256": "f69673c3fcdb013a670ab7d7acea697a5d2beac65a1041f36770269004565d5f"
+      "sha256": "70164fc6e4f8016f496c0321ee82b6a5a91ffb290c2c160bbe97885045d127bf"
+    },
+    {
+      "file": "tools/google-shopping-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/google-shopping-scraper/",
+      "sha256": "f24ec025f1747f4184bdf962ecddadf4d3f95914c717a6c143fa2f20a877bc3e"
+    },
+    {
+      "file": "tools/propertyfinder-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/propertyfinder-scraper/",
+      "sha256": "5f32a2aea3172eb33cc665f6b88314ceef215c8a329280de6bd0d43336354c40"
     },
     {
       "file": "tools/jobstreet-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/jobstreet-scraper/",
-      "sha256": "bd77689d70212f76ed1ecec014d6aa9712a277e89838ad8d011cf562ab362b30"
-    },
-    {
-      "file": "tools/hacker-news-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/hacker-news-scraper/",
-      "sha256": "0035e5b940d9a21770fec9a011ea3bd1209dcce3c55949d0e786e50c28917b7c"
-    },
-    {
-      "file": "tools/autoscout24-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/autoscout24-scraper/",
-      "sha256": "88a44e1f7bea536744011516ffe119b185d54dc72c0ae5a4334d76bc827997b5"
+      "sha256": "25b4746b87082bf1a11abaea221840383376e5f3b63dc31e1ba55320aba8f6ad"
     },
     {
       "file": "tools/kleinanzeigen-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/kleinanzeigen-scraper/",
-      "sha256": "79f6a7ff36ff07e3faa3bafc2b53b14e2a3faaeef5e48c28f73386360dc001f8"
+      "sha256": "afd2934ab8c95e33ac45c9b56d66ddeac791f22240bc2b729a28c919fcfe9d7a"
+    },
+    {
+      "file": "tools/autoscout24-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/autoscout24-scraper/",
+      "sha256": "0774c46cd3ce706db30012ffda62971cc6330ddfed4eeae393e298a9e9b6cba6"
+    },
+    {
+      "file": "tools/hacker-news-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/hacker-news-scraper/",
+      "sha256": "297ac1fb9f56124991d6038f6f9203b2af7f6c245c2b219136573b48a3e90031"
     },
     {
       "file": "tools/eventbrite-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/eventbrite-scraper/",
-      "sha256": "3f4cb2b6557416315637991f549725ad60ee626d39f06b51f6a2f71a76d747d5"
+      "sha256": "8de1d5496503362edc452450e83930e2165688a7a757ed44e97febcd67fef2b7"
     },
     {
       "file": "tools/email-validator/index.html",
       "url": "https://data.chimeramind.com/tools/email-validator/",
-      "sha256": "cdf275b77ff4d9e778f9245afb3771f931d37f9e06ab09f5fd998e9b5e0d7994"
-    },
-    {
-      "file": "tools/app-store-reviews-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/app-store-reviews-scraper/",
-      "sha256": "49b3eaf58b85f4a61a77484a90c885b9e23cef9ca1f5c96b3f35b91b31f64d30"
-    },
-    {
-      "file": "tools/smartrecruiters-jobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/smartrecruiters-jobs-scraper/",
-      "sha256": "1713091b42be7aefd1f1e722806bd4fc6f94f5705089e3bc0878573f22ece605"
-    },
-    {
-      "file": "tools/espn-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/espn-scraper/",
-      "sha256": "9d7b24b8eb4a502ef179102fcb87e17cbe7f77412255dcadb99c282175d3c9f7"
-    },
-    {
-      "file": "tools/medium-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/medium-scraper/",
-      "sha256": "2789b682fb63458b2b661651c8755fec878a7a257f789671c0224ee5834aa2c1"
-    },
-    {
-      "file": "tools/gumtree-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/gumtree-scraper/",
-      "sha256": "f0a9f551dc07c8e4231dfa638490e227624a58e8fc68ea1ae5731653728fcf1c"
-    },
-    {
-      "file": "tools/vinted-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/vinted-scraper/",
-      "sha256": "9a7248d3f11e1007b942829bf31c078f7ed67a18600d7551c9843b2b72d6b26b"
-    },
-    {
-      "file": "tools/drom-cars-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/drom-cars-scraper/",
-      "sha256": "1ea17c0f3fe8bfc2a34f64583f201661acb6b9257a0e0baff893e2c7135ccfcd"
-    },
-    {
-      "file": "tools/crypto-fear-greed-index/index.html",
-      "url": "https://data.chimeramind.com/tools/crypto-fear-greed-index/",
-      "sha256": "f27136bc27008d63dd58c5b797e645adc5cd33c045f655dba4ab5eb263ed0bcb"
-    },
-    {
-      "file": "tools/naukrigulf-jobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/naukrigulf-jobs-scraper/",
-      "sha256": "05929d2ce79cbc0ccfeb3cc95ca3efe8a5809fb206dd5e25415adce2068485b0"
-    },
-    {
-      "file": "tools/aldi-au-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/aldi-au-scraper/",
-      "sha256": "35925d3320ffed5f066df19b53f731f36070d13b7f96b3ec5e55b1578b0e0e3f"
-    },
-    {
-      "file": "tools/steam-reviews-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/steam-reviews-scraper/",
-      "sha256": "f12b16e6fe617f96527c9b2199495751a05ca1269b508ac9d0636ec7762a1c9f"
-    },
-    {
-      "file": "tools/mastodon-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/mastodon-scraper/",
-      "sha256": "0cd8e9d6adb35199a4c15c4be395c3b566822dabbda3acf9919c5543c1c1b447"
-    },
-    {
-      "file": "tools/autotrader-uk-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/autotrader-uk-scraper/",
-      "sha256": "11226686adfb9d284f992bafe6caf578a793e38541410a4d111f82ae0f392223"
-    },
-    {
-      "file": "tools/redfin-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/redfin-scraper/",
-      "sha256": "808d0b846b0140f268d9a78a293717d5e934a25dfc7f3a962fce50283eb36e77"
-    },
-    {
-      "file": "tools/google-ai-overviews-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/google-ai-overviews-scraper/",
-      "sha256": "42ef33e0050f7b9b80e9b81065cc252461737b78bfb0d2bb86754b316676e515"
-    },
-    {
-      "file": "tools/twitch-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/twitch-scraper/",
-      "sha256": "8e3664161c9ae9d011aef36f9c0f8fa2acb11cf4587fd1e034d04172bc0e1afc"
-    },
-    {
-      "file": "tools/foundit-jobs-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/foundit-jobs-scraper/",
-      "sha256": "470121aa8af0a4572f3de30df1a5818cbe37ce01cf322c2ea56370d4aa2578da"
+      "sha256": "2da76e2acd1c42be71eff2063d8d346da87b7be38c5176dbbdcbfc9c3c4c37fe"
     },
     {
       "file": "tools/google-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/google-jobs-scraper/",
-      "sha256": "6dc18e258e01fcd0f33661732bc2410cced1336c60b71524b63d904fb209358b"
+      "sha256": "37190058c59599a23642f4b03551059088f323bdff856e8623d0e4b2942f9c0d"
+    },
+    {
+      "file": "tools/app-store-reviews-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/app-store-reviews-scraper/",
+      "sha256": "bdb5efe953f34bf24cddd93b132c82c0f3c2a14c3438b6e55aaf6f29a57784ea"
+    },
+    {
+      "file": "tools/smartrecruiters-jobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/smartrecruiters-jobs-scraper/",
+      "sha256": "7790c522b5370c19795e99de15f01bc065dc4a6832a669cf2787d6e0f26517cc"
+    },
+    {
+      "file": "tools/vinted-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/vinted-scraper/",
+      "sha256": "eb4c97a99824a10be17e354bd4c65ee5a65cd142879167d378937ad818923ed3"
+    },
+    {
+      "file": "tools/espn-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/espn-scraper/",
+      "sha256": "a1ae04e23436ac39f392ef2d559ad81f62cc3b74c3b483a600613ca75caee61b"
+    },
+    {
+      "file": "tools/medium-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/medium-scraper/",
+      "sha256": "2496b566efc97780e792ace14f77310d617bdf751aced6c3cd8156b72b1359ff"
+    },
+    {
+      "file": "tools/gumtree-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/gumtree-scraper/",
+      "sha256": "e3803b01f5b66845ef906ec928f3b88e5bce6e436188cfa8c8485d4442e94771"
+    },
+    {
+      "file": "tools/drom-cars-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/drom-cars-scraper/",
+      "sha256": "11a9a0fd7b86474e9709deb35ceac85dd4b2823fab1c9251e6a5ea3863319d83"
+    },
+    {
+      "file": "tools/crypto-fear-greed-index/index.html",
+      "url": "https://data.chimeramind.com/tools/crypto-fear-greed-index/",
+      "sha256": "caf6da37dff3bf132968c3522d724d692595fcdd5afa148baa293cb800c25238"
+    },
+    {
+      "file": "tools/naukrigulf-jobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/naukrigulf-jobs-scraper/",
+      "sha256": "b64537293c4ebfac3aa790670b316a5e1d3202a7ff508c9ccd9d0e6219c1d9b1"
+    },
+    {
+      "file": "tools/aldi-au-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/aldi-au-scraper/",
+      "sha256": "408405c75399e9d409e9da41041e1011f0a06ce66f87cb195043a7991a0990bc"
+    },
+    {
+      "file": "tools/steam-reviews-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/steam-reviews-scraper/",
+      "sha256": "77d5f8988a916d07454b91d80982217469acb29fa9a24eec94e833cbac741c2c"
+    },
+    {
+      "file": "tools/mastodon-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/mastodon-scraper/",
+      "sha256": "d341a74b2eb808b4b113b78955e90f96b50287864de88de464ffd3c2f119d81b"
+    },
+    {
+      "file": "tools/autotrader-uk-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/autotrader-uk-scraper/",
+      "sha256": "8e40a3cd0e81f0492958f1e45f3c2c7431c04965fc2146193a999d84c91afdb3"
+    },
+    {
+      "file": "tools/redfin-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/redfin-scraper/",
+      "sha256": "31564b3ab9bd393cc57d272916a786b1a12abd2a11745b009d6e421ec45cdd5d"
+    },
+    {
+      "file": "tools/google-ai-overviews-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/google-ai-overviews-scraper/",
+      "sha256": "dd8b356fb0df1348bb0768bd14b9a00a206f743b006a1ef6145b50773bcc236c"
+    },
+    {
+      "file": "tools/twitch-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/twitch-scraper/",
+      "sha256": "c4fc4dc274ba284a94e4eb74064c8ca623c217ee2462b01c5315ea99cf140c03"
+    },
+    {
+      "file": "tools/foundit-jobs-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/foundit-jobs-scraper/",
+      "sha256": "dccf84f8eaeddaefba1b6ea72599cf031ea68967a5647c05d3366887e44c45ee"
     },
     {
       "file": "tools/himalayas-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/himalayas-jobs-scraper/",
-      "sha256": "0b87df22a838b424ae6dd6986a878702814f98c39804a80679f694b4206af95f"
-    },
-    {
-      "file": "tools/economic-calendar-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/economic-calendar-scraper/",
-      "sha256": "eec9fe5535a17457aa7ec79713c88cec2ecdb15f0d9dca7dd9f9c6d28924c8d1"
+      "sha256": "42fcd8ef2437526e1329c1bdc95ea39c11bbd4569357dd1b702da5a5e1416253"
     },
     {
       "file": "tools/coles-au-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/coles-au-scraper/",
-      "sha256": "bf56466730a677a8b121c851226efb4ffd12b32ad22a9c73fdc77d022b67a5a2"
+      "sha256": "45ad4a34502df5c9e5af95f6466bcfe810477b7962d4449adb66479be60b2ae5"
+    },
+    {
+      "file": "tools/economic-calendar-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/economic-calendar-scraper/",
+      "sha256": "499bd5d930b60264281eefc62c18b4d941f658d09297ab8536d45091b0c2c5e1"
     },
     {
       "file": "tools/producthunt-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/producthunt-scraper/",
-      "sha256": "06e35bc1b74b10447c40e90954b948adaacc5a552a923b8498bbf15e83ab1552"
+      "sha256": "5604fffa78fcfffa1bb92bbac3a2bc6ec71acd10db4f72981bfd1fa318f4be92"
     },
     {
       "file": "tools/arbeitsagentur-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/arbeitsagentur-jobs-scraper/",
-      "sha256": "512c70dbb43b357b4fd7ccce696b2a367ad33a1b44b806c70abb18f554df3fd6"
+      "sha256": "a3f75b061ef5c824d3a9163e14028d248f15733ea363ea24db0532a8ddb856dd"
     },
     {
       "file": "tools/chotot-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/chotot-scraper/",
-      "sha256": "406e20fc31dcdf1a333f60afba7419c75fe86c8ba053a7bac08de6094db00358"
-    },
-    {
-      "file": "tools/sports-odds-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/sports-odds-scraper/",
-      "sha256": "a174ba9107fa05b877d6ec546ae9195f70aa5f9395ed8c4b1c8da2297153623d"
-    },
-    {
-      "file": "tools/allabolag-company-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/allabolag-company-scraper/",
-      "sha256": "1f9987cf65184fa3c55de991a4514651b8fa800f55addd2511891d30390357f9"
+      "sha256": "d827370d64218154874fd30777f15ad9f9c94505c462ca3d7e654b5ed5993071"
     },
     {
       "file": "tools/social-media-finder/index.html",
       "url": "https://data.chimeramind.com/tools/social-media-finder/",
-      "sha256": "7ab6490c4e3f7c476d1460e14fe7b59cce11e497c678cbda4e10d0c6d75b9d02"
+      "sha256": "c51b50b5b24785f9865a240889a53b67bd06f8ba28564142ae34958723a41329"
+    },
+    {
+      "file": "tools/sports-odds-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/sports-odds-scraper/",
+      "sha256": "136e232fd567d0d152d26b7b3602d2c44c6dd1fe0e3760a95227df8cdfc3ae2b"
+    },
+    {
+      "file": "tools/allabolag-company-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/allabolag-company-scraper/",
+      "sha256": "09dc15639ae56d82add5c5797ea16daf6050f9c63d83b71377c85a7acff07a85"
     },
     {
       "file": "tools/flipkart-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/flipkart-scraper/",
-      "sha256": "86e7bf07089ea1541556bca960ee74695f6fc5f9c38453737064a5339ef76a76"
+      "sha256": "bd46bba9c28325fb09f56b15768e85223013dd28c6e93d0b492d11264a5dae3f"
     },
     {
       "file": "tools/pakwheels-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/pakwheels-scraper/",
-      "sha256": "bf5081ebd8fc265bd825fcb75373817da19e8a0110e2d01f490d1df39d0e423f"
+      "sha256": "6e3acc5404698a4ff166bf09e94d32242fb037a5b9227a9c0dc8a9b9617b9422"
     },
     {
       "file": "tools/reed-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/reed-jobs-scraper/",
-      "sha256": "5f4ded6e175f24d825f1de669f4b5c237bdf9abc4b1792c5a0027336657f1546"
+      "sha256": "45bd6d639e7fd86965be574e1b82e7f29f2ec0d32faa9b440477bad0aa133ea7"
     },
     {
       "file": "tools/spotify-playlist-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/spotify-playlist-scraper/",
-      "sha256": "5097c22ba6a50eab539033d4384f3ece02e1c0c8af62b8d2c4bfd3867af3c202"
+      "sha256": "a91d733bcb9f413a72214c1ee5770baf37e3da4e3929ea64e15e1f93395c4b05"
     },
     {
       "file": "tools/rss-feed-reader/index.html",
       "url": "https://data.chimeramind.com/tools/rss-feed-reader/",
-      "sha256": "b11c0035ca9379a69cbed17876bf0ee2608cdebb4d9e860f0340f394b844d344"
+      "sha256": "f076f6b61026ef0a94563edad62170151620a13c6e559156501b970dbc12c355"
     },
     {
       "file": "tools/google-patents-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/google-patents-scraper/",
-      "sha256": "49e80ecb2dd8ea3f69f397e26cb703b86a2e20fa44b2cd7d91d437ee0df90db3"
+      "sha256": "03e560cb9bf4b07061328550594c19b4276c7b1b6af7bfca593b535aefe77597"
     },
     {
       "file": "tools/polovniautomobili-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/polovniautomobili-scraper/",
-      "sha256": "d3df4e643a2784f7eae9464f82662c2c14db952d93d3787ebe614a616be35588"
+      "sha256": "a480431a0c40572a56c2ee3b33ae5c8aba6457ed1300ee52bbc0a7aaf34bf0ca"
     },
     {
       "file": "tools/doda-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/doda-jobs-scraper/",
-      "sha256": "1acb529e922aeeb1edd0282e4840f72d5e80ef7066f1e4596c85fa0a56acbc38"
+      "sha256": "1ab03be9835d10ab5ef52c5dec9549633380d2b35d1a5f3a7673ca9de3df9283"
     },
     {
       "file": "tools/infostud-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/infostud-jobs-scraper/",
-      "sha256": "93239dc84e0858cc8ad7fd7ada7472e76548d6e20481468ded14a11b84fdd464"
+      "sha256": "6d7272a44527590001e890f61e58087d7a077a43737451ce75c249f1015e1d61"
     },
     {
       "file": "tools/carwow-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/carwow-scraper/",
-      "sha256": "22a8d7078251061baada7c07d286da88793cd8e42b78ffa6223c6dd40952d852"
+      "sha256": "63555bfa5d31a35b9bc9b539b878099c0331eecf72b2a4a98b57cc40c0a8f849"
     },
     {
       "file": "tools/cardekho-used-cars-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/cardekho-used-cars-scraper/",
-      "sha256": "8c46ed4c536ec03544c19bdbe3265b8811588dd236e131e5f7da9a0ae1b033e0"
+      "sha256": "d0004400e187f93ed7321e71dc4dbdcff1a8e683a7486801121bca081882ddc3"
     },
     {
       "file": "tools/ruten-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/ruten-scraper/",
-      "sha256": "7f7500d2a40dc0d7efd4041876cfe99e57081783b1de1213e5a837f379f2a88a"
+      "sha256": "90a5d9fdaa128fabd284c6bd5489f9075e7985fdd0c753ffc6645f9b5240b7e8"
     },
     {
       "file": "tools/hellowork-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/hellowork-jobs-scraper/",
-      "sha256": "7b0f20d7ba2230c2eba2e23fd57ba58a030afd62c4b026516def8c5cc03c61bc"
+      "sha256": "c2d4318abc53d9cbf45d9da4a88600af629a13b789b80794d54368950901cf62"
     },
     {
       "file": "tools/package-health-checker/index.html",
       "url": "https://data.chimeramind.com/tools/package-health-checker/",
-      "sha256": "67d74f1b774cd7720b1f0bd0080d6446876e55084aabfefd620a004334857ca6"
+      "sha256": "280b1985ec634ecb1da537cee43a0dfc6711a1fe10d62a9ccf128ad496003ebf"
     },
     {
       "file": "tools/mynavi-tenshoku-jobs-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/mynavi-tenshoku-jobs-scraper/",
-      "sha256": "4fdd77b3522a065efc7793c71a3fbee83de50b4be18af87e8b11e6719ff7c2d5"
+      "sha256": "e3c9aed237e52f81e5b4cd6de6f58e1747df9698229135d7c63193a1ef697704"
     },
     {
       "file": "tools/autohero-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/autohero-scraper/",
-      "sha256": "b9329a802dec2d905d8b5d82eeb91618f237cac2b0ad90edb130791c8eb27066"
+      "sha256": "428181ea557a417db86582ed5152b6ef59db4f40bc705618e4a1947366131018"
     },
     {
       "file": "tools/carsensor-used-cars-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/carsensor-used-cars-scraper/",
-      "sha256": "54d45a20a5bba4549851e880c0e8c30185a245bb6fbb477e00d95778df6b7248"
+      "sha256": "8db4125cd62356d41d2e47536781f1aa8c6ae707d3c8a3780258beb7751f1194"
     },
     {
       "file": "tools/taiwan-8891-cars-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/taiwan-8891-cars-scraper/",
-      "sha256": "f3bde34e1f8b4cb7bddc9faead77eb82a95deabdcdd0415cf87c18fac0605ae5"
+      "sha256": "bf3d7f7a8ed02595b2151e9135f93657efd7c70edd77af4251cd796a52493a97"
     },
     {
       "file": "tools/crossref-doi-lookup/index.html",
       "url": "https://data.chimeramind.com/tools/crossref-doi-lookup/",
-      "sha256": "da30834c445510a5d2d89c743cfae2f24fcd86ef75d58b4e08fa9b2449da1f9e"
+      "sha256": "70d9b227bc7644813172ec816fb36f6a3cd535f8871ba9143eb14ebe24af02c1"
     },
     {
       "file": "tools/reddit-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/reddit-scraper/",
-      "sha256": "a9e6c3ab5239aaa8d98fe84b9a1d44eae69c18c401f7854e95263ce406e6c184"
+      "sha256": "25af4ee1c9a26c4fd84c4f2c9beb885b9ff6556bd05965ddc026aa31b6da6394"
     },
     {
       "file": "workflows/news-monitor/index.html",
       "url": "https://data.chimeramind.com/workflows/news-monitor/",
-      "sha256": "a62bacfbc65e6cb3c55afc7daee27a54b713e318443bfb0e4c7be8d42a8c0ba3"
+      "sha256": "8c207f6ab48d4e9886cb7082a2960d82b0c697d962215d05bf02feb324e2ab6f"
     },
     {
       "file": "workflows/lead/index.html",
       "url": "https://data.chimeramind.com/workflows/lead/",
-      "sha256": "5b05faf6564258030c9379e8f2dcabbf141e5cb50ebe27a8dd63202c66f117c3"
+      "sha256": "6d5b1beeceafe4a3afb8a6c7b17547996471b296a56828e77c229d333a9c47da"
     },
     {
       "file": "workflows/rag/index.html",
       "url": "https://data.chimeramind.com/workflows/rag/",
-      "sha256": "c6389b58ee12586607c3806f80ae56bf6664e8278c391af7e3cd055c2c73f676"
+      "sha256": "a8521169f408de1e03da2ca991b35667ff5102f9beeafb6262142cac611453ab"
     },
     {
       "file": "workflows/seo/index.html",
       "url": "https://data.chimeramind.com/workflows/seo/",
-      "sha256": "b094b4bd3573d63a1b9a8be17fb267b092b74b914d553a3e940db92461bdee27"
+      "sha256": "0b344a26ac21eb18670ef723325e5e0df898f3767a2e7bb80c2e4745ef460006"
     },
     {
       "file": "workflows/youtube/index.html",
       "url": "https://data.chimeramind.com/workflows/youtube/",
-      "sha256": "2a06e3649141fb3de6a192c4249af0cf8610bce9a70f24439f83b69f2ebce871"
+      "sha256": "866ce84c32fff76f7fdd9e5df65195e5e2aa0834138e886118ececaaf5b482fb"
     },
     {
       "file": "workflows/hiring/index.html",
       "url": "https://data.chimeramind.com/workflows/hiring/",
-      "sha256": "3775fd51562234682971b3c4a1e874b0756802a7272197f3e6e1f54af33f7129"
+      "sha256": "3c52e9cc357f50592c20a9ddc5848e265760785cf9f85705318484b25f1b49f2"
     },
     {
       "file": "workflows/index.html",
       "url": "https://data.chimeramind.com/workflows/",
-      "sha256": "e07b53590be72f03c1d6c771dc45c037ef6f3eb0c27765fbab2a5d7bce911d9b"
+      "sha256": "9af4fd8cd91b591f1aa3d9837e319bf769cef13e706fe3ca6f94cfc17e39c0be"
     }
   ]
 }

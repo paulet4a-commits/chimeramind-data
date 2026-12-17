@@ -1,5 +1,5 @@
 {
   "from": "JFK",
   "to": "LHR; CDG",
-  "departureDates": "2026-11-12"
+  "departureDates": "+30 days"
 }
