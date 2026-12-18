@@ -84,7 +84,7 @@ const cta = (actor, context) =>
 
 /** Markdown body → { html, faq: [{q, a}] }. FAQ = the "## FAQ" section's "### question" blocks. */
 export function renderGuide(body, actor, sample, context = {}) {
-    const filled = body
+    const filled = body.replace(/\r\n/g, '\n')
         .replace(/\{\{sample\}\}/g, () => `\n\n${sampleBlock(sample, context.now)}\n\n`)
         .replace(/\{\{code\}\}/g, () => `\n\n${codeTabs(actor)}\n\n`)
         .replace(/\{\{pricing\}\}/g, () => `\n\n${pricingTable(actor)}\n\n`)

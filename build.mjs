@@ -12,7 +12,7 @@ import { QUICKSTARTS, n8nStarter } from './src/quickstarts.mjs';
 import { newsMonitor } from './src/news-monitor.mjs';
 import { watchInputs } from './public/assets/news-monitor.mjs';
 import { comparisonFrame } from './src/export-comparison.mjs';
-import { firstRun } from './src/first-run.mjs';
+import { firstRun, serpIntro } from './src/first-run.mjs';
 import { linkedInSheet, columns as postColumns } from './src/linkedin-sheet.mjs';
 import { distributionManifest } from './src/distribution.mjs';
 import { agentAccess, agentIndex } from './src/agent-access.mjs';
@@ -161,7 +161,8 @@ for (const a of all) {
     write(`inputs/${a.name}.json`, JSON.stringify(a.prefill ?? {}, null, 2) + '\n');
     const guide = guideFor[a.name];
     const asked = Array.isArray(intents[a.name]) ? intents[a.name] : [];
-    const searched = asked.length ? `<p class="lede">Use it as a ${asked.map(esc).join(', ')}: one call returns structured rows you can export as JSON, CSV or Excel.</p>` : '';
+    const searched = a.name === 'google-search-scraper' ? serpIntro(sampleOf(a.name))
+        : asked.length ? `<p class="lede">Use it as a ${asked.map(esc).join(', ')}: one call returns structured rows you can export as JSON, CSV or Excel.</p>` : '';
     const body = `<div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / ${esc(a.title)}</div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">${esc(CAT_LABEL[a.categories[0]] ?? 'Data tool')}</div><h1>${esc(asked[0] ? `${asked[0]} — ${a.title.split(/ [(—–:]/)[0]}` : a.title)}</h1><p class="lede">${esc(a.description)}</p>${searched}${firstRun(a)}<p class="cta-row"><a class="btn" href="${esc(attributedUrl(a, { page: toolPath, placement: 'tool_primary' }))}">Open on Apify →</a></p>${guide ? `<p><a href="/guides/${guide.slug}/">Read the step-by-step guide</a></p>` : ''}</div></section><article class="prose"><h2>Pricing</h2>${pricingTable(a)}<h2>Sample output</h2>${sampleBlock(sampleOf(a.name))}<h2>Call from code</h2><p>Use the existing catalog input below as a starting point. Review the tool's input form on Apify before running it.</p>${codeTabs(a)}${agentAccess(a)}</article>${growthLinks(a)}</div>`;
     write(`tools/${a.name}/index.html`, page({ path: toolPath, title: asked[0] ? `${asked[0]} — ${a.title.split(/ [(—–:]/)[0]} | ${SITE.name}` : `${a.title} — API, output & pricing | ${SITE.name}`, description: asked[0] ? `${asked[0]}: ${a.description}` : a.description, nav: 'tools', actors, body, jsonLd: [{ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.title, description: a.description, applicationCategory: 'DeveloperApplication', operatingSystem: 'Web, API', url: `${SITE.origin}${toolPath}`, offers: { '@type': 'Offer', price: a.price.usd, priceCurrency: 'USD', description: `Catalog price per ${a.price.unit}` } }, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Tools', item: `${SITE.origin}/tools/` }, { '@type': 'ListItem', position: 2, name: a.title, item: `${SITE.origin}${toolPath}` }] }] }));
 }

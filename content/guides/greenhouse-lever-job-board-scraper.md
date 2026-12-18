@@ -1,14 +1,22 @@
 ---
-title: Greenhouse, Lever, Ashby and Workday Job Scraper — Company Hiring Data via Official APIs
-h1: Scrape company job boards on Greenhouse, Lever, Ashby, Workday and six more ATS
+title: Greenhouse, Lever and Ashby job scraper — Track open roles
+h1: Track new job postings on Greenhouse, Lever, Ashby and Workday
 short: Hiring Signals
 kicker: Jobs
 actor: hiring-signals
-description: Get every open job a company publishes on its applicant tracking system — or a one-row hiring summary with job counts, departments, locations and hiring velocity — from the boards' official public data.
-updated: 2026-10-03
+description: Export job listings or hiring summaries from ten applicant tracking systems. Compare daily snapshots and check for incomplete runs before marking a job closed.
+updated: 2026-12-18
 ---
 
-Most fast-growing companies don't post their jobs primarily on job sites — they publish them on their own careers page, which is almost always powered by an applicant tracking system (ATS) such as Greenhouse, Lever or Ashby. Those boards are the most complete and most current source of a company's open roles, and they are also one of the best public signals of where a company is growing. This guide shows how to read them for any list of companies, either as **one row per job** or as **one hiring summary per company**, for {{price}}.
+To track new roles, start with a company's public careers board and save a list of job IDs. To compare hiring across employers, request a summary for each board instead. Both modes use the same list of companies. The Free plan catalog rate is {{price}}, plus a run start fee.
+
+## Choose a board and an export
+
+| Goal | Input | What to save |
+|---|---|---|
+| Track openings on a known board | A board URL such as `https://jobs.lever.co/spotify` and `outputMode: "jobs"` | The board URL you supplied, each `jobId`, title and application link |
+| Compare hiring by department | A board URL and `outputMode: "companies"` | `boardUrl`, `totalJobs`, `jobsByDepartment` and `jobsPostedLast30Days` |
+| Find the right board | A company slug such as `stripe` in company mode | Check the employer behind each match before adding the URL to your watchlist |
 
 ## Supported job boards
 
@@ -18,9 +26,11 @@ You don't need to know which ATS a company uses. Give it a bare slug like `strip
 
 ## What you get
 
-In **One row per job** mode, each posting becomes a row. A real row from a recorded run:
+Look for `jobId` to identify a posting and `totalJobs` to identify a board summary. The saved example below comes from a past run. The code further down uses the catalog input, which can select a different mode.
 
 {{sample}}
+
+In **One row per job** mode, each posting has these fields.
 
 | Field | Meaning |
 |---|---|
@@ -37,7 +47,7 @@ In **One row per company** mode, each company becomes a summary: `totalJobs`, `r
 
 1. Open the tool and add companies to **Companies**: bare slugs (`stripe`), board URLs (`https://jobs.lever.co/spotify`) or a mix.
 2. Choose **Output mode**: *One row per job* for job aggregators and recruiters, *One row per company* for sales intelligence and competitor tracking.
-3. Leave **Max jobs per company** at 200 (it caps cost in job mode and is ignored in company mode, where the summary always counts the whole board).
+3. Set **Max jobs per company** to cover the board you plan to track. The default of 200 keeps the newest postings per board in job mode. Company summaries ignore this setting.
 4. Turn on **Include job descriptions** only if you need the full text, then click **Start** and export.
 
 {{cta}}
@@ -49,10 +59,12 @@ In **One row per company** mode, each company becomes a summary: `totalJobs`, `r
 ## Recipes
 
 ### Sales: find accounts that are scaling right now
-Put your target-account list in **Companies**, choose *One row per company* and sort by `jobsPostedLast30Days`. A company with `hiringVelocity: high` and twenty new engineering roles is building something and has budget; `jobsByDepartment` tells you which team to talk to. Re-run monthly to catch accounts as they accelerate.
+Choose *One row per company* and sort by `jobsPostedLast30Days`. Check `jobsByDepartment` to see where openings are concentrated. Compare the same boards each month before drawing conclusions about changes in hiring.
 
 ### Track competitors' hiring every day
-Schedule a daily run in job mode for your competitors' boards and compare `jobId` values with the previous run: new IDs are new roles, missing IDs are closed ones. A sudden cluster of roles in a new city or a new department often shows a strategy move months before any announcement.
+1. Save the first complete export as your baseline. Schedule the same board URLs daily in job mode.
+2. Check the run’s `OUTPUT.partial`, `failedCompanies`, `companiesNotRun` and `ERRORS` before comparing exports. Keep the last complete snapshot for any board that failed, was skipped or reached the job limit.
+3. Match postings by the pair **board URL and job ID**. New pairs are newly observed listings. A missing pair is a candidate for review. Confirm it on the employer’s board before sending a closure alert.
 
 ### Build a niche job board
 Collect slugs of companies in your niche (climate tech, Rust shops, remote-first startups), run job mode with descriptions on, and filter on `isRemote` or `department`. Every row links to the original `url`, so applicants go straight to the employer's own page.
@@ -61,7 +73,7 @@ Collect slugs of companies in your niche (climate tech, Rust shops, remote-first
 
 {{pricing}}
 
-Most boards answer with all their jobs in a single request (SmartRecruiters and Workday paginate internally for very large boards), and you pay one result per job row or per company summary. Company mode is the cheap way to scan a large list: one row per company regardless of how many jobs it has. Set **Maximum cost per run** and the tool trims its work to fit.
+Job mode bills each saved posting. Company mode bills each matched board summary, including zero-job summaries. A slug can match multiple boards. Use a specific board URL to narrow the run and set **Maximum cost per run** before starting.
 
 ## How it compares
 
@@ -75,10 +87,10 @@ Most boards answer with all their jobs in a single request (SmartRecruiters and 
 ## FAQ
 
 ### Which ATS platforms are not supported?
-Boards on SuccessFactors, iCIMS, JazzHR or Taleo aren't covered. For those, the row comes back with an `error` saying which boards were checked.
+Boards on SuccessFactors, iCIMS, JazzHR or Taleo aren't covered. Check the run’s ERRORS record for unmatched inputs.
 
 ### Why does a company show zero jobs?
-Its board exists but has nothing published right now. You still get a row, with `error: "No open jobs found"`, so you can tell an empty board from a missing one.
+NO_OPEN_JOBS indicates a readable board with no published openings. Job mode returns no postings for that board. Company mode bills a zero-job summary. SOURCE_UNAVAILABLE means the board could not be read, so keep the previous snapshot and try again later.
 
 ### Are salaries included?
 Only where the board publishes them — in practice Ashby's compensation data and occasionally Recruitee. All other boards return empty salary fields.
@@ -90,4 +102,4 @@ Their public list endpoints carry job metadata only; the description sits behind
 No. It reads job listings that companies publish for candidates. You remain responsible for following each board's terms and the law where you operate.
 
 ### Can I run it on a schedule?
-Yes. Schedule it daily in Apify and compare `jobId` values between runs to detect new and closed roles.
+Yes. Compare complete daily exports using each board URL and job ID. Verify missing listings with the employer before marking a role closed.

@@ -1,5 +1,24 @@
 import {esc} from './render.mjs';
 import {QUICKSTARTS} from './quickstarts.mjs';
+import {sampleStatus} from './freshness.mjs';
+
+export function serpIntro(sample, now = Date.now()) {
+    const {status} = sampleStatus(sample, now);
+    const row = sample?.items?.[0];
+    const listings = row?.organicResults;
+    let example = '';
+    if (['archived', 'recorded'].includes(status) && Array.isArray(listings)
+        && listings.length && Number.isInteger(row.organicCount) && row.organicCount >= listings.length) {
+        const links = listings.filter(item => /^https?:\/\//i.test(item?.url)).length;
+        example = `<p><strong>${status === 'archived' ? 'Archived' : 'Recorded'} example · ${esc(sample.finishedAt.slice(0, 10))}</strong>
+For “${esc(row.query)}”, the page reported ${row.organicCount} organic listings. The JSON example below shows ${listings.length} of them, including ${links} with a destination URL.</p>`;
+    }
+    return `<p>Each accepted search page counts as one result for billing. A confirmed empty page counts too. Check the start fee in the pricing table.</p>
+<details><summary>How to export one row per organic ranking</summary>
+${example}
+<p>Download the JSON dataset. For each page, expand <code>organicResults</code> and keep <code>query</code>, <code>countryCode</code>, <code>languageCode</code> and <code>page</code> alongside each listing’s <code>position</code>, <code>title</code> and <code>url</code>. Keep missing URLs in a ranking report and skip them when building a crawl list.</p>
+<p>Before comparing dates, check <code>OUTPUT.partial</code> and match the search settings. A missing page can leave gaps in a ranking report.</p></details>`;
+}
 
 // Prefer the reviewed, bounded recipe. A catalog prefill is only an editable example.
 export function firstRun(actor) {
