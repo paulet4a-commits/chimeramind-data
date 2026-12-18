@@ -10,6 +10,7 @@ import { esc, money, parseFrontmatter, renderGuide, sampleBlock, pricingTable, c
 import { WORKFLOWS, relatedActors, attributedUrl } from './src/growth.mjs';
 import { validateData, hash } from './src/quality.mjs';
 import { QUICKSTARTS, n8nStarter } from './src/quickstarts.mjs';
+import { newsInput, newsBriefWorkflow } from './src/news-brief.mjs';
 import { newsMonitor } from './src/news-monitor.mjs';
 import { watchInputs } from './public/assets/news-monitor.mjs';
 import { comparisonFrame } from './src/export-comparison.mjs';
@@ -119,6 +120,8 @@ ${homeExamples(active, sampleOf)}
 write('index.html', page({ path: '/', hasExamples:true, title: `Web scraping examples and Apify costs | ${SITE.name}`, description: 'Inspect recorded scraper output and estimate event fees. Compare two exports locally for changes to Lazada prices, LinkedIn posts or website content.', body: home, actors, jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.origin }] }));
 
 // Intent-specific pages provide a stable path for acquisition measurement.
+write('templates/google-news-brief.n8n.json', JSON.stringify(newsBriefWorkflow(), null, 2) + '\n');
+write('templates/google-news-topics.json', JSON.stringify(newsInput, null, 2) + '\n');
 write('templates/linkedin-posts-to-sheets.n8n.json', JSON.stringify(linkedInSheet(), null, 2) + '\n');
 write('templates/linkedin-posts-headers.csv', postColumns.join(',') + '\r\n');
 for (const r of QUICKSTARTS) {
@@ -188,6 +191,7 @@ write('404.html', page({ path: '/404.html', title: `Not found | ${SITE.name}`, d
 // Only report an editorial date when the source provides one.
 const editorialDates = new Map(guides.filter(g => /^\d{4}-\d{2}-\d{2}$/.test(g.meta.updated)).map(g => [`/guides/${g.slug}/`,g.meta.updated]));
 editorialDates.set('/',edited);
+editorialDates.set('/workflows/news-monitor/','2026-12-18');
 for (const slug of Object.keys(notes)) if (active[slug]) editorialDates.set(`/tools/${slug}/`,edited);
 const urls = renderedPages.map(p => new URL(p.url).pathname);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE.origin}${u}</loc>${editorialDates.has(u) ? `<lastmod>${editorialDates.get(u)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);

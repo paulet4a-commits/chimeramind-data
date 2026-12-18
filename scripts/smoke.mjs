@@ -24,7 +24,7 @@ try {
     assert.equal(sitemap.trim(), fs.readFileSync(new URL('../dist/sitemap.xml', import.meta.url), 'utf8').trim(), 'Published sitemap differs from tested build');
     const remoteManifest = await (await get('/build-manifest.json')).json();
     assert.deepEqual(remoteManifest, manifest, 'Published build identity differs');
-    const paths = live ? ['/', '/tools/', '/guides/google-maps-scraper/', '/tools/google-maps-scraper/', '/tools/website-to-markdown/', '/tools/email-validator/', '/tools/market-quotes/', '/workflows/lead/', '/workflows/rag/', '/workflows/seo/', '/workflows/hiring/'] : manifest.pages.map(p => new URL(p.url).pathname);
+    const paths = live ? ['/', '/tools/', '/guides/google-maps-scraper/', '/tools/google-maps-scraper/', '/tools/website-to-markdown/', '/tools/email-validator/', '/tools/market-quotes/', '/workflows/lead/', '/workflows/rag/', '/workflows/seo/', '/workflows/hiring/', '/workflows/news-monitor/'] : manifest.pages.map(p => new URL(p.url).pathname);
     for (const p of paths) {
         const html = await (await get(p)).text();
         assert.ok(html.includes(`<link rel="canonical" href="https://data.chimeramind.com${p}">`), `Canonical wrong at ${p}`);
@@ -32,6 +32,10 @@ try {
         assert.match(html, /<title>[^<]+<\/title>/);
     }
     for (const p of ['/assets/site.css', '/assets/sample-status.js', '/assets/freshness.mjs', '/robots.txt', '/ddd237ba41bcd5c98c520e1914d9ffdc.txt']) await get(p);
+    for (const path of ['/templates/google-news-brief.n8n.json','/templates/google-news-topics.json','/assets/topic-brief.mjs']) {
+        const served = await (await get(path)).text();
+        assert.equal(served.replaceAll('\r\n','\n'), fs.readFileSync(new URL('../dist'+path, import.meta.url),'utf8').replaceAll('\r\n','\n'), 'Stale news asset: ' + path);
+    }
     const missing = await fetch(`${origin}/__growth-v2-missing/`);
     assert.equal(missing.status, 404, 'Missing route must return HTTP 404');
     console.log(`${live ? 'Live' : 'Local HTTP'} smoke passed: ${paths.length} pages, sitemap, build identity, assets, key and 404.`, result);

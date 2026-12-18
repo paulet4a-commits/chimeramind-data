@@ -47,7 +47,7 @@ test('two price cards use catalog tiers and attributed Store links with static d
     const workflow = WORKFLOWS.find(w => w.slug === 'news-monitor');
     assert.deepEqual(workflow.actors, ['google-news-scraper', 'press-release-monitor']);
     for (const name of workflow.actors) assert.ok(html.includes('source_actor=' + name));
-    assert.equal(html.match(/source_page=%2Fworkflows%2Fnews-monitor%2F/g).length,2);
+    assert.equal(html.match(/source_page=%2Fworkflows%2Fnews-monitor%2F/g).length,3);
     assert.equal(html.match(/href="\/templates\/monitor-\w+\.json"/g).length,2);
     assert.ok(html.includes('/assets/news-monitor.mjs'));
 });

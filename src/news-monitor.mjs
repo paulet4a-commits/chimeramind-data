@@ -1,7 +1,10 @@
+import { usd } from '../public/assets/event-budget.mjs';
 import { esc, money } from './render.mjs';
 import { attributedUrl } from './growth.mjs';
 
 export function newsMonitor(actors) {
+    const briefActor = actors['google-news-scraper'];
+    const liveUrl = attributedUrl(briefActor, {page:'/workflows/news-monitor/', placement:'brief_open', campaign:'news_brief_20261218'});
     const data = [
         ['news', 'google-news-scraper', 'Google News', 'Up to 20 articles from the past day. Google handles the search. Publisher links are best effort.'],
         ['releases', 'press-release-monitor', 'Press releases', 'Up to 10 releases per wire from PR Newswire and GlobeNewswire. Matches the phrase in the title or summary.'],
@@ -18,7 +21,33 @@ export function newsMonitor(actors) {
         </section>`;
     }).join('');
     return `<article class="prose monitor">
-    <h2>1. Choose a topic</h2>
+    <section class="card" aria-labelledby="brief-title">
+        <div class="kicker">Google News · n8n</div>
+        <h2 id="brief-title" style="margin:0;font-size:clamp(24px,3vw,32px)">One headline, every matching topic</h2>
+        <p>A battery story can match three searches. Keep its headline once and see all three labels. Try a free preview here or <a href="#combine-feeds">combine news with press releases</a>.</p>
+        <div><a class="btn" download href="/templates/google-news-brief.n8n.json">Download n8n workflow ↓</a></div>
+        <p>Import the JSON into n8n. Leave <code>liveMode</code> off to use the fictional examples. The final node returns a plain-text brief, topic counts and article rows. Nothing is sent by email.</p>
+        <details open style="min-width:0">
+            <summary>Preview a brief on this device</summary>
+            <p role="status" id="brief-count"></p>
+            <pre id="brief-text" style="white-space:pre-wrap;overflow-wrap:anywhere;max-height:18rem" tabindex="0" aria-label="Plain text briefing"></pre>
+            <label>Try a Google News dataset export (JSON, up to 5 MiB)<input type="file" id="brief-input" accept="application/json,.json"></label>
+            <p><a id="brief-download" hidden download="topic-brief.txt">Save brief as text</a> &nbsp; <button type="button" class="btn" id="brief-reset">Reset example</button></p>
+            <p>Files stay in this browser. Matching uses the feed ID. Different IDs can refer to the same event.</p>
+            <noscript>Enable JavaScript for the local preview. Both JSON downloads work without it.</noscript>
+        </details>
+        <details>
+            <summary>Use live Google News data</summary>
+            <ol>
+                <li>For a manual run, download the <a href="/templates/google-news-topics.json" download>multi-topic Actor input</a> and open <a href="${esc(liveUrl)}" target="_blank" rel="noopener">Google News on Apify ↗</a>. For n8n, configure an Apify Header Auth credential in the HTTP node instead.</li>
+                <li>Edit the three searches and pick a unique <code>monitorStoreName</code>. Keep <code>includeMatchedQueries</code> on. Reuse the name for the same watchlist to skip articles still in its history.</li>
+                <li>Review charges before enabling live mode. The example requests up to 10 results per search and 20 in total. At the current Free plan rate, 20 saved articles cost ${usd(briefActor.price.tiers.FREE * 20)} plus start fees. A start can be billed even if no articles are saved.</li>
+                <li>For the browser preview, export all dataset fields as a JSON array. Check run status and coverage before interpreting an empty result or retrying a timeout. Reopen the original dataset to recover a missed briefing.</li>
+            </ol>
+        </details>
+    </section>
+    <script type="module" src="/assets/topic-brief.mjs"></script>
+    <h2 id="combine-feeds">1. Choose a topic</h2>
     <p>Use a plain keyword or company name. Each Actor gets a separate named store in your Apify account to remember what it has delivered. Use a fresh name for each new topic.</p>
     <div class="grid">
         <label>Keyword or phrase<input id="topic" value="acquisition" maxlength="100" autocomplete="off"></label>
