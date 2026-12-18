@@ -26,7 +26,7 @@ function ticker(actors) {
     return `<div class="ticker" aria-hidden="true"><div class="track">${items}${items}</div></div>`;
 }
 
-export function page({ path, title, description, body, actors, jsonLd = [], ogType = 'website', nav = '', noindex = false }) {
+export function page({ path, title, description, body, actors, jsonLd = [], ogType = 'website', nav = '', showTicker = true, noindex = false }) {
     const url = `${SITE.origin}${path}`;
     const cover = /youtube/.test(path) ? 'youtube' : /css-selector|website-fields/.test(path) ? 'website-fields' : path.startsWith('/workflows/') ? 'workflows' : 'catalog';
     const ld = jsonLd.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n');
@@ -72,7 +72,7 @@ ${beacon}
 <a class="brand" href="/"><span class="dot"></span>ChimeraMiND <b>Data</b></a>
 <nav class="top"><a href="/#market-data"${cur('market')}>Market data</a><a href="/guides/"${cur('guides')}>Guides</a><a href="/tools/"${cur('tools')}>All tools</a><a href="/workflows/"${cur('workflows')}>Workflows</a><a class="hide-sm" href="https://chimeramind.com">ChimeraMiND ↗</a></nav>
 </div></header>
-${ticker(actors)}
+${showTicker ? ticker(actors) : ''}
 ${body}
 <footer class="site"><div class="wrap">
 <div>© ${new Date().getUTCFullYear()} ChimeraMiND · Tools run on the <a href="${esc(attributedUrl({ url: 'https://apify.com/webdatatools', name: 'catalog' }, { page: path, placement: 'footer' }))}">Apify platform</a> under the webdatatools account.</div>

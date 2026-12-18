@@ -1,6 +1,7 @@
 // Builds dist/: home, guides, one landing per locked tool, workflows, sitemap, robots, CNAME.
 // Inputs: content/guides/*.md (authored), data/actors.json + data/samples/*.json (from fetch-data.mjs).
 // Usage: node build.mjs
+import { notes, edited, lesson, eventBudget, homeExamples } from './src/field-notes.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -96,19 +97,26 @@ const card = (a, i = 0, preferGuide = false) => {
 const all = Object.values(actors).sort((x, y) => y.runs - x.runs);
 const active = Object.fromEntries(all.filter(a => !a.deprecated).map(a => [a.name,a]));
 const market = all.filter((a) => MARKET.has(a.name));
-const cheapest = Math.min(...all.filter((a) => a.price).map((a) => a.price.usd));
+
 
 // ---- home
 const startCards = QUICKSTARTS.map(r => `<a class="card" href="/start/${r.slug}/"><h3>${esc(r.title)}</h3><p>${esc(r.description)}</p><div class="meta"><span>Small input · output checks</span><span>Get started →</span></div></a>`).join('');
-const home = `<div class="wrap"><section class="hero"><div><div class="kicker">ChimeraMiND · Data desk</div>
-<h1>Track changes in <em>company posts, prices and pages</em>.</h1>
-<p class="lede">Choose a small example, check the first result and reuse the input in n8n or Make. Explore ${Object.keys(active).length} tools for web, market and company data.</p><p class="cta-row"><a class="btn" href="#start">Choose a starting point →</a> <a href="/tools/">Browse all tools</a></p></div>
-<div class="stat-board"><div><b>${Object.keys(active).length}</b><span>catalog tools</span></div><div><b>API</b><span>REST · MCP · no-code</span></div><div><b>${money(cheapest)}</b><span>from, per 1k results</span></div><div><b>$0</b><span>to start · $5 free credit</span></div></div></section>
+const home = `<div class="wrap"><section class="hero desk-hero"><div><div class="kicker">ChimeraMiND · Data desk</div>
+<h1>See what a scraper <em>actually returns</em></h1>
+<p class="lede">Inspect saved results, check the fields you need and estimate Apify fees before your first run. Browse ${Object.keys(active).length} tools for search, jobs, social media and websites.</p>
+<p class="cta-row"><a class="btn" href="#examples">Explore real examples ↓</a> <a href="/tools/">Browse all tools</a></p></div>
+<aside class="desk-feature"><div class="kicker">Free browser tools</div><h2>What changed between two exports?</h2>
+<p>Compare files on your device. Choose the field you want to track.</p>
+<a href="/start/lazada-price-tracker/#compare">Lazada prices <span>by item ID →</span></a>
+<a href="/start/linkedin-company-posts/#compare">LinkedIn reactions <span>by post ID →</span></a>
+<a href="/start/website-to-markdown/#compare">Markdown changes <span>by URL →</span></a>
+</aside></section>
+${homeExamples(active, sampleOf)}
 <section class="block" id="start"><div class="block-head"><h2>Get your first useful result</h2><p>Ready-to-copy input, limits and a checklist before you scale.</p></div><div class="grid">${startCards}</div></section>
 <section class="block" id="market-data"><div class="block-head"><h2>Market data</h2><p>Stocks, crypto and FX — public sources, no API key.</p></div><div class="grid">${market.map(card).join('')}</div></section>
 <section class="block"><div class="block-head"><h2>Guides</h2><p>Step-by-step, with dated output and catalog pricing.</p></div><div class="grid">${guides.map((g, i) => card(g.actor, i, true)).join('')}</div></section>
 <section class="block"><div class="block-head"><h2>Most used tools</h2><p><a href="/tools/">See all ${Object.keys(active).length} →</a></p></div><div class="grid">${Object.values(active).slice(0, 9).map(card).join('')}</div></section></div>`;
-write('index.html', page({ path: '/', title: `${SITE.name} — ${SITE.tagline}`, description: 'Monitor LinkedIn posts, Markdown pages, Lazada prices and Taipei rentals with Apify, n8n and Make. Small starter inputs, output checks and transparent event pricing.', body: home, actors, jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.origin }] }));
+write('index.html', page({ path: '/', showTicker:false, title: `Web scraping examples and Apify costs | ${SITE.name}`, description: 'Inspect recorded scraper output and estimate event fees. Compare two exports locally for changes to Lazada prices, LinkedIn posts or website content.', body: home, actors, jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.origin }] }));
 
 // Intent-specific pages provide a stable path for acquisition measurement.
 write('templates/linkedin-posts-to-sheets.n8n.json', JSON.stringify(linkedInSheet(), null, 2) + '\n');
@@ -161,10 +169,11 @@ for (const a of all) {
     write(`inputs/${a.name}.json`, JSON.stringify(a.prefill ?? {}, null, 2) + '\n');
     const guide = guideFor[a.name];
     const asked = Array.isArray(intents[a.name]) ? intents[a.name] : [];
+    const note = notes[a.name];
     const searched = a.name === 'google-search-scraper' ? serpIntro(sampleOf(a.name))
         : asked.length ? `<p class="lede">Use it as a ${asked.map(esc).join(', ')}: one call returns structured rows you can export as JSON, CSV or Excel.</p>` : '';
-    const body = `<div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / ${esc(a.title)}</div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">${esc(CAT_LABEL[a.categories[0]] ?? 'Data tool')}</div><h1>${esc(asked[0] ? `${asked[0]} — ${a.title.split(/ [(—–:]/)[0]}` : a.title)}</h1><p class="lede">${esc(a.description)}</p>${searched}${firstRun(a)}<p class="cta-row"><a class="btn" href="${esc(attributedUrl(a, { page: toolPath, placement: 'tool_primary' }))}">Open on Apify →</a></p>${guide ? `<p><a href="/guides/${guide.slug}/">Read the step-by-step guide</a></p>` : ''}</div></section><article class="prose"><h2>Pricing</h2>${pricingTable(a)}<h2>Sample output</h2>${sampleBlock(sampleOf(a.name))}<h2>Call from code</h2><p>Use the existing catalog input below as a starting point. Review the tool's input form on Apify before running it.</p>${codeTabs(a)}${agentAccess(a)}</article>${growthLinks(a)}</div>`;
-    write(`tools/${a.name}/index.html`, page({ path: toolPath, title: asked[0] ? `${asked[0]} — ${a.title.split(/ [(—–:]/)[0]} | ${SITE.name}` : `${a.title} — API, output & pricing | ${SITE.name}`, description: asked[0] ? `${asked[0]}: ${a.description}` : a.description, nav: 'tools', actors, body, jsonLd: [{ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.title, description: a.description, applicationCategory: 'DeveloperApplication', operatingSystem: 'Web, API', url: `${SITE.origin}${toolPath}`, offers: { '@type': 'Offer', price: a.price.usd, priceCurrency: 'USD', description: `Catalog price per ${a.price.unit}` } }, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Tools', item: `${SITE.origin}/tools/` }, { '@type': 'ListItem', position: 2, name: a.title, item: `${SITE.origin}${toolPath}` }] }] }));
+    const body = `<div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/tools/">Tools</a> / ${esc(a.title)}</div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">${esc(CAT_LABEL[a.categories[0]] ?? 'Data tool')}</div><h1>${esc(note?.title ?? (asked[0] ? `${asked[0]} — ${a.title.split(/ [(—–:]/)[0]}` : a.title))}</h1><p class="lede">${esc(note?.intro ?? a.description)}</p>${note ? `<p class="cta-row"><a href="#fees">Estimate fees ↓</a> · <a href="#sample">View sample JSON ↓</a></p>${lesson(a,sampleOf(a.name))}` : ""}${!note || a.name==="google-search-scraper" ? searched : ""}${firstRun(a)}<p class="cta-row"><a class="btn" href="${esc(attributedUrl(a, { page: toolPath, placement: 'tool_primary' }))}">Open on Apify →</a></p>${guide ? `<p><a href="/guides/${guide.slug}/">Read the step-by-step guide</a></p>` : ''}</div></section><article class="prose">${note?`<div id="fees">${eventBudget(a)}</div>`:""}<h2>Pricing</h2>${pricingTable(a)}<h2 id="sample">Sample output</h2>${sampleBlock(sampleOf(a.name))}<h2>Call from code</h2><p>Use the existing catalog input below as a starting point. Review the tool's input form on Apify before running it.</p>${codeTabs(a)}${agentAccess(a)}${note?`<p><a href="/tools/${note.next}/">${esc(notes[note.next].title)} →</a> · <a href="/#examples">All examples</a></p>`:""}</article>${growthLinks(a)}</div>`;
+    write(`tools/${a.name}/index.html`, page({ path: toolPath, showTicker: !note, title: note ? `${note.title} | ${SITE.name}` : asked[0] ? `${asked[0]} — ${a.title.split(/ [(—–:]/)[0]} | ${SITE.name}` : `${a.title} — API, output & pricing | ${SITE.name}`, description: note ? note.intro : asked[0] ? `${asked[0]}: ${a.description}` : a.description, nav: 'tools', actors, body, jsonLd: [{ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.title, description: a.description, applicationCategory: 'DeveloperApplication', operatingSystem: 'Web, API', url: `${SITE.origin}${toolPath}`, offers: { '@type': 'Offer', price: a.price.usd, priceCurrency: 'USD', description: `Catalog price per ${a.price.unit}` } }, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Tools', item: `${SITE.origin}/tools/` }, { '@type': 'ListItem', position: 2, name: a.title, item: `${SITE.origin}${toolPath}` }] }] }));
 }
 for (const [key, input] of Object.entries(watchInputs('acquisition', 'acquisition-watch'))) {
     write(`templates/monitor-${key}.json`, JSON.stringify(input, null, 2) + '\n');
@@ -178,6 +187,8 @@ write('workflows/index.html', page({ path: '/workflows/', title: `News, leads, R
 write('404.html', page({ path: '/404.html', title: `Not found | ${SITE.name}`, description: 'Page not found.', actors, noindex: true, body: '<div class="wrap"><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">404</div><h1>That page moved or never existed.</h1><p class="lede"><a href="/guides/">Browse the guides</a> or <a href="/tools/">all tools</a>.</p></div></section></div>' }));
 // Only report an editorial date when the source provides one.
 const editorialDates = new Map(guides.filter(g => /^\d{4}-\d{2}-\d{2}$/.test(g.meta.updated)).map(g => [`/guides/${g.slug}/`,g.meta.updated]));
+editorialDates.set('/',edited);
+for (const slug of Object.keys(notes)) if (active[slug]) editorialDates.set(`/tools/${slug}/`,edited);
 const urls = renderedPages.map(p => new URL(p.url).pathname);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${SITE.origin}${u}</loc>${editorialDates.has(u) ? `<lastmod>${editorialDates.get(u)}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE.origin}/sitemap.xml\n`);
