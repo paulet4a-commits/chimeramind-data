@@ -187,6 +187,7 @@ footer.site a { color: var(--ink-2); }
 .monitor a[id]:not([href]) { color: var(--ink-3); text-decoration: none; }
 
 /* Field notes use the catalog's existing type and light/dark palette. */
+.desk-hero .cta-row { display:flex; flex-wrap:wrap; align-items:center; gap:14px; }
 .desk-hero { align-items: center; padding-block: clamp(32px,5vw,64px); }
 .desk-feature, .field-note, .budget-box {
     background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--signal);
@@ -219,7 +220,6 @@ footer.site a { color: var(--ink-2); }
 .field-facts dd { margin:6px 0 0; font:500 clamp(16px,1.6vw,22px) var(--mono); color:var(--signal-ink); }
 .budget-inputs { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr)); gap:16px; }
 .budget-inputs label { display:flex; flex-direction:column; font-weight:600; gap:6px; }
-.budget-inputs label::first-letter { text-transform:uppercase; }
 .budget-inputs input { font:16px var(--mono); width:100%; color:var(--ink); background:var(--paper); border:1px solid var(--ink-3); padding:12px; margin-top:auto; border-radius:3px; }
 .budget-box output { font:600 19px var(--mono); color:var(--signal-ink); }
 .prose .fee-example { border-left:2px solid var(--signal); padding-left:14px; font-size:15px; }
@@ -228,6 +228,6 @@ footer.site a { color: var(--ink-2); }
     .example-list,.field-facts { grid-template-columns:1fr; }
     .field-facts div { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; }
     .field-facts dd { margin:0; }
-    .desk-hero .cta-row { display:flex; flex-wrap:wrap; align-items:center; gap:14px; margin-bottom:0; }
+    .desk-hero .cta-row { margin-bottom:0; }
     #examples .block-head { display:block; }
 }

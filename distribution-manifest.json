@@ -1,8 +1,8 @@
 {
   "version": 1,
   "origin": "https://data.chimeramind.com",
-  "generatedAt": "2026-12-18T17:44:24.658Z",
-  "sourceCommit": "0030d79c156ea6ac50aed13fdc95a89c2ae29ea6",
+  "generatedAt": "2026-12-18T17:45:57.417Z",
+  "sourceCommit": "bb2fab77b4d7b950ae364235ed70e4b8e8b2a22f",
   "products": [
     {
       "product": "apify--css-selector-extractor",
