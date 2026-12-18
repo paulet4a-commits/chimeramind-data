@@ -1,8 +1,13 @@
 // Page shell: head (SEO meta, Open Graph, JSON-LD, fonts, analytics), masthead, ticker, footer.
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 
 import { esc, money } from './render.mjs';
 import { attributedUrl } from './growth.mjs';
+
+const styleVersion = createHash('sha256')
+    .update(fs.readFileSync(new URL('../public/assets/site.css', import.meta.url)))
+    .digest('hex').slice(0, 12);
 
 // Google Search Console HTML-tag verification: put the content= value in data/gsc-verification.txt.
 const gscFile = new URL('../data/gsc-verification.txt', import.meta.url);
@@ -26,7 +31,7 @@ function ticker(actors) {
     return `<div class="ticker" aria-hidden="true"><div class="track">${items}${items}</div></div>`;
 }
 
-export function page({ path, title, description, body, actors, jsonLd = [], ogType = 'website', nav = '', showTicker = true, noindex = false }) {
+export function page({ path, title, description, body, actors, jsonLd = [], ogType = 'website', nav = '', hasExamples = false, noindex = false }) {
     const url = `${SITE.origin}${path}`;
     const cover = /youtube/.test(path) ? 'youtube' : /css-selector|website-fields/.test(path) ? 'website-fields' : path.startsWith('/workflows/') ? 'workflows' : 'catalog';
     const ld = jsonLd.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n');
@@ -61,7 +66,7 @@ ${GSC ? `<meta name="google-site-verification" content="${esc(GSC)}">` : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FONTS}">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css${hasExamples ? '?v=' + styleVersion : ''}">
 <script type="module" src="/assets/sample-status.js"></script>
 <script type="module" src="/assets/attribution.mjs"></script>
 ${ld}
@@ -72,7 +77,7 @@ ${beacon}
 <a class="brand" href="/"><span class="dot"></span>ChimeraMiND <b>Data</b></a>
 <nav class="top"><a href="/#market-data"${cur('market')}>Market data</a><a href="/guides/"${cur('guides')}>Guides</a><a href="/tools/"${cur('tools')}>All tools</a><a href="/workflows/"${cur('workflows')}>Workflows</a><a class="hide-sm" href="https://chimeramind.com">ChimeraMiND ↗</a></nav>
 </div></header>
-${showTicker ? ticker(actors) : ''}
+${!hasExamples ? ticker(actors) : ''}
 ${body}
 <footer class="site"><div class="wrap">
 <div>© ${new Date().getUTCFullYear()} ChimeraMiND · Tools run on the <a href="${esc(attributedUrl({ url: 'https://apify.com/webdatatools', name: 'catalog' }, { page: path, placement: 'footer' }))}">Apify platform</a> under the webdatatools account.</div>

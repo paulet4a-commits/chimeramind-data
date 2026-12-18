@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { page } from '../src/layout.mjs';
+import { createHash } from 'node:crypto';
 import { notes,reviewedFacts,lesson,eventBudget,homeExamples } from '../src/field-notes.mjs';
 import { estimate,usd } from '../public/assets/event-budget.mjs';
 
@@ -54,4 +56,12 @@ test('a missing rate hides the estimate and event labels are escaped',()=>{
     assert.match(html,/&lt;item&gt;/);
     assert.match(html,/0\.33005/);
     assert.equal(eventBudget({...actor,extraRates:[{...more,rates:{GOLD:1}}]}),'');
+});
+
+test('example pages request the current stylesheet even after a cached visit',()=>{
+    const css=fs.readFileSync(new URL('../public/assets/site.css',import.meta.url));
+    const digest=createHash('sha256').update(css).digest('hex').slice(0,12);
+    const props={title:'Example',description:'Test',body:'',actors,path:'/'};
+    assert.ok(page({...props,hasExamples:true}).includes('/assets/site.css?v='+digest+'"'));
+    assert.ok(page(props).includes('href="/assets/site.css"'));
 });
