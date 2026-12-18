@@ -1,8 +1,8 @@
 {
   "version": 1,
   "origin": "https://data.chimeramind.com",
-  "generatedAt": "2026-12-18T17:45:57.417Z",
-  "sourceCommit": "bb2fab77b4d7b950ae364235ed70e4b8e8b2a22f",
+  "generatedAt": "2026-12-18T18:50:01.255Z",
+  "sourceCommit": "ce9005764d006b072a682e739aea7adfa1ef1a76",
   "products": [
     {
       "product": "apify--css-selector-extractor",
@@ -495,23 +495,23 @@
       "workflows": []
     },
     {
-      "product": "apify--kufar-scraper",
-      "actor": "kufar-scraper",
-      "title": "Kufar Scraper | Парсер Куфар: Belarus Classifieds and Prices",
-      "storeUrl": "https://apify.com/webdatatools/kufar-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/kufar-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/kufar-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--indeed-jobs-scraper",
       "actor": "indeed-jobs-scraper",
       "title": "Indeed Jobs Scraper - New Jobs Monitor, Deep Search",
       "storeUrl": "https://apify.com/webdatatools/indeed-jobs-scraper",
       "toolUrl": "https://data.chimeramind.com/tools/indeed-jobs-scraper/",
       "preferredUrl": "https://data.chimeramind.com/tools/indeed-jobs-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--kufar-scraper",
+      "actor": "kufar-scraper",
+      "title": "Kufar Scraper | Парсер Куфар: Belarus Classifieds and Prices",
+      "storeUrl": "https://apify.com/webdatatools/kufar-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/kufar-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/kufar-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -1448,6 +1448,27 @@
       "workflows": []
     },
     {
+      "product": "apify--taiwan-591-property-scraper",
+      "actor": "taiwan-591-property-scraper",
+      "title": "591 Scraper (591.com.tw): Taiwan Rentals and Homes for Sale",
+      "storeUrl": "https://apify.com/webdatatools/taiwan-591-property-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/taiwan-591-property-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/start/taiwan-591-rentals/",
+      "starters": [
+        {
+          "url": "https://data.chimeramind.com/start/taiwan-591-rentals/",
+          "title": "Export Taipei rentals from 591.com.tw"
+        }
+      ],
+      "guides": [
+        {
+          "url": "https://data.chimeramind.com/guides/taiwan-591-rentals/",
+          "title": "591 Taiwan Rental Listings to a Spreadsheet with n8n"
+        }
+      ],
+      "workflows": []
+    },
+    {
       "product": "apify--polovniautomobili-scraper",
       "actor": "polovniautomobili-scraper",
       "title": "Polovni Automobili Scraper: Serbia Car Ads & Market Counts",
@@ -1489,27 +1510,6 @@
       "preferredUrl": "https://data.chimeramind.com/tools/steam-reviews-scraper/",
       "starters": [],
       "guides": [],
-      "workflows": []
-    },
-    {
-      "product": "apify--taiwan-591-property-scraper",
-      "actor": "taiwan-591-property-scraper",
-      "title": "591 Scraper (591.com.tw): Taiwan Rentals and Homes for Sale",
-      "storeUrl": "https://apify.com/webdatatools/taiwan-591-property-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/taiwan-591-property-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/start/taiwan-591-rentals/",
-      "starters": [
-        {
-          "url": "https://data.chimeramind.com/start/taiwan-591-rentals/",
-          "title": "Export Taipei rentals from 591.com.tw"
-        }
-      ],
-      "guides": [
-        {
-          "url": "https://data.chimeramind.com/guides/taiwan-591-rentals/",
-          "title": "591 Taiwan Rental Listings to a Spreadsheet with n8n"
-        }
-      ],
       "workflows": []
     },
     {
@@ -1970,6 +1970,17 @@
       "workflows": []
     },
     {
+      "product": "apify--domain-whois-rdap",
+      "actor": "domain-whois-rdap",
+      "title": "Bulk Domain WHOIS & RDAP Lookup",
+      "storeUrl": "https://apify.com/webdatatools/domain-whois-rdap",
+      "toolUrl": "https://data.chimeramind.com/tools/domain-whois-rdap/",
+      "preferredUrl": "https://data.chimeramind.com/tools/domain-whois-rdap/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
       "product": "apify--market-quotes",
       "actor": "market-quotes",
       "title": "Stock, Crypto & FX Quotes",
@@ -1986,12 +1997,12 @@
       "workflows": []
     },
     {
-      "product": "apify--domain-whois-rdap",
-      "actor": "domain-whois-rdap",
-      "title": "Bulk Domain WHOIS & RDAP Lookup",
-      "storeUrl": "https://apify.com/webdatatools/domain-whois-rdap",
-      "toolUrl": "https://data.chimeramind.com/tools/domain-whois-rdap/",
-      "preferredUrl": "https://data.chimeramind.com/tools/domain-whois-rdap/",
+      "product": "apify--ruten-scraper",
+      "actor": "ruten-scraper",
+      "title": "Ruten Scraper: Taiwan Marketplace Products, Prices & Sales",
+      "storeUrl": "https://apify.com/webdatatools/ruten-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/ruten-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/ruten-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []
@@ -2008,17 +2019,6 @@
       "workflows": []
     },
     {
-      "product": "apify--ruten-scraper",
-      "actor": "ruten-scraper",
-      "title": "Ruten Scraper: Taiwan Marketplace Products, Prices & Sales",
-      "storeUrl": "https://apify.com/webdatatools/ruten-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/ruten-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/ruten-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--chotot-scraper",
       "actor": "chotot-scraper",
       "title": "Chotot Scraper | Chợ Tốt: Vietnam Classifieds and Prices",
@@ -2030,23 +2030,23 @@
       "workflows": []
     },
     {
-      "product": "apify--carwow-scraper",
-      "actor": "carwow-scraper",
-      "title": "Carwow Scraper: UK Used & New Car Prices & Counts",
-      "storeUrl": "https://apify.com/webdatatools/carwow-scraper",
-      "toolUrl": "https://data.chimeramind.com/tools/carwow-scraper/",
-      "preferredUrl": "https://data.chimeramind.com/tools/carwow-scraper/",
-      "starters": [],
-      "guides": [],
-      "workflows": []
-    },
-    {
       "product": "apify--autohero-scraper",
       "actor": "autohero-scraper",
       "title": "Autohero Scraper: Used Cars, Price Drops & Market Counts",
       "storeUrl": "https://apify.com/webdatatools/autohero-scraper",
       "toolUrl": "https://data.chimeramind.com/tools/autohero-scraper/",
       "preferredUrl": "https://data.chimeramind.com/tools/autohero-scraper/",
+      "starters": [],
+      "guides": [],
+      "workflows": []
+    },
+    {
+      "product": "apify--carwow-scraper",
+      "actor": "carwow-scraper",
+      "title": "Carwow Scraper: UK Used & New Car Prices & Counts",
+      "storeUrl": "https://apify.com/webdatatools/carwow-scraper",
+      "toolUrl": "https://data.chimeramind.com/tools/carwow-scraper/",
+      "preferredUrl": "https://data.chimeramind.com/tools/carwow-scraper/",
       "starters": [],
       "guides": [],
       "workflows": []

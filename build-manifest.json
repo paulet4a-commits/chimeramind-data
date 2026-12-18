@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-18T17:45:57.417Z",
-  "sourceCommit": "bb2fab77b4d7b950ae364235ed70e4b8e8b2a22f",
+  "builtAt": "2026-12-18T18:50:01.254Z",
+  "sourceCommit": "ce9005764d006b072a682e739aea7adfa1ef1a76",
   "pages": [
     {
       "file": "guides/bulk-core-web-vitals-check/index.html",
@@ -205,7 +205,7 @@
     {
       "file": "tools/index.html",
       "url": "https://data.chimeramind.com/tools/",
-      "sha256": "89bbc539a097ea77d092b34d37e90df08b40294d73159d795d231dfa75ffd978"
+      "sha256": "297a50a6a264a137ada0ad65fc441c206f5ecc353f544a288205a542abb73e5b"
     },
     {
       "file": "tools/youtube-channel-scraper/index.html",
@@ -353,6 +353,11 @@
       "sha256": "4084f5d3ccf9cb12d8c54bc2879af3119a36067977803a2f8e4bbcf0b344d9f1"
     },
     {
+      "file": "tools/tiktok-comments-scraper/index.html",
+      "url": "https://data.chimeramind.com/tools/tiktok-comments-scraper/",
+      "sha256": "509f27cd41a17e8a8ad034e1d1986853ca7f5ebeb7784f72bb5627bfb7df7384"
+    },
+    {
       "file": "tools/zillow-scraper/index.html",
       "url": "https://data.chimeramind.com/tools/zillow-scraper/",
       "sha256": "0887689c0e659f9e469502674ba730629cafe321e158ddcfa9a0b0c50cb1ed34"
@@ -386,11 +391,6 @@
       "file": "tools/contact-extractor/index.html",
       "url": "https://data.chimeramind.com/tools/contact-extractor/",
       "sha256": "b16617d2cd510b6abd7dea12f964acef8c4779402f47268a73a140fa3da227f6"
-    },
-    {
-      "file": "tools/tiktok-comments-scraper/index.html",
-      "url": "https://data.chimeramind.com/tools/tiktok-comments-scraper/",
-      "sha256": "509f27cd41a17e8a8ad034e1d1986853ca7f5ebeb7784f72bb5627bfb7df7384"
     },
     {
       "file": "tools/dns-email-security-checker/index.html",
@@ -1055,7 +1055,7 @@
     {
       "file": "workflows/news-monitor/index.html",
       "url": "https://data.chimeramind.com/workflows/news-monitor/",
-      "sha256": "fcf4649c53962eb65776461e83460d0fe4de2437430d62eff9cebd6a2cd3850a"
+      "sha256": "c110838be42476535314f1834a5ab9c23be214481f0ea96351ef5a80170fcdea"
     },
     {
       "file": "workflows/lead/index.html",

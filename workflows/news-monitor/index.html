@@ -36,7 +36,33 @@
 </div></header>
 <div class="ticker" aria-hidden="true"><div class="track"><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.105</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE CHANNEL SCRAPER <b>$0.19</b>/1k <span class="up">● catalog</span></span><span>BULK IMAGE DOWNLOADER <b>$0.72</b>/1k <span class="up">● catalog</span></span><span>X TWEET SCRAPER <b>$0.105</b>/1k <span class="up">● catalog</span></span><span>STOCKTWITS SCRAPER <b>$0.14</b>/1k <span class="up">● catalog</span></span><span>GOOGLE SEARCH SCRAPER <b>$3.30</b>/1k <span class="up">● catalog</span></span><span>WEBSITE TO MARKDOWN <b>$1</b>/1k <span class="up">● catalog</span></span><span>SHOPIFY PRODUCTS SCRAPER <b>$0.70</b>/1k <span class="up">● catalog</span></span><span>CSS SELECTOR EXTRACTOR <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>TIKTOK PROFILE SCRAPER <b>$0.25</b>/1k <span class="up">● catalog</span></span><span>GOOGLE NEWS SCRAPER <b>$0.50</b>/1k <span class="up">● catalog</span></span><span>PRESS RELEASE MONITOR <b>$0.40</b>/1k <span class="up">● catalog</span></span><span>ALIEXPRESS SCRAPER <b>$0.28</b>/1k <span class="up">● catalog</span></span><span>YOUTUBE VIDEO DETAILS <b>$0.95</b>/1k <span class="up">● catalog</span></span><span>DOMAIN SECURITY AUDIT <b>$2</b>/1k <span class="up">● catalog</span></span></div></div>
 <div class="wrap"><div class="crumbs"><a href="/">Home</a> / <a href="/workflows/">Workflows</a></div><section class="hero" style="grid-template-columns:1fr"><div><div class="kicker">Workflow</div><h1>Google News and press release monitor</h1><p class="lede">Track a company or topic across Google News, PR Newswire and GlobeNewswire. Build two 24-hour searches and combine their results into one CSV.</p></div></section><article class="prose monitor">
-    <h2>1. Choose a topic</h2>
+    <section class="card" aria-labelledby="brief-title">
+        <div class="kicker">Google News · n8n</div>
+        <h2 id="brief-title" style="margin:0;font-size:clamp(24px,3vw,32px)">One headline, every matching topic</h2>
+        <p>A battery story can match three searches. Keep its headline once and see all three labels. Try a free preview here or <a href="#combine-feeds">combine news with press releases</a>.</p>
+        <div><a class="btn" download href="/templates/google-news-brief.n8n.json">Download n8n workflow ↓</a></div>
+        <p>Import the JSON into n8n. Leave <code>liveMode</code> off to use the fictional examples. The final node returns a plain-text brief, topic counts and article rows. Nothing is sent by email.</p>
+        <details open style="min-width:0">
+            <summary>Preview a brief on this device</summary>
+            <p role="status" id="brief-count"></p>
+            <pre id="brief-text" style="white-space:pre-wrap;overflow-wrap:anywhere;max-height:18rem" tabindex="0" aria-label="Plain text briefing"></pre>
+            <label>Try a Google News dataset export (JSON, up to 5 MiB)<input type="file" id="brief-input" accept="application/json,.json"></label>
+            <p><a id="brief-download" hidden download="topic-brief.txt">Save brief as text</a> &nbsp; <button type="button" class="btn" id="brief-reset">Reset example</button></p>
+            <p>Files stay in this browser. Matching uses the feed ID. Different IDs can refer to the same event.</p>
+            <noscript>Enable JavaScript for the local preview. Both JSON downloads work without it.</noscript>
+        </details>
+        <details>
+            <summary>Use live Google News data</summary>
+            <ol>
+                <li>For a manual run, download the <a href="/templates/google-news-topics.json" download>multi-topic Actor input</a> and open <a href="https://apify.com/webdatatools/google-news-scraper?utm_source=data.chimeramind.com&amp;utm_medium=referral&amp;utm_campaign=news_brief_20261218&amp;utm_content=%2Fworkflows%2Fnews-monitor%2F%3Abrief_open&amp;utm_term=google-news-scraper&amp;source_page=%2Fworkflows%2Fnews-monitor%2F&amp;source_actor=google-news-scraper" target="_blank" rel="noopener">Google News on Apify ↗</a>. For n8n, configure an Apify Header Auth credential in the HTTP node instead.</li>
+                <li>Edit the three searches and pick a unique <code>monitorStoreName</code>. Keep <code>includeMatchedQueries</code> on. Reuse the name for the same watchlist to skip articles still in its history.</li>
+                <li>Review charges before enabling live mode. The example requests up to 10 results per search and 20 in total. At the current Free plan rate, 20 saved articles cost $0.01 plus start fees. A start can be billed even if no articles are saved.</li>
+                <li>For the browser preview, export all dataset fields as a JSON array. Check run status and coverage before interpreting an empty result or retrying a timeout. Reopen the original dataset to recover a missed briefing.</li>
+            </ol>
+        </details>
+    </section>
+    <script type="module" src="/assets/topic-brief.mjs"></script>
+    <h2 id="combine-feeds">1. Choose a topic</h2>
     <p>Use a plain keyword or company name. Each Actor gets a separate named store in your Apify account to remember what it has delivered. Use a fresh name for each new topic.</p>
     <div class="grid">
         <label>Keyword or phrase<input id="topic" value="acquisition" maxlength="100" autocomplete="off"></label>
