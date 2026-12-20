@@ -1,0 +1,32 @@
+[
+  {
+    "guid": "example-0",
+    "title": "Battery recycling plant opens an electric vehicle research lab",
+    "source": "Example feed",
+    "matchedQueries": [
+      "electric vehicles",
+      "battery recycling",
+      "battery research"
+    ],
+    "googleUrl": "https://news.google.com/search?q=electric%20vehicles"
+  },
+  {
+    "guid": "example-1",
+    "title": "Electric vehicle makers test a new charging standard",
+    "source": "Example feed",
+    "matchedQueries": [
+      "electric vehicles"
+    ],
+    "googleUrl": "https://news.google.com/search?q=electric%20vehicles"
+  },
+  {
+    "guid": "example-2",
+    "title": "Battery recycling team pilots a second recovery method",
+    "source": "Example feed",
+    "matchedQueries": [
+      "battery recycling",
+      "battery research"
+    ],
+    "googleUrl": "https://news.google.com/search?q=battery%20recycling"
+  }
+]

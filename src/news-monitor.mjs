@@ -23,10 +23,15 @@ export function newsMonitor(actors) {
     return `<article class="prose monitor">
     <section class="card" aria-labelledby="brief-title">
         <div class="kicker">Google News · n8n</div>
-        <h2 id="brief-title" style="margin:0;font-size:clamp(24px,3vw,32px)">One headline, every matching topic</h2>
-        <p>A battery story can match three searches. Keep its headline once and see all three labels. Try a free preview here or <a href="#combine-feeds">combine news with press releases</a>.</p>
-        <div><a class="btn" download href="/templates/google-news-brief.n8n.json">Download n8n workflow ↓</a></div>
-        <p>Import the JSON into n8n. Leave <code>liveMode</code> off to use the fictional examples. The final node returns a plain-text brief, topic counts and article rows. Nothing is sent by email.</p>
+        <h2 id="brief-title" style="margin:0;font-size:clamp(24px,3vw,32px)">Build a Google News brief in n8n</h2>
+        <p>Three fictional articles produce six matches. One headline matches all three searches. Keep it once with every matching topic. Separate articles about the same event can have different IDs.</p>
+        <div><a class="btn" download href="/templates/news-brief/offline-demo.n8n.json">Download offline n8n demo ↓</a></div>
+        <p>Import the JSON into n8n and run it manually. Open the last step to see the brief. This example needs no API key and makes no network requests.</p>
+        <details>
+            <summary>Run the same sample with Node.js</summary>
+            <p>Save <a download href="/templates/news-brief/brief.mjs">brief.mjs</a> and <a download href="/templates/news-brief/example.json">example.json</a> in the same folder. Run <code>node brief.mjs</code> with Node.js 20 or later. <a download href="/templates/news-brief/README.md">Download the guide</a>.</p>
+        </details>
+        <p>For live searches, <a download href="/templates/google-news-brief.n8n.json">download the full n8n workflow</a> or <a href="#combine-feeds">combine news with press releases</a>. Leave <code>liveMode</code> off for the sample. Live starts can cost money even with zero results. Nothing is sent by email.</p>
         <details open style="min-width:0">
             <summary>Preview a brief on this device</summary>
             <p role="status" id="brief-count"></p>
