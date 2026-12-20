@@ -1,0 +1,17 @@
+{
+  "queries": [
+    "electric vehicles",
+    "battery recycling",
+    "battery research"
+  ],
+  "topics": [],
+  "language": "en",
+  "country": "US",
+  "timeRange": "1d",
+  "maxItems": 20,
+  "maxItemsPerQuery": 10,
+  "splitByDate": false,
+  "resolvePublisherUrls": false,
+  "includeMatchedQueries": true,
+  "monitorStoreName": "ev-brief-example"
+}

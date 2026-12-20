@@ -1,0 +1,89 @@
+{
+  "name": "Google News topic brief (fictional data, offline)",
+  "nodes": [
+    {
+      "id": "start",
+      "name": "Start a briefing",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        50
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "sample",
+      "name": "Load three fictional articles",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        340,
+        50
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "return [\n  {\n    \"guid\": \"example-0\",\n    \"title\": \"Battery recycling plant opens an electric vehicle research lab\",\n    \"source\": \"Example feed\",\n    \"matchedQueries\": [\n      \"electric vehicles\",\n      \"battery recycling\",\n      \"battery research\"\n    ],\n    \"googleUrl\": \"https://news.google.com/search?q=electric%20vehicles\"\n  },\n  {\n    \"guid\": \"example-1\",\n    \"title\": \"Electric vehicle makers test a new charging standard\",\n    \"source\": \"Example feed\",\n    \"matchedQueries\": [\n      \"electric vehicles\"\n    ],\n    \"googleUrl\": \"https://news.google.com/search?q=electric%20vehicles\"\n  },\n  {\n    \"guid\": \"example-2\",\n    \"title\": \"Battery recycling team pilots a second recovery method\",\n    \"source\": \"Example feed\",\n    \"matchedQueries\": [\n      \"battery recycling\",\n      \"battery research\"\n    ],\n    \"googleUrl\": \"https://news.google.com/search?q=battery%20recycling\"\n  }\n].map(json => ({json,pairedItem:{item:0}}));"
+      }
+    },
+    {
+      "id": "report",
+      "name": "Count matches and build one brief",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        680,
+        50
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "function topicBrief(records) {\n    if (!Array.isArray(records) || records.length > 5000) throw Error('Choose a JSON array of up to 5,000 Google News rows.');\n    const clean = s => typeof s === 'string' ? s.replace(/[\\u0000-\\u001f\\u007f]/g, ' ').trim() : '';\n    const seen = new Map();\n    const counts = new Map();\n    for (const row of records) {\n        const id = clean(row?.guid), title = clean(row?.title), url = clean(row?.googleUrl);\n        const tags = row?.matchedQueries;\n        if (!id || !title || !/^https:\\/\\/news\\.google\\.com\\/[^\\s\\\\]+$/i.test(url) || row.error || row.errorCode)\n            throw Error('Missing article ID, title or Google News link, or an error row. Check the original dataset.');\n        if (!Array.isArray(tags) || !tags.length || tags.some(tag => !clean(tag)))\n            throw Error('Export all fields as JSON after enabling includeMatchedQueries. Every row needs a matchedQueries list.');\n        if (!seen.has(id)) seen.set(id, { guid:id, title, googleUrl:url, source:clean(row.source),\n            publishedAt:clean(row.publishedAt), tags:new Set() });\n        const item = seen.get(id);\n        if (item.title !== title || item.googleUrl !== url) throw Error('Conflicting rows share an article ID. Check your export.');\n        for (const tag of tags.map(clean)) {\n            if (item.tags.has(tag)) continue;\n            item.tags.add(tag);\n            counts.set(tag, (counts.get(tag) || 0) + 1);\n        }\n    }\n    const articles = [...seen.values()].sort((a,b) => (Date.parse(b.publishedAt)||0) - (Date.parse(a.publishedAt)||0))\n        .map(({tags,...item}) => ({...item,matchedQueries:[...tags]}));\n    const topics = [...counts].map(([name,articles]) => ({name,articles}));\n    const matches = topics.reduce((n,x) => n + x.articles, 0);\n    const text = articles.map((a,i) => [\n        (i+1) + '. ' + a.title, [a.source,a.publishedAt].filter(Boolean).join(' · '),\n        a.matchedQueries.join(' / '), a.googleUrl\n    ].filter(Boolean).join('\\n')).join('\\n\\n');\n    return { uniqueArticles:articles.length, matches, topics, articles,\n        text: text || 'No rows returned. Check run status, feed coverage, history and spending limits in Apify.' };\n}\nconst rows = $input.all().map(item => item.json);\nif (rows.length === 1 && Object.keys(rows[0]).length === 0) rows.length = 0;\nreturn [{json:topicBrief(rows)}];"
+      }
+    },
+    {
+      "id": "overview",
+      "name": "Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -40,
+        -175
+      ],
+      "parameters": {
+        "content": "## Offline demo  /  Google News topic brief\nThree fictional articles match six topic labels. Run the workflow manually. Open the final node to see uniqueArticles, matches, topics and text. No paid calls, mail or credentials. Replace the example rows with a compatible local export for your own data.",
+        "width": 930,
+        "height": 175
+      }
+    }
+  ],
+  "connections": {
+    "Start a briefing": {
+      "main": [
+        [
+          {
+            "node": "Load three fictional articles",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Load three fictional articles": {
+      "main": [
+        [
+          {
+            "node": "Count matches and build one brief",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "tags": []
+}
