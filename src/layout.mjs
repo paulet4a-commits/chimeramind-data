@@ -37,8 +37,11 @@ export function page({ path, title, description, body, actors, jsonLd = [], ogTy
     const ld = jsonLd.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n');
     // Cloudflare Web Analytics (cookieless). The token is public by design — it ships in every page.
     const beaconToken = process.env.CF_BEACON_TOKEN ?? "fadbc13040624319a834f09c5b167e36";
+    // Owner/agent/monitor visits carry the tk_ic=1 cookie (set by a Cloudflare rule from Tam Kontrol
+    // ic-trafik.json, 2026-12-21); the beacon is not loaded for them so analytics shows real visitors only.
+    const beaconCfg = JSON.stringify(JSON.stringify({ token: String(beaconToken) })).replace(/</g, '\\u003c');
     const beacon = beaconToken
-        ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${esc(beaconToken)}"}'></script>`
+        ? `<script>(function(){try{if(/(?:^|;\\s*)tk_ic=1(?:;|$)/.test(document.cookie))return;}catch(e){}var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon',${beaconCfg});document.head.appendChild(s);})();</script>`
         : '';
     const cur = (p) => (nav === p ? ' aria-current="page"' : '');
     return `<!doctype html>
